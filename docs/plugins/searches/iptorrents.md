@@ -1,4 +1,5 @@
 # IPTorrents
+
 :::{tip}
 This plugin is part of [search](/plugins/index.md#search) plugin system.
 :::
@@ -8,9 +9,11 @@ This search plugin will get results from [http://iptorrents.com](http://iptorren
 ## Configuration
 
 ### Required Configuration
+
 `rss_key`, `uid`, and `password` strings are required:
+
 ```yaml
-iptorrents: 
+iptorrents:
   rss_key: xxxxx
   uid: xxxxx
   password: xxxxx
@@ -21,8 +24,9 @@ iptorrents:
 #### Category
 
 If you would like to search within a custom category, you can use the `category` list option:
+
 ```yaml
-iptorrents: 
+iptorrents:
   rss_key: xxxxx
   uid: xxxxx
   password: xxxxx
@@ -30,42 +34,44 @@ iptorrents:
     - all
 ```
 
- This list can contain one or more of the following:
- ```text
- all
- Movie-3D
- Movie-480p
- Movie-BD-R
- Movie-BD-Rip
- Movie-DVD-R
- Movie-HD-Bluray
- Movie-Kids
- Movie-MP4
- Movie-Non-English
- Movie-Packs
- Movie-XviD
- TV-all
- TV-Sports
- TV-480p
- TV-MP4
- TV-Non-English
- TV-Packs
- TV-Packs-Non-English
- TV-SD-x264
- TV-Web-DL
- TV-x264
- TV-XVID
- ```
- 
-***Note**: these categories may change over time, it is recommended to check IPTorrents for up-to-date category names.*
+This list can contain one or more of the following:
+
+```text
+all
+Movie-3D
+Movie-480p
+Movie-BD-R
+Movie-BD-Rip
+Movie-DVD-R
+Movie-HD-Bluray
+Movie-Kids
+Movie-MP4
+Movie-Non-English
+Movie-Packs
+Movie-XviD
+TV-all
+TV-Sports
+TV-480p
+TV-MP4
+TV-Non-English
+TV-Packs
+TV-Packs-Non-English
+TV-SD-x264
+TV-Web-DL
+TV-x264
+TV-XVID
+```
+
+_**Note**: these categories may change over time, it is recommended to check IPTorrents for up-to-date category names._
 
 You can also specify the category number directly from IPTorrents if it is not listed above:
+
 ```yaml
-iptorrents: 
+iptorrents:
   rss_key: xxxxx
   uid: xxxxx
   password: xxxxx
-  category: 
+  category:
     - Movie-HD-Bluray
     - Movie-MP4
     - 22
@@ -76,7 +82,7 @@ iptorrents:
 If you would only like to search for freeleach content, use the `free` boolean option:
 
 ```yaml
-iptorrents: 
+iptorrents:
   rss_key: xxxxx
   uid: xxxxx
   password: xxxxx
@@ -99,15 +105,16 @@ To view this in the Chrome browser, first navigate to [http://iptorrents.com](ht
 
 Open Chrome options -> `More tools` -> `Developer tools` (Or press Ctrl+Shift+I):
 
-<img src="http://i.imgur.com/qzlrjA9.jpg">  
+<img src="http://i.imgur.com/qzlrjA9.jpg">
 
 Choose `Applications` (n.b. not `Resources`) in the newly-opened tab:
 
-<img src="http://i.imgur.com/jNFu4Cq.jpg">  
+<img src="http://i.imgur.com/jNFu4Cq.jpg">
 
 Navigate to `IPTorrents` under `Cookies`. `uid` and `password` are listed there:
 
 <img src="http://i.imgur.com/45WW0Ok.jpg">
 
 ## A Note on Rate Limiting
+
 IPTorrents has been observed to return `429: Too Many Requests` errors when searching for a large number of TV series or movies with `alternate_name` configurations. The plugin defaults to a 2 second delay between searches, but this can be configured differently using the `domain_delay` plugin.

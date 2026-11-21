@@ -4,8 +4,8 @@ You can use JDownloader2 as output.
 
 Activate Jdownloader2's folderwatch function and use the exec plugin in flexget.
 
-
 example:
+
 ```yaml
 tasks:
   task_name:
@@ -13,7 +13,7 @@ tasks:
     series:
       - Lost
       - Another Show
-    exec: 
+    exec:
       - echo text={{url}} >> "/path/to/folderwatch/{{title}}.crawljob"
       - echo downloadFolder=/path/to/Downloads/{{title}} >> "/path/to/folderwatch/{{title}}.crawljob"
       ##if you also need to parse the content of the url, uncomment following line
@@ -23,6 +23,7 @@ tasks:
 folderwatch is located by default inside the JDownloader2 installation folder
 
 these are the changeable values:
+
 ```properties
 #a comment
    extractPasswords=["Password1","Password2"](/"Password1","Password2")

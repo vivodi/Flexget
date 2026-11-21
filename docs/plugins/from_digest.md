@@ -1,28 +1,37 @@
 # From Digest
+
 This plugin outputs entries which have been collected by the <plugin:digest> plugin. See [that](plugin:digest) wiki page for more usage examples.
 
-
 ## Configuration
+
 ```yaml
 from_digest: <listname>
 ```
+
 or
+
 ```yaml
 from_digest:
   list: <listname>
 ```
+
 You can also `limit` the number of entries to output, as well as manage how long before they `expire` (i.e. removed from the list) as follows:
+
 ```yaml
 from_digest:
   list: <listname>
   limit: <number of items>
-  expire: <time to expire> 
+  expire: <time to expire>
 ```
+
 Once an entry has been outputted it will be removed from the digest by default, you can stop this behaviour by setting `expire: no`.
 
 ## Examples
+
 These examples are incomplete, and contain comments where other plugins should be set up.
+
 ### Daily Email
+
 ```yaml
 tasks:
   download task 1:
@@ -46,15 +55,16 @@ tasks:
       # the email settings
 
 schedules:
-- tasks: [download task 1, download task 2]
-  interval:
-    hours: 1
-- tasks: daily email task
-  interval:
-    days: 1
+  - tasks: [download task 1, download task 2]
+    interval:
+      hours: 1
+  - tasks: daily email task
+    interval:
+      days: 1
 ```
 
 ### Last 50 entries HTML
+
 ```yaml
 tasks:
   download task 1:
@@ -76,7 +86,7 @@ tasks:
       # the make_html settings
 
 schedules:
-- tasks: [download task 1, download task 2, generate html]
-  interval:
-    hours: 1
+  - tasks: [download task 1, download task 2, generate html]
+    interval:
+      hours: 1
 ```

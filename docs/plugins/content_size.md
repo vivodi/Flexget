@@ -1,9 +1,11 @@
 # Content size
+
 Allow specifying minimum and maximum sizes for contents such as torrents and nzbs. By default the plugin operates in "strict" mode where if the size of a download cannot be determined it will be rejected.
 
 **Note:** content_size doesn't work with magnet links, as it works by analyzing the the .torrent file. You can include the <plugin:magnets> plugin to reject any magnet entries.
 
 ## Example:
+
 ```yaml
 content_size:
   min: 12 MiB

@@ -3,10 +3,12 @@
 This is a simple script that sends all ERRORS, WARNINGS and CRITICALS in FlexGet's log file as an email.
 
 Prerequisites:
- - logtail for following the flexget logfile
- - bsd-mailx for the -E option to not send mail if there is no content, GNU mailutils doesn't have a comparable option
+
+- logtail for following the flexget logfile
+- bsd-mailx for the -E option to not send mail if there is no content, GNU mailutils doesn't have a comparable option
 
 Save the following as ~/bin/flexget_logwatch:
+
 ```bash
 /usr/sbin/logtail -f$HOME/flexget/flexget.log |
 grep -v INFO |

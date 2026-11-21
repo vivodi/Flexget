@@ -3,6 +3,7 @@
 Simple plugin for converting magnet links to torrent files without the use of torrent caches.
 
 ## Prerequisites
+
 - `libtorrent` is installed.
   ```console
   $ pip install libtorrent
@@ -13,6 +14,7 @@ Simple plugin for converting magnet links to torrent files without the use of to
 By default, the plugin will not fail entries if the conversion is unsuccessful, but setting `fail_entry_on_error: yes` will do so.
 
 **Simple configuration**
+
 ```yaml
 convert_magnet: yes|no
 ```

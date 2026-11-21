@@ -1,10 +1,11 @@
 # Entry List
+
 :::{tip}
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
 
-Stores a copy of any entry that was added to it, and can be used in a variety of ways. 
-See [managed list](/plugins/index.md#managed-list) how to use lists in general. 
+Stores a copy of any entry that was added to it, and can be used in a variety of ways.
+See [managed list](/plugins/index.md#managed-list) how to use lists in general.
 
 ## Configuration
 
@@ -13,7 +14,6 @@ entry_list: <NAME>
 ```
 
 ## Examples
-
 
 ### Digest replacement
 
@@ -39,7 +39,6 @@ task:
 
 First task `get-movies` will add all accepted entries to an `entry_list` with the name `downloaded movies`. It then later be used as an input itself in a `email-report` task. Effectively this can replace the <plugin:digest> plugin.
 
-
 ### Search in entry list:
 
 You can use `entry_list` as a [search](/plugins/index.md#search) plugin to use with <plugin:discover>:
@@ -63,4 +62,5 @@ tasks:
 Please see [commandline documentation](/cli/entry-list)
 
 ## Entry List API
+
 `entry_list` plugin has full JSON API support. See [API post](/guide/api) for details.

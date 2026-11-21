@@ -4,7 +4,7 @@
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
 
-This is a filter plugin that uses a list to accept or reject generated entries based on other list content. For operating any input  see <plugin:crossmatch> plugin instead.
+This is a filter plugin that uses a list to accept or reject generated entries based on other list content. For operating any input see <plugin:crossmatch> plugin instead.
 
 ## Syntax
 
@@ -17,11 +17,11 @@ list_match:
   single_match: [yes|no]
 ```
 
-| Option | Default | Description |
-| --- | --- | --- |
-| action | accept | What action to take, possible values are `accept` and `reject` |
-| remove_on_match | yes | All accepted entries are deleted from list when task completes. To disable this, use the `no` option. |
-| single_match | yes | By default, `list_match` will accept the first entry it sees from the list, so even if there are multiple potential matches, only the first one will be used If you wish to match **all** entries and not just the first one, use the `no` option. |
+| Option          | Default | Description                                                                                                                                                                                                                                        |
+| --------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| action          | accept  | What action to take, possible values are `accept` and `reject`                                                                                                                                                                                     |
+| remove_on_match | yes     | All accepted entries are deleted from list when task completes. To disable this, use the `no` option.                                                                                                                                              |
+| single_match    | yes     | By default, `list_match` will accept the first entry it sees from the list, so even if there are multiple potential matches, only the first one will be used If you wish to match **all** entries and not just the first one, use the `no` option. |
 
 :::{note}
 Each list plugin matches differently, eg. <plugin:movie_list> matches on metainfo identifiers (eg. imdb_id) while <plugin:entry_list> matches solely on entry title. Consult the list plugin's wiki page for more details.
@@ -30,7 +30,6 @@ Each list plugin matches differently, eg. <plugin:movie_list> matches on metainf
 ## Examples
 
 ### Download queued movies
-
 
 ```yaml
 rss: http://example.com/rss
@@ -46,7 +45,8 @@ imdb_lookup: yes
 This requires that [movie list](plugin:movie_list) is either managed by hand or synced automatically from other sources. Check [movie list](plugin:movie_list) page for more information about that.
 
 ### Sync lists (untested)
-This example shows you how to sync a list from Trakt in FlexGet, if you remove an entry in Trakt, it will get removed from your my-watchlist in FlexGet as well. 
+
+This example shows you how to sync a list from Trakt in FlexGet, if you remove an entry in Trakt, it will get removed from your my-watchlist in FlexGet as well.
 
 ```yaml
 tasks:
@@ -58,12 +58,14 @@ tasks:
             account: xxx
             list: watchlist
            type: shows
-      action: reject 
+      action: reject
       remove_on_match: no
     accept_all: yes
     list_remove:
       - entry_list: tv-watchlist
 ```
+
 Notes:
-* `action: reject` -- will reject the entry if it's still in Trakt.
-* `remove_on_match: no` -- Don't remove matched entries from Trakt, since that would clear all shows in Trakt, that are on your my-watchlist
+
+- `action: reject` -- will reject the entry if it's still in Trakt.
+- `remove_on_match: no` -- Don't remove matched entries from Trakt, since that would clear all shows in Trakt, that are on your my-watchlist

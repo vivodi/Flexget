@@ -1,7 +1,9 @@
 # Very basic series configuration
 
 ## Using download plugin
+
 This recipe uses the series plugin to download torrents from an rss feed to a specified path.
+
 ```yaml
 tasks:
   task_name:
@@ -13,7 +15,9 @@ tasks:
 ```
 
 ## Using deluge plugin
+
 This will do the same, but load the torrents into deluge instead of saving them.
+
 ```yaml
 tasks:
   task_name:

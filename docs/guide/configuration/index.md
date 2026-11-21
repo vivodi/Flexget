@@ -9,24 +9,26 @@ tips-and-tricks
 ```
 
 ## Introduction
-In order to use FlexGet you'll need to create a configuration file. 
+
+In order to use FlexGet you'll need to create a configuration file.
 
 FlexGet uses [YAML](http://en.wikipedia.org/wiki/Yaml) markup in the configuration file. YAML is a way of defining sets of keys (such as plugin names or options) and values (such as series names or path to download files).
-
 
 :::{warning}
 Following are some common mistakes; read at least these notes!
 :::
 
- * Indentation level: always use (multiples of) **two spaces** and **never** use the `tab` key!
- * Plugin indentation: Plugin names are supposed to be indented at the same level (`rss`, `series`, `download`, etc). (Some plugins may allow other plugins inside of them, in which case the sub-plugins should be indented by additional spaces.)
- * Missing colons: Pay special attention to these when looking at the examples and documentation.
- * If a text value contains any of these characters `{}[]%:` it must be quoted with `''` (apostrophes).
- * If you want to pass a number as a text (i.e. the series *24*), the value must be quoted with `''` (apostrophes).
- * See [pitfalls](pitfalls) for more common errors and mistakes.
+- Indentation level: always use (multiples of) **two spaces** and **never** use the `tab` key!
+- Plugin indentation: Plugin names are supposed to be indented at the same level (`rss`, `series`, `download`, etc). (Some plugins may allow other plugins inside of them, in which case the sub-plugins should be indented by additional spaces.)
+- Missing colons: Pay special attention to these when looking at the examples and documentation.
+- If a text value contains any of these characters `{}[]%:` it must be quoted with `''` (apostrophes).
+- If you want to pass a number as a text (i.e. the series _24_), the value must be quoted with `''` (apostrophes).
+- See [pitfalls](pitfalls) for more common errors and mistakes.
 
 ## Location
+
 By default FlexGet tries to find `config.yml` from several places, in this order:
+
 - The current path
 - The `virtualenv` path (only if you are running FlexGet installed in a `virtualenv`)
 - `~/.flexget/` (`C:\Users\YOURUSER\flexget\` on Windows 7, and `C:\Documents and Settings\YOURUSER\flexget\` on Windows XP)
@@ -35,7 +37,8 @@ By default FlexGet tries to find `config.yml` from several places, in this order
 The first path containing a config file will be used. Creating the `~/.flexget/` directory and placing your `config.yml` in there is currently considered a best practice. You can also use the `-c` [CLI](/cli/index) argument to manually specify a config file name (and path) when FlexGet is run.
 
 ## Top-Level Keys
-In YAML, indendation is crucially important. Most of your time will be spent with keys  that are indented at least two spaces. Following are the top-level keys. In other words, these are never indented.
+
+In YAML, indendation is crucially important. Most of your time will be spent with keys that are indented at least two spaces. Following are the top-level keys. In other words, these are never indented.
 
 - `tasks`
 - `templates` (see [plugin](plugin:template))
@@ -47,25 +50,32 @@ In YAML, indendation is crucially important. Most of your time will be spent wit
 Everything else in FlexGet is indented under one of the above keys. For example, your tasks are placed under `tasks`, and plugins are placed within those tasks.
 
 ## Step-by-Step Configuration Tutorial
+
 The configuration is a hierarchy constructed of various components. The main component of any config are the tasks, so we will start there.
+
 ```yaml
 tasks:
 ```
+
 The line ends in a colon, which means we will be defining this section on the lines following. We then indent (with two spaces) everything that belongs to this section. The tasks sections is made up of all your individual tasks, which can be named whatever we want. Let's make one called `test-task`.
+
 ```yaml
 tasks:
   test-task:
 ```
+
 This line defining the task name (`test-task`) also ends with a colon, which means we will be defining what belongs in this task on the following lines with another indent (two more spaces.)
 
 The contents of an individual task are always [plugins](/plugins/index). There are three main types of plugins we normally want in a task, an [input](/plugins/index.md#input) (where do you want FlexGet to look for things?), a [filter](/plugins/index.md#filter) (which of those things do you want?), and an [output](/plugins/index.md#output) (what do you want FlexGet to do with those things?).
 
 Let's start by adding an input plugin to our task, `test-task`. In this case we will use the <plugin:rss> plugin as our input. The indentation of rss is increased and means that it belongs to the `test-task`.
+
 ```yaml
 tasks:
   test-task:
     rss:
 ```
+
 We aren't finished yet; this line ends with a colon, which means we need to provide the next section, which would be the options for the rss plugin.
 
 When configuring any plugin, visit that plugin's [wiki page](/plugins/index) to find out what format the options for that plugin should be in. The most simple configuration format for the rss plugin allows us to just define the url for the rss feed. If the plugin has more complex configuration, follow the indentation shown in the plugin documentation.
@@ -100,6 +110,7 @@ tasks:
     series:
       - My Favorite Show
 ```
+
 The series plugin also allows defining options per show, which we will do with our next show.
 
 ```yaml
@@ -110,6 +121,7 @@ tasks:
       - My Favorite Show
       - Another Good Show:
 ```
+
 Since we are defining options for this show, we ended the line with a colon. This normally means we define the options on the next line with two more spaces.
 
 There is a slight exception when defining options for a list item, in that we have to go two spaces from the start of the word on the previous line, for a total of four spaces. Here we will define the [`quality`](plugin:series/quality) option of the series plugin to only allow 720p copies of this show to be downloaded.
@@ -123,6 +135,7 @@ tasks:
       - Another Good Show:
           quality: 720p
 ```
+
 Now that we have an input and a filter plugin, we need to tell FlexGet what we want to do with the entries that are accepted by our filter. We do this with an [output plugin](/plugins/index.md#output).
 
 One common output plugin is the <plugin:download> plugin, which we could use to save our items to a watch directory for a bittorrent or nzb client. (If you are using <plugin:deluge> or <plugin:transmission> you may want to consider using its dedicated output plugin instead.)
@@ -152,6 +165,7 @@ tasks:
           quality: 720p
     download: /home/me/watchdir/
 ```
+
 Congratulations! You now have a fully functioning config file. You can continue to add more tasks to your config file to complete different jobs, or customize this one further.
 
 Remember to consult the [plugins](/plugins/index) wiki page to choose your plugins, and read the individual page for each plugin to figure out how to configure that specific plugin.
@@ -163,12 +177,15 @@ Check out [this page](still-confused-yaml) if you are still confused about YAML 
 :::
 
 ## Common misconceptions
- * Plugin order doesn't matter. You can list them in any order you like. The most logical order would be `inputs` > `filters` > `outputs`.
- * Task order doesn't matter. Tasks are executed in a seemingly random order. Use the  <plugin:priority> plugin to prioritize tasks when necessary.
- * With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as <plugin:sequence> plugin and <plugin:inputs> plugin can be used to overcome this when neccessary.
+
+- Plugin order doesn't matter. You can list them in any order you like. The most logical order would be `inputs` > `filters` > `outputs`.
+- Task order doesn't matter. Tasks are executed in a seemingly random order. Use the <plugin:priority> plugin to prioritize tasks when necessary.
+- With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as <plugin:sequence> plugin and <plugin:inputs> plugin can be used to overcome this when neccessary.
 
 ## Tips
+
 ### Task Naming
+
 Take special care when naming your tasks as this could be very helpful later on. Say you want to use a [schedule](/guide/daemon.md#scheduling), or call several tasks in one call to do similar things. With a little thought to task naming and the use of wildcard calls, this can be very simple. This makes setting up schedules and batch task calls easy.
 
 Take the following tasks list as an example:
@@ -184,7 +201,7 @@ tasks:
   Movies-Queue:
     #check for movie queued items from given inputs...
   Movies-All:
-    #filtered movies based on settings given... 
+    #filtered movies based on settings given...
   Update-trakt-TV:
     #update trakt series list using trakt_acquired...
   Update-trakt-Movies:
@@ -223,6 +240,7 @@ schedules:
 ```
 
 ### Test execution
+
 This command executes all tasks, but doesn't write anything to the disk. Additionally, some network functionality is disabled during testing. See the [CLI `--test`](/cli/index.md#top-level-options) argument for more details.
 
 ```console
@@ -230,11 +248,13 @@ $ flexget --test execute
 ```
 
 ### Check configuration syntax
+
 When you create or modify your configuration file, try running FlexGet with the [`check` command](/cli/check). It will go through the configuration file and report any irregularities or errors found. If you used the recommended configuration name and location, simply executing `flexget check` will do this. If this doesn't report any errors you should have a fully-working configuration file.
 
 Note that it may report warnings, but these are not errors and can usually safely be ignored.
 
 ## References
- * See [how to manage series](/cookbook/series/template) in the Cookbook for how to refine this example into real world usage (with multiple tasks).
- * Continue into [plugins](/plugins/index) to learn about all of the available plugins you may use in the configuration file.
- * There are several [environment variables](environment-variables) which can be used to set the default behavior of certain FlexGet functions.
+
+- See [how to manage series](/cookbook/series/template) in the Cookbook for how to refine this example into real world usage (with multiple tasks).
+- Continue into [plugins](/plugins/index) to learn about all of the available plugins you may use in the configuration file.
+- There are several [environment variables](environment-variables) which can be used to set the default behavior of certain FlexGet functions.

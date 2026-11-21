@@ -4,18 +4,19 @@ Manages torrents within the [deluge](http://deluge-torrent.org) bittorrent clien
 
 **Notes:**
 
-* This will not work if you are running deluge in classic mode. You must switch to running the daemon separately. 
-* If you are running `deluged` as a different user, on a different box, or with a non-default config directory (something other than ~/.config/deluge), you will need to specify the username and password options that you have set up in your Deluge [auth](http://dev.deluge-torrent.org/wiki/UserGuide/Authentication) file.
+- This will not work if you are running deluge in classic mode. You must switch to running the daemon separately.
+- If you are running `deluged` as a different user, on a different box, or with a non-default config directory (something other than ~/.config/deluge), you will need to specify the username and password options that you have set up in your Deluge [auth](http://dev.deluge-torrent.org/wiki/UserGuide/Authentication) file.
 
 ## Prerequisites
+
 - The `deluge` extra provided by FlexGet is installed.
   ```console
   $ pip install flexget[deluge]
   ```
 - The version of Deluge is 1.3 or 2.0.
 
-
 ### Configuration
+
 None of the options are required, and they will all default to whatever you have set in Deluge.
 
 If you do not wish to set any of the parameters the format is:
@@ -26,35 +27,35 @@ deluge: yes
 
 ### Options
 
-| Name | Description |
-| --- | --- |
-| host | Deluge host (default *localhost*) |
-| port | Deluge port (default *58846*) |
-| username | Deluged username *(defaults to automatic client authentication if not specified)* |
-| password | Deluged password *(defaults to automatic client authentication if not specified)* |
-| config_path | If you use a non-standard deluge config folder, specifying this allows automatic authentication to work. |
-| action | The action that should be performed on this torrent. add/remove/purge (remove and delete data)/pause/resume (default *add*) |
-| path | The download location |
-| move_completed_path | The location files will be moved when torrent finishes (the location will be created if it doesn't exist). |
-| label | Label to assign to torrents in Deluge. This field can be a [Jinja expression](/guide/jinja) and is rendered before being passed to Deluge. The special value `No Label` will remove an existing label from a torrent. |
-| queue_to_top | If yes will move torrent to top of queue when added, if no will move to bottom. |
-| add_paused | If yes, will add the torrents to deluge in the paused state. |
-| max_up_speed | Sets the maximum upload speed. Must be specified as a decimal (i.e. 1.0) |
-| max_down_speed | Sets the maximum download speed. |
-| max_connections | Sets the maximum connections. |
-| max_up_slots | Sets the maximum upload slots. |
-| ratio | Sets the ratio to stop seeding at. |
-| remove_at_ratio | If yes, torrent will be removed from deluge when ratio is reached. |
-| compact | If yes, will allocate torrent in compact mode. |
-| auto_managed | If set to false torrents will be added to deluge without the automanaged flag. |
-| content_filename | Jinja template used to rename the main file and/or directory of the torrent. |
-| container_directory | Jinja template used to rename the top-level folder of the torrent. |
-| main_file_only | If yes, all files but the main file inside the torrent (the one file with greater than _main_file_ratio_% of the torrent's total size; 90% by default) will be set to 'do not download' |
-|main_file_ratio | Sets the threshold value for *main_file_only*. Expects a number between 0 and 1 (i.e. `0.85` to change to 85%). `0.9` (90%) by default.|
-| magnetization_timeout | When the timeout is set greater than 0 and a magnet URI is added, the task will wait up to the timeout (seconds) for the torrent to magnetize before continuing (Default: 0) |
-| hide_sparse_files | If *main_file_only* is set, all the other (sparse) files will be put inside a hidden subdirectory (called ".sparse_files"). On by default. |
-| keep_subs | If *main_file_only* is set, the subtitle file is also downloaded. If *content_filename* is set, the subtitle file will be renamed too. If *hide_sparse_files* is set, the subtitle will not be hidden. On by default. |
-| force_recheck | If yes, will perform a data recheck before starting a download. |
+| Name                  | Description                                                                                                                                                                                                           |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| host                  | Deluge host (default _localhost_)                                                                                                                                                                                     |
+| port                  | Deluge port (default _58846_)                                                                                                                                                                                         |
+| username              | Deluged username _(defaults to automatic client authentication if not specified)_                                                                                                                                     |
+| password              | Deluged password _(defaults to automatic client authentication if not specified)_                                                                                                                                     |
+| config_path           | If you use a non-standard deluge config folder, specifying this allows automatic authentication to work.                                                                                                              |
+| action                | The action that should be performed on this torrent. add/remove/purge (remove and delete data)/pause/resume (default _add_)                                                                                           |
+| path                  | The download location                                                                                                                                                                                                 |
+| move_completed_path   | The location files will be moved when torrent finishes (the location will be created if it doesn't exist).                                                                                                            |
+| label                 | Label to assign to torrents in Deluge. This field can be a [Jinja expression](/guide/jinja) and is rendered before being passed to Deluge. The special value `No Label` will remove an existing label from a torrent. |
+| queue_to_top          | If yes will move torrent to top of queue when added, if no will move to bottom.                                                                                                                                       |
+| add_paused            | If yes, will add the torrents to deluge in the paused state.                                                                                                                                                          |
+| max_up_speed          | Sets the maximum upload speed. Must be specified as a decimal (i.e. 1.0)                                                                                                                                              |
+| max_down_speed        | Sets the maximum download speed.                                                                                                                                                                                      |
+| max_connections       | Sets the maximum connections.                                                                                                                                                                                         |
+| max_up_slots          | Sets the maximum upload slots.                                                                                                                                                                                        |
+| ratio                 | Sets the ratio to stop seeding at.                                                                                                                                                                                    |
+| remove_at_ratio       | If yes, torrent will be removed from deluge when ratio is reached.                                                                                                                                                    |
+| compact               | If yes, will allocate torrent in compact mode.                                                                                                                                                                        |
+| auto_managed          | If set to false torrents will be added to deluge without the automanaged flag.                                                                                                                                        |
+| content_filename      | Jinja template used to rename the main file and/or directory of the torrent.                                                                                                                                          |
+| container_directory   | Jinja template used to rename the top-level folder of the torrent.                                                                                                                                                    |
+| main_file_only        | If yes, all files but the main file inside the torrent (the one file with greater than _main_file_ratio_% of the torrent's total size; 90% by default) will be set to 'do not download'                               |
+| main_file_ratio       | Sets the threshold value for _main_file_only_. Expects a number between 0 and 1 (i.e. `0.85` to change to 85%). `0.9` (90%) by default.                                                                               |
+| magnetization_timeout | When the timeout is set greater than 0 and a magnet URI is added, the task will wait up to the timeout (seconds) for the torrent to magnetize before continuing (Default: 0)                                          |
+| hide_sparse_files     | If _main_file_only_ is set, all the other (sparse) files will be put inside a hidden subdirectory (called ".sparse_files"). On by default.                                                                            |
+| keep_subs             | If _main_file_only_ is set, the subtitle file is also downloaded. If _content_filename_ is set, the subtitle file will be renamed too. If _hide_sparse_files_ is set, the subtitle will not be hidden. On by default. |
+| force_recheck         | If yes, will perform a data recheck before starting a download.                                                                                                                                                       |
 
 ### Example
 
@@ -67,6 +68,7 @@ deluge:
 ```
 
 ### Advanced
+
 Some plugins allow <plugin:set> to be applied on matched entries.
 The deluge plugin will read any of the normal parameters from the entry fields, except for deluge daemon info (host, port, username, password).
 Here is an example using the series module:
@@ -80,13 +82,13 @@ series:
       quality: 720p hdtv|webdl
       set:
         path: /media/diska/incomplete/
-        move_completed_path: "/media/diska/TV/{{series_name}}/"
+        move_completed_path: '/media/diska/TV/{{series_name}}/'
         label: 720p
     hdtv:
       quality: hdtv <720p
       set:
         path: /media/diskb/incomplete/
-        move_completed_path: "/media/diskb/TV/{{series_name}}/Season {{series_season}}/"
+        move_completed_path: '/media/diskb/TV/{{series_name}}/Season {{series_season}}/'
         label: tv
   720p:
     - name 1
@@ -103,6 +105,7 @@ deluge: yes
 The more specific set commands will override the less specific ones (i.e. the set command from name 4 will override the set values from the hdtv group.)
 
 ### Content Renaming
+
 The deluge plugin also supports another advanced feature: content file renaming. This will allow you to change the name of the main file and directory of the torrent in deluge. It will only rename a file/directory if it finds that one file in the torrent is larger than 90% (or specified value) of the total torrent content.
 
 Specifying a directory as part of the content_filename is optional. Not doing so will leave the torrent folder structure alone, just renaming the file.
@@ -114,7 +117,7 @@ series:
   settings:
     groupa:
       set:
-        content_filename: "{{series_name}} - {{series_id}} - {{quality}}"
+        content_filename: '{{series_name}} - {{series_id}} - {{quality}}'
         move_completed_path: /home/user/TV/{{series_name}}/Season {{series_season}}/
   groupa:
     - Show Name

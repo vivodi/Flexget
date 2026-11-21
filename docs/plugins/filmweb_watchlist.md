@@ -8,20 +8,20 @@ $ pip install pyfilmweb==0.1.1.1
 
 This plugin creates an [entry](/guide/entry) for each item in an Filmweb watch list.
 
-This plugin is useful for example when used in a task with the <plugin:movie_list> plugin  to add movies from your Filmweb watch list to your movie list.
+This plugin is useful for example when used in a task with the <plugin:movie_list> plugin to add movies from your Filmweb watch list to your movie list.
 
 **Notes:**
 
- * Like with other APIs used by FlexGet the Filmweb list is cached for 2 hours to avoid hammering.
+- Like with other APIs used by FlexGet the Filmweb list is cached for 2 hours to avoid hammering.
 
 ## Options
 
-| Name | Type | Required | Description |
-| --- | --- | --- | --- |
-| login | string | true | Username or email address to your account
-| password | string | true | Password to your account
-| type | enum | false | Type of entries, 'movies' or 'shows'
-| min_star | integer | false | Minimum stars for the 'movie' or 'show' to be taken into account
+| Name     | Type    | Required | Description                                                      |
+| -------- | ------- | -------- | ---------------------------------------------------------------- |
+| login    | string  | true     | Username or email address to your account                        |
+| password | string  | true     | Password to your account                                         |
+| type     | enum    | false    | Type of entries, 'movies' or 'shows'                             |
+| min_star | integer | false    | Minimum stars for the 'movie' or 'show' to be taken into account |
 
 ## Example:
 
@@ -37,6 +37,4 @@ tasks:
       - movie_list: filmweb_movies
 ```
 
-
 **Note:** Adding this to your movie tasks or preset will NOT cause movies in Filmweb's watchlist to be accepted since this is an input, not a filter.
-

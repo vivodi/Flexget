@@ -1,33 +1,33 @@
 # Pushover
+
 :::{tip}
 Pushover is a part of the [notifier](/plugins/index.md#notifier-services-output) plugin system.
 :::
-
-
 
 This plugin provides the ability to send flexget notifications via the cross-platform notification system called [Pushover](https://pushover.net/apps/clone/Flexget).
 
 ## Configuration
 
-| Option |Type|  Description | Default |
-| --- | ---| --- |---|
-| **user_key**| text| Pushover's user key. **Required.** Can also be a list.
-| api_key| text| Application's API key| Flexget's official key|
-|device|text|Target a specific device. Can also be a list|
-|url|URL|Notification URL | 
-|priority|numeric| Set message priority. Values between -2 and 2 are accepted.| `0`|
-|url_title|text|Text to be displayed as URL title 
-|sound|text|Override default notifcation sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)
-|retry|numeric|Number of seconds between notifications retries. Relevant only if priority is set to 2. Minimum is 30.
-|expire|numeirc|Number of seconds to keep notification alive. Relevant only if priority is set to 2. Minimum value is 30. Maximum value is 86400.
-|callback|URL|A callback URL to receive acknowledgement from notifications. Relevant only if priority is set to 2
-|html|yes/no|Formats the messages with HTML tags. Requires Pushover device version to be 2.3 or higher
+| Option       | Type    | Description                                                                                                                       | Default                |
+| ------------ | ------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| **user_key** | text    | Pushover's user key. **Required.** Can also be a list.                                                                            |
+| api_key      | text    | Application's API key                                                                                                             | Flexget's official key |
+| device       | text    | Target a specific device. Can also be a list                                                                                      |
+| url          | URL     | Notification URL                                                                                                                  |
+| priority     | numeric | Set message priority. Values between -2 and 2 are accepted.                                                                       | `0`                    |
+| url_title    | text    | Text to be displayed as URL title                                                                                                 |
+| sound        | text    | Override default notifcation sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)                    |
+| retry        | numeric | Number of seconds between notifications retries. Relevant only if priority is set to 2. Minimum is 30.                            |
+| expire       | numeirc | Number of seconds to keep notification alive. Relevant only if priority is set to 2. Minimum value is 30. Maximum value is 86400. |
+| callback     | URL     | A callback URL to receive acknowledgement from notifications. Relevant only if priority is set to 2                               |
+| html         | yes/no  | Formats the messages with HTML tags. Requires Pushover device version to be 2.3 or higher                                         |
 
 ### Examples
 
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 
 #### Simple notification for each accepted entry
+
 The simplest Pushover plugin configuration requires only the user key (`user_key`). This will broadcast the notification to all registered devices.
 
 ```yaml
@@ -39,6 +39,7 @@ notify:
 ```
 
 #### More advanced version
+
 ```yaml
 notify:
   entries:
@@ -46,8 +47,8 @@ notify:
     message: Episode {{series_id}}
     via:
       - pushover:
-          user_key: 
-            - o23ywmAaaxTYxn00jY2JAwQ2EeYXGt    
+          user_key:
+            - o23ywmAaaxTYxn00jY2JAwQ2EeYXGt
             - 0ydnaF3023jKadfkja9fjdkjaXfdfsaySGa
           api_key: nqC2fSOLCEyHHJcnusQtw4wqG2WbWf
           device: mobile
@@ -59,6 +60,7 @@ notify:
 ```
 
 #### Example with Jinja2 tags
+
 ```yaml
 notify:
   entries:
@@ -83,7 +85,9 @@ notify:
             {% else %}0
             {% endif %}
 ```
+
 #### Example with HTML tags
+
 ```yaml
 notify:
   entries:
@@ -97,4 +101,5 @@ notify:
       <u>word</u> - display word underlined
       <font color="blue">word</font> - display word in blue text (most colors and   hex codes permitted)
       <a href="http://example.com/">word</a> - display word as a tappable link to http://example.com/
+
 ```

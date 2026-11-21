@@ -1,13 +1,13 @@
 # mqtt
+
 :::{tip}
 MQTT is a part of the [notifier](/plugins/index.md#notifier-services-output) plugin system.
 :::
 
 ## Configuration
 
-| Option |Type|  Description | Default |
-| --- | ---| --- |---|
-
+| Option | Type | Description | Default |
+| ------ | ---- | ----------- | ------- |
 
 ### Sorry, Beautiful documentation is work-in-progress. Use this for now / fix me.
 

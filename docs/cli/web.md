@@ -1,15 +1,18 @@
 # `web`
+
 Manage web server settings
 
 ## Positional arguments
-| Argument | Option | Description |
-| --- | --- | --- |
-| `passwd` || change password for web server |
-|| `<new_password>` | New password |
-| `gentoken` || Generate a new api token |
-| `showtoken` || Show api token |
+
+| Argument    | Option           | Description                    |
+| ----------- | ---------------- | ------------------------------ |
+| `passwd`    |                  | change password for web server |
+|             | `<new_password>` | New password                   |
+| `gentoken`  |                  | Generate a new api token       |
+| `showtoken` |                  | Show api token                 |
 
 ## Examples
+
 ```console
 $ # shows the FlexGet web server API token
 $ flexget web showtoken

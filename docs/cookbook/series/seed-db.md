@@ -4,7 +4,6 @@
 
 This is rather complicated and mostly useless as series plugin will continue from next episode it sees in the feed. Some times it may get stuck to wrong older episode for example if S01E01 happens to appear as first episode FlexGet sees but the series is already going on second season. Even then you can tell FlexGet to ignore that and continue from later episodes but this may be a problematic if you have hundreds of shows. This recipe may come in handy then.
 
-
 ## Recipe
 
 This helps FlexGet learn what type of series numbering your shows have, as well as what episodes you already have. This can be accomplished by making a special task which you will run after setting up FlexGet.
@@ -31,4 +30,4 @@ Now, you can run `flexget execute --tasks seed_series_db --disable-tracking --le
 
 You can test to see if it worked by running a [`flexget series list`](/cli/series) report.
 
-*NOTE:* Be careful if you are using a global template. We do not want any output plugins (or any other plugins) to be run on this task.
+_NOTE:_ Be careful if you are using a global template. We do not want any output plugins (or any other plugins) to be run on this task.

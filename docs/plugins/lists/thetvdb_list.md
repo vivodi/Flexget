@@ -4,19 +4,19 @@
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
 
-This plugin is mainly used from the <plugin:configure_series> plugin to automatically configure FlexGet to download all of your TVDB favorites. The plugin can work as input that returns entries for all the shows you have marked as favorites at [Member Favorites](https://www.thetvdb.com/member/favorites). If TheTVDB goes down, the last known list of favorites will be used until it comes back online. 
+This plugin is mainly used from the <plugin:configure_series> plugin to automatically configure FlexGet to download all of your TVDB favorites. The plugin can work as input that returns entries for all the shows you have marked as favorites at [Member Favorites](https://www.thetvdb.com/member/favorites). If TheTVDB goes down, the last known list of favorites will be used until it comes back online.
 
 You can also add and remove shows from it, like any other managed list plugin.
 
 You configure thetvdb_list plugin with your username, account id and generated api key at TheTVDB . You can find this information on the [Member API](https://www.thetvdb.com/member/api) page after you log in. You will need to generate an api key on that page if you have not already done so.
 
-|Option|Description|
-|---|---|
-|strip_dates|If set to `yes` the trailing year will be stripped from series names that include them. For example, `Merlin (2008)` would become just `Merlin`.|
-|username|Get this from the [Dashboard -  API keys](https://thetvdb.com/dashboard/account/apikey) page|
-|account_id|Get this from the [Account - Edit Information](https://thetvdb.com/dashboard/account/editinfo) page|
-|api_key|Get this from the [Dashboard - API keys](https://thetvdb.com/dashboard/account/apikey) page|
-|language|Specify the language code to get translations of series titles. (_default_: en)|
+| Option      | Description                                                                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| strip_dates | If set to `yes` the trailing year will be stripped from series names that include them. For example, `Merlin (2008)` would become just `Merlin`. |
+| username    | Get this from the [Dashboard - API keys](https://thetvdb.com/dashboard/account/apikey) page                                                      |
+| account_id  | Get this from the [Account - Edit Information](https://thetvdb.com/dashboard/account/editinfo) page                                              |
+| api_key     | Get this from the [Dashboard - API keys](https://thetvdb.com/dashboard/account/apikey) page                                                      |
+| language    | Specify the language code to get translations of series titles. (_default_: en)                                                                  |
 
 ## Examples
 
@@ -64,5 +64,3 @@ list_add:
       api_key: <api_key>
 seen: local
 ```
-
-

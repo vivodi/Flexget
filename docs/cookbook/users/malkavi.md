@@ -4,13 +4,12 @@ After reading other users config and Flexget code, I have write my own config an
 
 I have split my config in several files and include in the main config
 
-
 **Flexget:**
-+ 2.10.12.dev
-+ Latest release: 2.10.11
+
+- 2.10.12.dev
+- Latest release: 2.10.11
 
 ## Main config
-
 
 ```yaml
 variables: secretfile.yml
@@ -19,41 +18,42 @@ templates:
     transmission:
       host: localhost
       port: 9091
-      username: "{? transmission.usr ?}"
-      password: "{? transmission.pwd ?}"
+      username: '{? transmission.usr ?}'
+      password: '{? transmission.pwd ?}'
   avisos_tarea:
     notify:
       task:
         via:
           - email:
-              from: "{? email.from ?}"
-              to: "{? email.to ?}"
+              from: '{? email.from ?}'
+              to: '{? email.to ?}'
               smtp_host: smtp.gmail.com
               smtp_port: 587
-              smtp_username: "{? email.smtp_username ?}"
-              smtp_password: "{? email.smtp_password ?}"
+              smtp_username: '{? email.smtp_username ?}'
+              smtp_password: '{? email.smtp_password ?}'
               smtp_tls: yes
           - telegram:
-              bot_token: "{? telegram.token ?}"
+              bot_token: '{? telegram.token ?}'
               parse_mode: markdown
               #parse_mode: html
               recipients:
-                - username: "{? telegram.user ?}"
+                - username: '{? telegram.user ?}'
   avisos_error:
     notify:
       abort:
         via:
           - email:
-              from: "{? email.from ?}"
-              to: "{? email.to ?}"
+              from: '{? email.from ?}'
+              to: '{? email.to ?}'
               smtp_host: smtp.gmail.com
               smtp_port: 587
-              smtp_username: "{? email.smtp_username ?}"
-              smtp_password: "{? email.smtp_password ?}"
+              smtp_username: '{? email.smtp_username ?}'
+              smtp_password: '{? email.smtp_password ?}'
               smtp_tls: yes
 
 schedules:
-  - tasks: [mis_series, animeindexfs, nyaafs, minglongfs, nyaaevermore, frozenpuya]
+  - tasks:
+      [mis_series, animeindexfs, nyaafs, minglongfs, nyaaevermore, frozenpuya]
     schedule:
       minute: 45
       hour: 7,11,15,19,23
@@ -65,7 +65,7 @@ schedules:
 web_server:
   bind: 0.0.0.0 # IP V4
   port: 8290 # Valid port number
-  ssl_certificate: 'fullchain.pem' 
+  ssl_certificate: 'fullchain.pem'
   ssl_private_key: 'privkey.pem'
   web_ui: yes # Web-UI can optionally be disabeled, only API will run
 
@@ -75,8 +75,8 @@ tasks:
       - torrent_server
       - avisos_tarea
       - avisos_error
-    include: 
-#      - series_divxatope.yml
+    include:
+      #      - series_divxatope.yml
       - series_newpct.yml
   animeindexfs:
     template:
@@ -118,7 +118,7 @@ tasks:
     priority: 1
     interval: 2 hours
     imdb_watchlist:
-      user_id: "{? imdb.user_id ?}"
+      user_id: '{? imdb.user_id ?}'
       list: watchlist
       force_language: es-es
     accept_all: yes
@@ -131,22 +131,22 @@ tasks:
     discover:
       what:
         - movie_list: wanted_movies
-#        - emit_movie_queue: yes
+      #        - emit_movie_queue: yes
       from:
-#        - divxatope: yes
+        #        - divxatope: yes
         - newpct: yes
-#        - divxatope:
-#            category: all
-#        - elitetorrent:
-#            category: all
-#        - torrentdownloadws: true
-#        - kat:
-#            category: movies
-#            verified: no
-#        - piratebay:
-#            category: video
-#            sort_by: default
-#        - torrentz: verified
+      #        - divxatope:
+      #            category: all
+      #        - elitetorrent:
+      #            category: all
+      #        - torrentdownloadws: true
+      #        - kat:
+      #            category: movies
+      #            verified: no
+      #        - piratebay:
+      #            category: video
+      #            sort_by: default
+      #        - torrentz: verified
       interval: 1 hours
       release_estimations:
         optimistic: 7 days
@@ -163,7 +163,7 @@ tasks:
       - torrent_server
       - avisos_tarea
       - avisos_error
-#      - proxyy
+    #      - proxyy
     list_match:
       from:
         - movie_list: wanted_movies
@@ -181,12 +181,10 @@ tasks:
       from: title
       reject_excluding:
         - '[Rr]ip|HDTV'
-#EOF      
-
+#EOF
 ```
 
 ## DivXATope
-
 
 ```yaml
 rss:
@@ -209,6 +207,7 @@ regexp:
 ```
 
 ## NewPCT
+
 ```yaml
 rss:
   url: http://www.newpct.com/feed/

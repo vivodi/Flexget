@@ -1,6 +1,6 @@
 # Quality
 
-Allows specifying acceptable qualities. All other qualities will be rejected. 
+Allows specifying acceptable qualities. All other qualities will be rejected.
 
 **NOTE:** If you are using another plugin with it's own quality detection, i.e. <plugin:series>, it might offer more functionality. Additionally mixing series quality options and quality plugin will cause weird behavior.
 

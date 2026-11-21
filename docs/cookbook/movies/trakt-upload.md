@@ -1,4 +1,5 @@
 # Upload movie/tv collection to trakt.tv
+
 These feeds will upload your collection to [trakt.tv](http://trakt.tv).
 
 Upload movie collection to [trakt.tv](http://trakt.tv).
@@ -8,7 +9,6 @@ I would recommend making this a separate configuration file which you manually r
 
 ```yaml
 tasks:
-
   Update-TV:
     filesystem:
       # Regex to match all video with these extensions in your collection

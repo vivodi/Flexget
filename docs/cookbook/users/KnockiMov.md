@@ -1,12 +1,13 @@
 # KnockiMov
 
 ## Flexget 1.2.313 configuration - TV & movies using showRSS and IMDB-watchlist
+
 For this to work you have to setup a few things.
 
-* Setup your favorite torrent-client and have it look in a folder for new torrents. In this configuration I use transmission.(XXX macro: "BR")
-* Find a good feed for your series. I highly recommend using showRSS [http://showrss.info](http://showrss.info)
-* You have to find your userID at IMDB look at http://www.imdb.com/user/XXXXXXXXXX/ (the XX.. is your IMDB-userID).
-* Create a new e-mail with Gmail or use your existing one for e-mailnotifications.(XXX macro: "BR") Template goes into `flexdir/templates/`
+- Setup your favorite torrent-client and have it look in a folder for new torrents. In this configuration I use transmission.(XXX macro: "BR")
+- Find a good feed for your series. I highly recommend using showRSS [http://showrss.info](http://showrss.info)
+- You have to find your userID at IMDB look at http://www.imdb.com/user/XXXXXXXXXX/ (the XX.. is your IMDB-userID).
+- Create a new e-mail with Gmail or use your existing one for e-mailnotifications.(XXX macro: "BR") Template goes into `flexdir/templates/`
 
 The watchlist you specify in this configuration have to be public for FlexGet to read it.
 
@@ -14,7 +15,7 @@ I had to make a small change to the file search_kat.py for the plugin to work as
 
 All thanks to user UnNefer for his e-mail-template from his own guide: [here](/cookbook/users/UnNefer)
 
-----
+---
 
 Below is my configuration as of 2015.06.01. Template is located at the bottom of this page to be downloaded.
 
@@ -34,7 +35,7 @@ Below is my configuration as of 2015.06.01. Template is located at the bottom of
 # First we give a global-template that will be owned by all tasks that will be run.
 # Remember to change your username, password and your host for transmission.
 # For e-mail to work, change sending/recieving e-mail and passord. This uses gMail.
-# 
+#
 #####################################################################################
 
 templates:
@@ -97,7 +98,7 @@ templates:
     # WHERE TO PUT THE TORRENTS FOR TRANSMISSION TO FIND
     download: /c/transmission/watch-dir/
     # WE DON'T WANT EXISTING EPISODES TO BE DOWNLOADED
-    # EMIT YOUR SERIES-DIR/S BELOW 
+    # EMIT YOUR SERIES-DIR/S BELOW
     exists_series: /media/Series/
     # ADD/REMOVE SERIES BELOW TO FIT YOUR NEEDS
     series:
@@ -183,5 +184,6 @@ tasks:
 ```
 
 ### Attachments
-* [html-downloaded.template](configs/KnockiMov/html-downloaded.template)
-* [config.yml.knockimov](configs/KnockiMov/config.yml.knockimov)
+
+- [html-downloaded.template](configs/KnockiMov/html-downloaded.template)
+- [config.yml.knockimov](configs/KnockiMov/config.yml.knockimov)

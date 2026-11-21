@@ -1,13 +1,14 @@
 # Delete
+
 Deletes files and/or directories from the local files ystem.
 
 Syntax:
 
-|Option|Description|
-|---|---|
-allow_dir | Allows the deletion of directories when set to true
-along | Delete additional files such as subtitles while removing the main file.<br><br>Options:<br>*extensions* - file extensions to remove<br>*subdirs* - subdirectories to search in
-clean_source | Delete this entry's parent directory if its size in MB is less than the supplied threshold after the deletion. Entry field `clean_source` can be used to override this value on a per entry basis.
+| Option       | Description                                                                                                                                                                                        |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| allow_dir    | Allows the deletion of directories when set to true                                                                                                                                                |
+| along        | Delete additional files such as subtitles while removing the main file.<br><br>Options:<br>_extensions_ - file extensions to remove<br>_subdirs_ - subdirectories to search in                     |
+| clean_source | Delete this entry's parent directory if its size in MB is less than the supplied threshold after the deletion. Entry field `clean_source` can be used to override this value on a per entry basis. |
 
 Here is an example of usage in a more comprehensive context (untested)
 

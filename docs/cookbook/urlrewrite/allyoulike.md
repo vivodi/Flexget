@@ -1,5 +1,5 @@
 # allyoulike.com urlrewriter
-    
+
 Version 0.1
 
 Rewrites urls for allyoulike.com
@@ -13,16 +13,17 @@ Therefore, it is recommended, that you configure your output to use the 'urls' f
 Below is an example configuration that uses the html plugin as input and the exec plugin as output. Note: the `~/.flexget/folderwatch folder is used by the folderwatch plugin of jDownloader to perform the actual download.
 
 ```yaml
-  html:
-    url: "http://www.allyoulike.com/category/movies/"
-    title_from: link
-    links_re:
-      - allyoulike.com/\d*/(?!renew-or-purchase|for-vip-members-only)[^/]*/$
-  exec:
-    - echo "->{{movie_name}}<-" >> "~/.flexget/folderwatch/{{title}}.crawljob"
-    - echo "text={{urls}}" >> "~/.flexget/folderwatch/{{title}}.crawljob"
-    - echo "packageName={{title}}" >> "~/.flexget/folderwatch/{{title}}.crawljob"
-    - echo autoConfirm=TRUE >> "~/.flexget/folderwatch/{{title}}.crawljob"
-    - echo autoStart=TRUE >> "~/.flexget/folderwatch/{{title}}.crawljob"
+html:
+  url: 'http://www.allyoulike.com/category/movies/'
+  title_from: link
+  links_re:
+    - allyoulike.com/\d*/(?!renew-or-purchase|for-vip-members-only)[^/]*/$
+exec:
+  - echo "->{{movie_name}}<-" >> "~/.flexget/folderwatch/{{title}}.crawljob"
+  - echo "text={{urls}}" >> "~/.flexget/folderwatch/{{title}}.crawljob"
+  - echo "packageName={{title}}" >> "~/.flexget/folderwatch/{{title}}.crawljob"
+  - echo autoConfirm=TRUE >> "~/.flexget/folderwatch/{{title}}.crawljob"
+  - echo autoStart=TRUE >> "~/.flexget/folderwatch/{{title}}.crawljob"
 ```
+
 In addition you will need to add a filtering plugin such as <plugin:list_match> or <plugin:series> to filter which content you actually want to download.

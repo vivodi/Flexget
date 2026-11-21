@@ -1,9 +1,11 @@
 # Regexp
+
 Use regular expression to Accept or Reject entries. FlexGet uses python regexp format and all matching is done case insensitive. This plugin may look a bit scary but in reality you rarely want anything more than what simple examples describe.
 
 **Note:** If you are having trouble figuring out how to create your desired regexp, [RegExr](http://www.gskinner.com/RegExr/) is a very helpful tool. You can also try [--try-regexp](/cli/execute/--try-regexp) interactively.
 
 ## Simple examples
+
 Accept entries matching regexp(s).
 
 ```yaml
@@ -23,6 +25,7 @@ regexp:
 ```
 
 ## Examples
+
 Require something to be in the title by rejecting everything that does **not** have it.
 
 ```yaml
@@ -45,12 +48,14 @@ regexp:
 ```
 
 ## Set custom path
+
 Any regexp rule can set custom path for matching entry.
 
 ### Example
+
 ```yaml
 regexp:
-  accept: 
+  accept:
     - regexp here: ~/custom/path
 ```
 
@@ -58,23 +63,28 @@ or
 
 ```yaml
 regexp:
-  accept: 
+  accept:
     - regexp here:
         path: ~/custom/path
 ```
 
 ## Search Custom Fields
+
 By default, regexp plugin will only try to match in the title and description fields of the entry. If you would like to specify custom fields to search in, you can do so either per regexp, or for the whole plugin at once. You can either list a single field to search from, or a list of fields.
 
 ### Examples
+
 Reject drama from the tvdb_genre field which is filled by <plugin:thetvdb_lookup> plugin.
+
 ```yaml
 regexp:
   reject:
     - drama:
         from: tvdb_genres
 ```
+
 Make sure all regexps only apply to title field.
+
 ```yaml
 regexp:
   accept:
@@ -85,6 +95,7 @@ regexp:
 ```
 
 ## Full syntax
+
 ```yaml
 regexp:
   <operation>:
@@ -101,21 +112,26 @@ regexp:
     [from]: # global from option
       - <entry fields> # applies to all patterns
 ```
-^[\ ]^ ^=^ ^optional^ ^|^ ^<>^ ^=^ ^value^
 
+^[\ ]^ ^=^ ^optional^ ^|^ ^<>^ ^=^ ^value^
 
 Available operations: `accept`, `reject`, `accept_excluding` and `reject_excluding`.
 Configuration may contain any number and combination of different operations.
 
 ## Operations described
+
 ### accept
+
 If any of the regexps from the list match, accept the entry.
 
 ### reject
+
 If any of the regexps from the list match, reject the entry.
 
 ### accept_excluding
+
 If any of the regexps from the list do not match, accept the entry.
 
 ### reject_excluding
+
 If any of the regexps from the list do not match, reject the entry.

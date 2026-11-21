@@ -11,6 +11,7 @@ Check the latest release you have by getting new tags with `git fetch --tags` th
 Write this version number down somewhere.
 
 ```{include} _includes/backup.md
+
 ```
 
 ## Upgrade GIT checkout
@@ -18,4 +19,5 @@ Write this version number down somewhere.
 Git users can just run `git pull`. If the dependencies have changed, you'll also have to run `uv sync` again to upgrade them. Remember to use `--group NAME` or `--all-groups` (for everything) or `uv` will uninstall unwanted dependencies which you may actually want to keep.
 
 ```{include} _includes/verify.md
+
 ```

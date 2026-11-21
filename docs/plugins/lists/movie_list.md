@@ -1,4 +1,5 @@
 # Movie List
+
 :::{tip}
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
@@ -18,7 +19,7 @@ movie_list: <name>
 Or:
 
 ```yaml
-movie_list: 
+movie_list:
   list_name: <name>
   [strip_year]: <yes|no>
 ```
@@ -26,33 +27,36 @@ movie_list:
 **Clarification**: By default, entries that are generated from `movie_list` include the movie year (if available) in the entry _title_. Using `strip_year` only affects how `movie_list` creates the entry _title_ and not how it stores it. In other words, this option is only relevant when using `movie_list` as an input, either by itself in a task or when using <plugin:discover> plugin.
 
 ### Matching
+
 When using `movie_list` with a filter like <plugin:list_match> for example, the identifiers take precedence in matching over title, meaning that if the movie has an identifier (eg. _imdb_id_) and an entry with that same identifier type and value is examined, that movie will be matched. Thus it's preferable to use a lookup plugin in the task, preferably, the same one(s) that was used to add movie to the list.
 If matching by identifiers fail, then title is [parsed](plugin:parsing) and proceeded to try to match by `movie_name` and `movie_year` fields.
 
 ## Usage
+
 As a [managed list](/plugins/index.md#managed-list) plugin it follows the same list actions, an quick example how to add entries into the list.
 
 ```yaml
 # inputs
 # filters
-list_add: 
+list_add:
   - movie_list: list name
 ```
 
 ### Fill list
 
 #### Easily from trakt
+
 ```yaml
 trakt_list:
   username: traktusername
   list: watchlist
-  type: movies 
+  type: movies
 accept_all: yes
 list_add:
   - movie_list: movies
 ```
 
-This will add all accepted entries to an `movie_list` with the name `movies`. It then later be used as an input itself. CLI tools will default to list name `movies` if nothing is given so that is convenient name if you only have one list, with multiple lists you probably want something more descriptive. This created `movies` list can then be used a base to filter on with other tasks. 
+This will add all accepted entries to an `movie_list` with the name `movies`. It then later be used as an input itself. CLI tools will default to list name `movies` if nothing is given so that is convenient name if you only have one list, with multiple lists you probably want something more descriptive. This created `movies` list can then be used a base to filter on with other tasks.
 
 #### With multiple inputs
 
@@ -60,7 +64,7 @@ This will add all accepted entries to an `movie_list` with the name `movies`. It
 trakt_list:
   username: traktusername
   list: watchlist
-  type: movies 
+  type: movies
 imdb_list:
   login: email@123.com
   password: flexget
@@ -84,6 +88,7 @@ download: /path/to/download
 <plugin:quality> is used to weed out any unwanted qualities. <plugin:imdb_lookup> is required for entries to be matched with movie_list.
 
 ### With discover
+
 ```yaml
 discover-movies:
   discover:
@@ -105,7 +110,7 @@ discover-movies:
 discover-movies:
   discover:
     what:
-      - movie_list: 
+      - movie_list:
           list_name: movies
           strip_year: yes
     from:
@@ -126,6 +131,6 @@ Plugin <plugin:seen> needs to be disabled since all the titles that movie queue 
 
 See [movie-list commandline](/cli/movie-list) how to view and manage the list via commandline.
 
-
 ## Movie List API
+
 `movie_list` plugin has full API support. See [API post](/guide/api) for details

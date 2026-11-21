@@ -1,4 +1,5 @@
 # Input CSV
+
 Adds support for CSV format (comma-delimited only). Configuration may seem a bit complex,
 but this has advantage of being universal solution regardless of CSV
 and internal entry fields.
@@ -18,8 +19,8 @@ Example DB-fansubs:
 csv:
   url: http://www.dattebayo.com/t/dump
   values:
-    title: 3  # title is in 3rd field
-    url: 1    # download url is in 1st field
+    title: 3 # title is in 3rd field
+    url: 1 # download url is in 1st field
 ```
 
 Example with local file:

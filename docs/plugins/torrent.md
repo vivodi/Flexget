@@ -13,8 +13,8 @@ The `torrent` plugin automatically detects, validates, and parses downloaded `.t
 
 When an accepted entry has an associated downloaded file that is identified as a torrent, the plugin performs two integrity checks:
 
-* **Content length check:** If the server reported a `content-length`, the plugin verifies that the downloaded file size matches it.
-* **Syntax check:** The plugin parses the file to ensure it is a valid, uncorrupted torrent.
+- **Content length check:** If the server reported a `content-length`, the plugin verifies that the downloaded file size matches it.
+- **Syntax check:** The plugin parses the file to ensure it is a valid, uncorrupted torrent.
 
 If either check fails, the entry is marked as **failed** and the temporary file is automatically deleted.
 
@@ -22,8 +22,9 @@ If either check fails, the entry is marked as **failed** and the temporary file 
 
 The plugin ensures every torrent entry has a clean `filename` ending in `.torrent`:
 
-* If a `filename` is already set (for example, by the `download` plugin) but lacks the `.torrent` extension, `.torrent` is appended.
-* If no `filename` is set, one is automatically generated:
+- If a `filename` is already set (for example, by the `download` plugin) but lacks the `.torrent` extension, `.torrent` is appended.
+- If no `filename` is set, one is automatically generated:
+
 1. It starts with the entry's `title`.
 2. If the torrent contains a **single file** whose name is longer than the entry title, that filename (without its original extension) is used instead.
 3. Slashes (`/`) and spaces are replaced with underscores (`_`), and zero-width spaces (`\u200b`) are removed.
@@ -37,11 +38,11 @@ During the output phase, if another plugin has modified the parsed `torrent` obj
 
 Once a torrent file is successfully parsed, the following fields are added to the entry for use by other plugins or templates:
 
-| Field | Description |
-| --- | --- |
-| `torrent` | The parsed `Torrent` object representing the file's contents and metadata. |
-| `torrent_info_hash` | The unique info hash of the torrent. |
-| `filename` | The normalized filename guaranteed to end with `.torrent`. |
+| Field               | Description                                                                |
+| ------------------- | -------------------------------------------------------------------------- |
+| `torrent`           | The parsed `Torrent` object representing the file's contents and metadata. |
+| `torrent_info_hash` | The unique info hash of the torrent.                                       |
+| `filename`          | The normalized filename guaranteed to end with `.torrent`.                 |
 
 ```{tip}
 You can reference `{{ torrent_info_hash }}` or `{{ filename }}` in Jinja2 templates for downstream plugins (such as notifications or custom output plugins).

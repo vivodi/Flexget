@@ -14,10 +14,11 @@ Finally a crontab allows you to periodically email yourself what has been downlo
 
 #############################################################################
 
-FLEXGET config.yml: 
+FLEXGET config.yml:
 everything in with CHANGE-infront needs to be replaced
 
 #############################################################################
+
 ```yaml
 templates:
   DELUGE:
@@ -30,32 +31,31 @@ templates:
       removeatratio: yes
       maxupspeed: 10000.0
       maxdownspeed: 15000.0
-        
 
   RSS-SERIES:
     inputs:
-    - rss: CHANGE-MYRSSFEEDSFORSERIES-1
-    - rss: CHANGE-MYRSSFEEDSFORSERIES-2
-    
+      - rss: CHANGE-MYRSSFEEDSFORSERIES-1
+      - rss: CHANGE-MYRSSFEEDSFORSERIES-2
+
   RSS-MOVIES:
     inputs:
-    - rss: CHANGE-MYRSSFEEDSFORMOVIES-1
-    - rss: CHANGE-MYRSSFEEDSFORMOVIES-2
-    
+      - rss: CHANGE-MYRSSFEEDSFORMOVIES-1
+      - rss: CHANGE-MYRSSFEEDSFORMOVIES-2
+
   TRAKT-SERIES:
     configure_series:
       settings:
         quality: 720p
       from:
         inputs:
-        - trakt_list:
-            username: CHANGE-USERNAME-1
-            list: watchlist
-            type: shows
-        - trakt_list:
-            username: CHANGE-USERNAME-2
-            list: watchlist
-            type: shows        
+          - trakt_list:
+              username: CHANGE-USERNAME-1
+              list: watchlist
+              type: shows
+          - trakt_list:
+              username: CHANGE-USERNAME-2
+              list: watchlist
+              type: shows
     metainfo_series: yes
 
 tasks:
@@ -67,29 +67,28 @@ tasks:
       - TRAKT-SERIES
     set:
       path: '/media/incoming/' # CHANGE TO WHATEVER PATH YOU PREFER
-          
-        
+
   QUEUE-MOVIES:
     priority: 2
     inputs:
-    - trakt_list:
-        username: CHANGE-USERNAME-1
-        list: watchlist
-        type: movies
-    - trakt_list:
-        username: CHANGE-USERNAME-1
-        list: watchlist
-        type: movies
-    - imdb_list:
-        user_id: CHANGE-USERID-1
-        list: watchlist
-    - imdb_list:
-        user_id: CHANGE-USERID-2
-        list: watchlist
+      - trakt_list:
+          username: CHANGE-USERNAME-1
+          list: watchlist
+          type: movies
+      - trakt_list:
+          username: CHANGE-USERNAME-1
+          list: watchlist
+          type: movies
+      - imdb_list:
+          user_id: CHANGE-USERID-1
+          list: watchlist
+      - imdb_list:
+          user_id: CHANGE-USERID-2
+          list: watchlist
     accept_all: yes
     movie_queue: add
     exists_movie:
-      path: /media/plex/hdtv/   # REPLACE WITH WHERE YOUR MOVIE ARCHIVE IS KEPT, THIS DETECTS MOVIES YOU ALREADY HAVE INSTEAD OF DOWNLOADING THEM AGAIN.
+      path: /media/plex/hdtv/ # REPLACE WITH WHERE YOUR MOVIE ARCHIVE IS KEPT, THIS DETECTS MOVIES YOU ALREADY HAVE INSTEAD OF DOWNLOADING THEM AGAIN.
       type: dirs
       allow_different_qualities: no
       lookup: imdb
@@ -102,7 +101,7 @@ tasks:
       - DELUGE
     quality: 1080p
     set:
-      path: '/media/incoming/'  # CHANGE TO WHATEVER YOU PREFER
+      path: '/media/incoming/' # CHANGE TO WHATEVER YOU PREFER
 
   MOVIES-BACKFILL:
     priority: 10
@@ -114,19 +113,18 @@ tasks:
         - emit_movie_queue: yes
       from:
         - piratebay:
-            category: "highres movies"
+            category: 'highres movies'
             sort_by: seeds
       interval: 7 days
     quality: 1080p bluray h264
     movie_queue: accept
     set:
-      path: '/media/incoming/'  # CHANGE TO WHATEVER YOU PREFER
-
+      path: '/media/incoming/' # CHANGE TO WHATEVER YOU PREFER
 ```
 
 #############################################################################
 
-UNRAR and COPY execute.php script: 
+UNRAR and COPY execute.php script:
 in deluge, activate the "execute" plugin. Add a rule to execute this script each time a download finishes. Deluge seems to have to be restarted to activate the rule.
 
 #############################################################################
@@ -200,7 +198,7 @@ if ( empty($matches) ) {
 	// if it's in non-unix format with whitespaces, remove these..
 	$target = $movie_path.str_replace(' ', '_',$torrent_name);
 	logexec("mkdir", $target);
-	
+
 	if ( glob($torrent_path.$torrent_name."/*.mkv") ) {
 		logger("movie is already in mvk format, copying: ".$target);
 		logexec("cp ".escapeshellarg($torrent_path.$torrent_name)."/*.mkv", $target);
@@ -225,7 +223,7 @@ if ( empty($matches) ) {
 	logexec("rm -rf ".escapeshellarg($target)."/*.sfv");
 
 } else {
-	
+
 	if ( preg_match('/^(.*)s(\d+)[e](/e)(\d+)/i', strtolower($torrent_name), $res) ) {
 		$name = trim($res[1](/1), ".");
 		$season = str_pad($res[2](/2), 2, "0", STR_PAD_LEFT);

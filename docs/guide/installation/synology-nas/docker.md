@@ -23,9 +23,10 @@ The rest of this page will assume a UID of 1234.
 
 ## Build a FlexGet image
 
-Create a new directory on your NAS (doesn't really matter where) and copy these two files there. You'll use them to create your image. 
+Create a new directory on your NAS (doesn't really matter where) and copy these two files there. You'll use them to create your image.
 
 `Dockerfile`
+
 ```dockerfile
 FROM     python:alpine
 
@@ -53,6 +54,7 @@ CMD      ["./start.sh"]
 ```
 
 `start.sh`
+
 ```sh
 #!/bin/sh
 if [ -f ~/.flexget/.config-lock ]; then
@@ -85,6 +87,7 @@ FlexGet and Transmission make a great pair; FlexGet decides what .torrents to gr
 As above, copy the file below into its own directory (not the one you used for FlexGet). Note, the download folder in the container starts with a capital D!
 
 `Dockerfile`
+
 ```dockerfile
 FROM        alpine
 
@@ -130,9 +133,9 @@ alpine              latest              76da55c8019d        2 weeks ago         
 
 The provided Dockerfiles use the `VOLUME` directive to create points at which we can mount the host's filesystem into that of our containers. This is very handy:
 
-* It lets us keep config files on the host, which makes them much easier to edit.
-* It lets data created by the containers outlive them. For the purposes of this guide, we want to store our finished torrents in a Shared Folder. We also want our torrent data and metadata to persist even if we have to delete or replace the Transmission container for some reason (e.g. updates).
-* It's a simple way to let two different containers share access to a single directory. FlexGet can download .torrent files directly into Transmission's watch directory.
+- It lets us keep config files on the host, which makes them much easier to edit.
+- It lets data created by the containers outlive them. For the purposes of this guide, we want to store our finished torrents in a Shared Folder. We also want our torrent data and metadata to persist even if we have to delete or replace the Transmission container for some reason (e.g. updates).
+- It's a simple way to let two different containers share access to a single directory. FlexGet can download .torrent files directly into Transmission's watch directory.
 
 The `docker run` commands you need to launch each container are below. Note that once you've launched a container, `docker stop` and `docker start` are used to control its state.
 
@@ -173,24 +176,24 @@ Choose a password you'll use to access the Transmission web UI and then change t
 
 ```json
 {
-    "blocklist-enabled": true,
-    "blocklist-url": "http://john.bitsurge.net/public/biglist.p2p.gz",
-    "download-dir": "/home/transmission/Downloads",
-    "incomplete-dir": "/home/transmission/incomplete",
-    "incomplete-dir-enabled": true,
-    "rpc-authentication-required": true,
-    "rpc-bind-address": "0.0.0.0",
-    "rpc-enabled": true,
-    "rpc-password": "password",
-    "rpc-port": 9091,
-    "rpc-url": "/transmission/",
-    "rpc-username": "you",
-    "rpc-whitelist": "127.0.0.1",
-    "rpc-whitelist-enabled": false,
-    "start-added-torrents": true,
-    "trash-original-torrent-files": true,
-    "watch-dir": "/home/transmission/watch",
-    "watch-dir-enabled": true
+  "blocklist-enabled": true,
+  "blocklist-url": "http://john.bitsurge.net/public/biglist.p2p.gz",
+  "download-dir": "/home/transmission/Downloads",
+  "incomplete-dir": "/home/transmission/incomplete",
+  "incomplete-dir-enabled": true,
+  "rpc-authentication-required": true,
+  "rpc-bind-address": "0.0.0.0",
+  "rpc-enabled": true,
+  "rpc-password": "password",
+  "rpc-port": 9091,
+  "rpc-url": "/transmission/",
+  "rpc-username": "you",
+  "rpc-whitelist": "127.0.0.1",
+  "rpc-whitelist-enabled": false,
+  "start-added-torrents": true,
+  "trash-original-torrent-files": true,
+  "watch-dir": "/home/transmission/watch",
+  "watch-dir-enabled": true
 }
 ```
 

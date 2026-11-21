@@ -3,20 +3,23 @@
 This plugin allows you to reorder the built-in [qualities](/guide/qualities) in a simple fashion. Qualities can only be reordered within the same quality type eg. a codec cannot be above a resolution.
 
 ## Config
+
 ```yaml
-  reorder_quality:
-    <name>:
-      above|below: <another name>
+reorder_quality:
+  <name>:
+    above|below: <another name>
 ```
 
 ## Example
+
 This example will prefer webrip over hdtv.
+
 ```yaml
-  download-task:
-    rss: ...
-    series:
-      - WebRipRules
-    reorder_quality:
-      webrip:
-        above: hdtv
+download-task:
+  rss: ...
+  series:
+    - WebRipRules
+  reorder_quality:
+    webrip:
+      above: hdtv
 ```

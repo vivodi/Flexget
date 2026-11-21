@@ -1,13 +1,16 @@
 # Table / list styles
+
 Nearly all lists in the FlexGet [CLI](/cli/index) support the following arguments for styling.
 
 ## Arguments
-| Argument | Description |
-| --- | --- |
-| `--table-type {plain,porcelain,github,single,double}` | Select output table style |
-| `--porcelain` | Make the output parseable. Similar to using `--table-type porcelain` |
+
+| Argument                                              | Description                                                          |
+| ----------------------------------------------------- | -------------------------------------------------------------------- |
+| `--table-type {plain,porcelain,github,single,double}` | Select output table style                                            |
+| `--porcelain`                                         | Make the output parseable. Similar to using `--table-type porcelain` |
 
 ## Examples
+
 ```console
 $ # use the porcelain table style
 $ flexget series list --porcelain

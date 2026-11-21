@@ -29,6 +29,7 @@ If you are less comfortable with the command line, you may find this method easi
 Follow the homepage instructions to add synocommunity to your NAS, and then install Python and FlexGet through the web interface. The config file is located at `/usr/local/flexget/var/config.yml` on DSM v6 and at `/var/packages/flexget/target/share/config.yml` on DSM v7 RC.
 
 ## Next step
+
 ```{toctree}
 :maxdepth: 1
 scheduling

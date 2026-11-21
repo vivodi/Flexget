@@ -1,4 +1,5 @@
 # Quality timeframe for movies
+
 The <plugin:series> plugin has timeframe functionality which allows download to wait certain time for better quality to appear. There isn't this kind of plugin for movies, but it can be achieved with some clever use of <plugin:delay> plugin.
 
 **Example:**
@@ -13,13 +14,12 @@ templates:
     download: ~/torrents/movies/
 
 tasks:
-
   feed-1080p:
     template: movies
     priority: 1
     rss: http://example.com/feed.rss
     quality: 1080p
-  
+
   feed-720p:
     template: movies
     priority: 2

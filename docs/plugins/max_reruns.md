@@ -5,13 +5,13 @@ Simple plugin that limits the number of reruns a specific task is allowed to per
 ## Example
 
 ```yaml
-  download-task:
-    series:
-      - Some Awesome Show
-    discover:
-      what:
-        - next_series_episodes: yes
-      from:
-        - some_search_plugin: yes
-    max_reruns: 3
+download-task:
+  series:
+    - Some Awesome Show
+  discover:
+    what:
+      - next_series_episodes: yes
+    from:
+      - some_search_plugin: yes
+  max_reruns: 3
 ```

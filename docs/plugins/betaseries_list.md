@@ -1,11 +1,12 @@
 # betaseries list
+
 This plugin creates an [Entry](/guide/entry) for each serie a betaseries member follows.
 
 This plugin is useful for when used in a task with the <plugin:configure_series> plugin to add series from your betaseries watchlist.
 
-**Notes:** 
+**Notes:**
 
- * Like with other APIs used by FlexGet the betaseries list is cached for 2 hours to avoid hammering.
+- Like with other APIs used by FlexGet the betaseries list is cached for 2 hours to avoid hammering.
 
 **Example:**
 
@@ -33,5 +34,5 @@ configure_series:
       api_key: xxxxx
       members:
         - some_name
-        - another_guy            
+        - another_guy
 ```

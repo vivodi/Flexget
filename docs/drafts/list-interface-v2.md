@@ -1,4 +1,5 @@
 # Refactor list usage
+
 Just some ideas ...
 
 Alternative to add_list, remove_list
@@ -18,8 +19,8 @@ manage_list
         type: movies
 ```
 
-
 ## list_accept, list_reject, list_queue mess
+
 ```yaml
 match_list:
   from:

@@ -1,10 +1,13 @@
 # Scheduling
+
 ## Edit crontab
-FlexGet is meant to be executed the from a user's own crontab, **not** from /etc/crontab (root). Although this is possible it is highly discouraged. 
+
+FlexGet is meant to be executed the from a user's own crontab, **not** from /etc/crontab (root). Although this is possible it is highly discouraged.
 
 See [http://forum.synology.com/enu/viewtopic.php?f=39&t=13473](http://forum.synology.com/enu/viewtopic.php?f=39&t=13473) for details of how to setup scheduling for users other than root.
 
 Create a new user, crontab. As root, create a file named 'crontab' in crontab's home directory containing:
+
 ```text
 @hourly crontab /path/to/flexget --cron
 ```
@@ -22,8 +25,9 @@ Where 30 is the number of minutes between executions.
 Add the crontab to /usr/syno/etc/rc.d/S04crond.sh as described in the link above.
 
 To start or stop cron, use the commands:
+
 ```console
-$ /usr/syno/etc.defaults/rc.d/S04crond.sh stop 
+$ /usr/syno/etc.defaults/rc.d/S04crond.sh stop
 $ /usr/syno/etc.defaults/rc.d/S04crond.sh start
 ```
 

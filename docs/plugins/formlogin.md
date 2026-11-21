@@ -1,4 +1,5 @@
 # Form Login
+
 Log in to a site using a webform
 
 This plugin requires the mechanicalsoup library. To install it, run:
@@ -8,6 +9,7 @@ $ pip install mechanicalsoup
 ```
 
 ## Example
+
 ```yaml
 form:
   url: http://example.com/login.php
@@ -16,6 +18,7 @@ form:
 ```
 
 ## Example 2
+
 The login module just performs the login, you need to use other plugins to process content from the site:
 
 ```yaml
@@ -31,12 +34,13 @@ regexp:
 ```
 
 ## Options
+
 All options except for the API key are optional
 
-| Name | Description |
-| --- | --- |
-| form | URL to the login form |
-| username | Username to the site |
-| password | Password |
+| Name      | Description                                  |
+| --------- | -------------------------------------------- |
+| form      | URL to the login form                        |
+| username  | Username to the site                         |
+| password  | Password                                     |
 | userfield | Name of the username field if not 'username' |
 | passfield | Name of the password field if not 'password' |

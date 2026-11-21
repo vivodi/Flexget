@@ -19,7 +19,7 @@ secrets: secrets.yml
 templates:
   global:
     regexp:
-      reject: 
+      reject:
         - SWESUB
         - FRENCH
         - RUS
@@ -34,7 +34,7 @@ templates:
       - tmdb_name
       - tmdb_year
     discover:
-      what: 
+      what:
         - emit_movie_queue: yes
       from:
         # - torrentz: verified
@@ -154,7 +154,7 @@ tasks:
       username: '{{ secrets.transmission.username }}'
       password: '{{ secrets.transmission.password }}'
       transmission_seed_limits: yes
-      enabled: yes 
+      enabled: yes
   SeriesQueue:
     priority: 7
     trakt_emit:
@@ -207,7 +207,7 @@ tasks:
       password: '{{ secrets.trakt.password }}'
       list: Following
   Sort_Series:
-    find: 
+    find:
       path: /PlexMediaServer/Downloading/Series
       regexp: '.*\.(avi|mkv|mp4)$'
       recursive: yes
@@ -229,7 +229,7 @@ tasks:
     pushbullet:
       apikey: '{{ secrets.pushbullet.APIkey }}'
       title: "Serie Sorted"
-      body: "{{ tvdb_series_name }} - S{{ series_season|pad(2)}}E{{ series_episode|pad(2) }} was completed and moved into the correct folder." 
+      body: "{{ tvdb_series_name }} - S{{ series_season|pad(2)}}E{{ series_episode|pad(2) }} was completed and moved into the correct folder."
 schedules:
   - tasks: [MovieQueue, MoviesSearch1080pandhdtv, MoviesSearch720pandhdtv, MoviesSearch720p, MoviesSearchhdtv, MoviesSearchOther]
     interval:

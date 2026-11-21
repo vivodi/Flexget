@@ -1,4 +1,5 @@
 # Microsoft Teams
+
 :::{tip}
 Microsoft Teams is a part of the [notifier](/plugins/index.md#notifier-services-output) plugin system.
 :::
@@ -7,16 +8,15 @@ This plugin allows Flexget to send notifications to a [Microsoft Teams](https://
 
 ## Configuration
 
-| Option |Type|  Description | Default |
-| --- | ---| --- |---|
-|**web_hook_url**|URL|Web hook URL. **Required**
-|title|text|Message title
-|message|text|Message to be sent
-|theme_color|text|Set message color
-
-
+| Option           | Type | Description                | Default |
+| ---------------- | ---- | -------------------------- | ------- |
+| **web_hook_url** | URL  | Web hook URL. **Required** |
+| title            | text | Message title              |
+| message          | text | Message to be sent         |
+| theme_color      | text | Set message color          |
 
 ## Examples
+
 :::{warning}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
@@ -28,7 +28,7 @@ notify:
   entries:
     via:
       - ms_teams:
-          web_hook_url:  https://outlook.office.com/webhook/XXXXXXXXXXXXXXXXXZZZZZZZZZZZZZ
+          web_hook_url: https://outlook.office.com/webhook/XXXXXXXXXXXXXXXXXZZZZZZZZZZZZZ
           title: Flexget
           message: Accepted title {{title}}
 ```

@@ -4,17 +4,17 @@
 
 This config runs tasks to perform the following actions:
 
-1) Grab an RSS feed, download desired series from it, and download the .torrent files to a watched folder
-2) Grab an RSS feed, download all items from it, and download the .torrent files to a watched folder
-3) Use the <plugin:decompress> plugin to check the seeding folder for .rar files, and extract them to a "new videos" folder
-4) Check the seeding folder for completed .avi, .mkv. or .mp4 files, and copy them to a "new videos" folder
-5) Check the "new videos" folder for TV show files, and clean up the naming style
+1. Grab an RSS feed, download desired series from it, and download the .torrent files to a watched folder
+2. Grab an RSS feed, download all items from it, and download the .torrent files to a watched folder
+3. Use the <plugin:decompress> plugin to check the seeding folder for .rar files, and extract them to a "new videos" folder
+4. Check the seeding folder for completed .avi, .mkv. or .mp4 files, and copy them to a "new videos" folder
+5. Check the "new videos" folder for TV show files, and clean up the naming style
 
 The config is styled towards running on Mac OS X, but should be easily modified for any OS.
 
 Each task will send a Prowl notification on completion. A secrets file is used for confidentiality and ease of repetition.
 
-Some TV show files on my site-of-choice come named *series.name.xyy.quality.ext* instead of *series.name.SxxEyy.quality.ext*. The "Rename Copied TV Shows" task uses regexp supplied by the "renameshows" template to reformat everything to *Series Name.SxxEyy.quality.ext*. Because it places the renamed file in to the same folder, the <plugin:seen> plugin actions the file twice. You could move the files to another folder to avoid this - I've chosen not to. Seen is also run in local mode to avoid messing up episode order or erroneously skipping files.
+Some TV show files on my site-of-choice come named _series.name.xyy.quality.ext_ instead of _series.name.SxxEyy.quality.ext_. The "Rename Copied TV Shows" task uses regexp supplied by the "renameshows" template to reformat everything to _Series Name.SxxEyy.quality.ext_. Because it places the renamed file in to the same folder, the <plugin:seen> plugin actions the file twice. You could move the files to another folder to avoid this - I've chosen not to. Seen is also run in local mode to avoid messing up episode order or erroneously skipping files.
 
 Finally, because we have a [Mac OS X LaunchAgent](/guide/installation/macos/index) calling the script every 15 minutes, the <plugin:scheduler> plugin is turned off.
 
@@ -31,7 +31,7 @@ schedules: no
 templates:
   tv:
     download: ~/Downloads/AutoDownload/
-    exists_series: 
+    exists_series:
       - /Volumes/Three over Two/TV Shows/
       - ~/Desktop/Downloaded Videos/
 # The main shows to download go here
@@ -93,7 +93,7 @@ templates:
 tasks:
   Site x264 SD Downloads:
     rss: https://site/torrents/rss?u={{ secrets.site.usr }};tp={{ secrets.site.pwd }};l79;download
-    template: 
+    template:
       - tv
       - shows
     prowl:
@@ -110,7 +110,7 @@ tasks:
   seed_series_db:
     find:
       regexp: .*(avi|mkv|mp4)$
-      path: 
+      path:
         - /Volumes/Three over Two/TV Shows/
         - ~/Desktop/Downloaded Videos/
       recursive: yes

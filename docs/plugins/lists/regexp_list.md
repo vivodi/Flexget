@@ -1,4 +1,5 @@
 # Regexp List
+
 :::{tip}
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
@@ -6,11 +7,13 @@ This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 It is a list of strings that represent regular expressions to be used for matching entries. The matching is case insensitive and only match single lines (no newline matching etc).
 
 ## Config
+
 ```yaml
 regexp_list: <NAME>
 ```
 
 ## Usage
+
 Maintain a list of regular expressions instead of writing them out in the config. Since it is a [managed list](/plugins/index.md#managed-list) plugin, you can use other list plugins to populate the regexp_list.
 
 Below is an example that converts a list of series from a <plugin:trakt_list> to a list of regular expressions that can be used to match entries from RSS feeds. Useful if you don't care about series tracking.
@@ -26,7 +29,7 @@ tasks:
       strip_dates: yes
     list_add:
       - regexp_list: series_regexp
-    manipulate:  # example: Pioneer One becomes pioneer.*one.*s\d{2}e\d{2}
+    manipulate: # example: Pioneer One becomes pioneer.*one.*s\d{2}e\d{2}
       - title:
           replace:
             regexp: '$'
@@ -36,7 +39,7 @@ tasks:
             regexp: ' '
             format: '.*'
     accept_all: yes
-    
+
   download-with-regexp:
     rss: https://some.url.com/rss
     list_match:
@@ -48,4 +51,5 @@ tasks:
 ```
 
 ## CLI
+
 You can also [interact with regexp_list](/cli/regexp-list) via command line.

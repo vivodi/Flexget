@@ -1,15 +1,15 @@
 # Best Quality
-The best_qality plugin will sort entries, grouped by an identifier, and allow action on the best quality and lower qualities. 
+
+The best_qality plugin will sort entries, grouped by an identifier, and allow action on the best quality and lower qualities.
 
 ## Settings
 
-| Option | Default | Description |
-| --- | --- | --- |
-| identified_by | auto | Define how entries are identified to be a same content, default value `auto` uses entry `media_id` [field](/guide/entry). Supports [Jinja Template](/guide/jinja). |
-| on_best | do_nothing | The action to preform on which has the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering))  but allow it to by handled by other plugins. |
-| on_lower | reject | The action to preform on entries which are lower then the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering))  but allows it to by handled by other plugins. |
-| single_best | yes | Consider only the first one as the best entry. |
-
+| Option        | Default    | Description                                                                                                                                                                                     |
+| ------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| identified_by | auto       | Define how entries are identified to be a same content, default value `auto` uses entry `media_id` [field](/guide/entry). Supports [Jinja Template](/guide/jinja).                              |
+| on_best       | do_nothing | The action to preform on which has the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allow it to by handled by other plugins.                     |
+| on_lower      | reject     | The action to preform on entries which are lower then the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allows it to by handled by other plugins. |
+| single_best   | yes        | Consider only the first one as the best entry.                                                                                                                                                  |
 
 ## Syntax:
 
@@ -45,7 +45,7 @@ You can override the format using [Jinja Templates](/guide/jinja).
 
 ```yaml
 best_quality:
-  identified_by: "{{ some_identifying_field }}"
+  identified_by: '{{ some_identifying_field }}'
 ```
 
 ### Example with <plugin:timeframe> and <plugin:upgrade>

@@ -1,4 +1,5 @@
 # Only New
+
 Process only new entries.
 
 **NOTE:** This plugin is not needed on tasks just using the rss plugin as input. The rss plugin has (more efficient) built-in functionality that makes this plugin redundant.

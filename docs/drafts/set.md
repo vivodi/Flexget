@@ -1,4 +1,5 @@
 # Set 2.0
+
 ```yaml
 set:
   FIELD_NAME: <string format>
@@ -15,7 +16,6 @@ set:
 set:
   path: /foo/bar/%(series_name)s/
 ```
-
 
 **Advanced example:**
 

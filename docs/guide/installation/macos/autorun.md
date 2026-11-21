@@ -1,13 +1,16 @@
 # Autorun
 
 ## Configure
+
 Follow the [configuration tutorial](/guide/configuration/index) and make a basic configuration file as a starting point. You'll need it before setting up the daemon to run at startup.
 
 ## Autorun
+
 There are two options for launching FlexGet as a daemon at startup. You can use the macOS launcher package, or setup a launch agent.
 
 ### Launcher Package
-Please note that the launcher package *was not created, and is not maintained, by Flexget*. Questions or issues regarding the app bundle should be directed to the [issues page](https://github.com/tubedogg/FlexgetDaemon/issues).
+
+Please note that the launcher package _was not created, and is not maintained, by Flexget_. Questions or issues regarding the app bundle should be directed to the [issues page](https://github.com/tubedogg/FlexgetDaemon/issues).
 
 The launcher package simply reads your `~/.bash_profile` file and starts the FlexGet daemon.
 
@@ -15,19 +18,19 @@ The launcher package simply reads your `~/.bash_profile` file and starts the Fle
 2. Unzip it and move it to your Applications folder (or anywhere you'd like).
 3. Add it to System Preferences > Users > \<your user\> > Startup Items.
 
-
 ### Launch Agent
+
 Create /Users/USERNAME/Library/LaunchAgents/com.flexget.plist with:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-<dict>  
+<dict>
 	<key>Label</key>
 	<string>com.flexget</string>
 	<key>ProgramArguments</key>
-	<array> 
+	<array>
 		<string>/usr/local/bin/flexget</string>
 		<string>--cron</string>
 		<string>execute</string>

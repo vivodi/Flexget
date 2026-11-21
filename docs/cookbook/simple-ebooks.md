@@ -1,5 +1,7 @@
 # A simple ebook recipe
+
 ## Using download plugin
+
 This recipe uses the regexp plugin to download torrents from an rss feed to a specified path.
 
 ```yaml
@@ -13,4 +15,4 @@ tasks:
     download: /path/to/torrents/
 ```
 
-Uses plugins:  <plugin:regexp>,<plugin:download>
+Uses plugins: <plugin:regexp>,<plugin:download>

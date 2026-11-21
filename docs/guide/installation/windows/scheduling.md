@@ -1,6 +1,7 @@
 # Scheduling
 
 ## Configure
+
 Follow the [configuration tutorial](/guide/configuration/index) and make a basic configuration file as a starting point.
 
 ### Windows-specific tips
@@ -10,9 +11,10 @@ You can place the configuration file anywhere you like. One good place is `C:\Do
 If you opt later you'll need to specify the configuration file explicitly with `flexget -c <config>` if you run FlexGet from anywhere else than this directory. This applies also if you use different name than `config.yml`.
 
 ## Scheduling
+
 Now, let's get FlexGet to run once per hour!
 
-Open *Scheduling Tasks* from windows *Control panel*.
+Open _Scheduling Tasks_ from windows _Control panel_.
 
 **1.** Create new Task
 
@@ -24,12 +26,13 @@ Open *Scheduling Tasks* from windows *Control panel*.
 
 **3.** Command to execute. If you stored `config.yml` under `Documents and Settings\<user profile>\flexget\` then the `Start in` is not necessary. \\
 **NOTE:**
+
 - If you would like to avoid the cmd window popup, you can use the `flexget-headless` executable instead of plain `flexget`.
 - If you have not added the python scripts folder to your PATH environment variable, you should use the full path to flexget in this step. i.e. `C:\Python26\Scripts\flexget-headless.exe --cron execute` for python 2.6
 
 ![](images/scheduling-3.png)
 
-**4.** Go into *Schedule* tab. And press *Advanced* button.
+**4.** Go into _Schedule_ tab. And press _Advanced_ button.
 
 ![](images/scheduling-4.png)
 

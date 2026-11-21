@@ -1,5 +1,7 @@
 # Recipes for series
+
 ## Good starting points
+
 ```{toctree}
 :maxdepth: 1
 simple-series
@@ -8,6 +10,7 @@ set-path
 ```
 
 ## More advanced recipes
+
 ```{toctree}
 :maxdepth: 1
 trakt-manager
@@ -37,8 +40,9 @@ duplicates-and-nukes
 :::{seealso}
 [](../movies/trakt-upload)
 :::
- 
-## Resources
-*Torrent feeds*
 
- * http://eztv.ag/ezrss.xml
+## Resources
+
+_Torrent feeds_
+
+- http://eztv.ag/ezrss.xml

@@ -1,5 +1,6 @@
 # Copy
-*TODO: Improve documentation*
+
+_TODO: Improve documentation_
 
 Syntax:
 
@@ -23,13 +24,13 @@ Here is an example of usage in a more comprehensive context
 ```yaml
 tasks:
   copy-episodes:
-    metainfo_series: yes 
-    accept_all: yes 
+    metainfo_series: yes
+    accept_all: yes
     filesystem:
       path: /filestorage1/
-      recursive: yes 
+      recursive: yes
     copy:
-      to: "/filestorage2/{{series_name}}/"
+      to: '/filestorage2/{{series_name}}/'
       rename: '{{ series_name }} - {{ series_id }}{{ location|pathext }}'
       along:
         extensions:

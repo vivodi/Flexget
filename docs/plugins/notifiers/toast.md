@@ -1,20 +1,20 @@
 # Toast
+
 :::{tip}
 Toast is a part of the [notifier](/plugins/index.md#notifier-services-output) plugin system.
 :::
 
 **`Requirement:`**
 Either:
+
 - Must have a notification system like dbus for linux operating systems. Has been tested on Ubuntu 12.04 only!
 - Preliminary support for Windows notifications. Not heavily tested yet.
 
-
 ## Configuration
 
-| Option |Type|  Description | Default |
-| --- | ---| --- |---|
-|timeout|numeric|Number of seconds to display notification|`4`
-
+| Option  | Type    | Description                               | Default |
+| ------- | ------- | ----------------------------------------- | ------- |
+| timeout | numeric | Number of seconds to display notification | `4`     |
 
 **Examples:**
 :::{warning}
@@ -22,6 +22,7 @@ Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wi
 :::
 
 **Basic:**
+
 ```yaml
 notify:
   task:
@@ -30,6 +31,7 @@ notify:
 ```
 
 **With timeout:**
+
 ```yaml
 notify:
   task:
@@ -37,6 +39,7 @@ notify:
       - toast:
           timeout: 5
 ```
+
 :::{warning}
 Please ensure you have a notification system on your distribution before enabling this option.
 :::

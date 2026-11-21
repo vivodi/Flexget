@@ -2,23 +2,23 @@
 
 this is my personal config.yml which does the following:
 
-* downloads tv shows watchlisted on trakt.
-* downloads movies watchlisted on imdb.
-* uses deluge as the client to download torrents.
-* uses multiple rss feeds per template.
-* sends a push notification with pushbullet when a torrent is added to deluge.
-* both tv shows and movies are downloaded in 720p resolution and h264 codec.
+- downloads tv shows watchlisted on trakt.
+- downloads movies watchlisted on imdb.
+- uses deluge as the client to download torrents.
+- uses multiple rss feeds per template.
+- sends a push notification with pushbullet when a torrent is added to deluge.
+- both tv shows and movies are downloaded in 720p resolution and h264 codec.
 
 replace everything in ALL_CAPS with your relevant information and you should be good to go.
 
 ```yaml
 schedules:
-  - tasks: [TV-SHOWS,MOVIES]
+  - tasks: [TV-SHOWS, MOVIES]
     interval:
       minutes: 15
   - tasks: [IMPORT-MOVIES]
     interval:
-      minutes: 120    
+      minutes: 120
 
 templates:
   tv:
@@ -50,7 +50,7 @@ templates:
       strict: no
     pushbullet:
       apikey: PUSHBULLET_API_KEY
-      title: "[F] {{series_name}} {{series_id}}"
+      title: '[F] {{series_name}} {{series_id}}'
       body: "{{title}}\n\nSize: {{content_size}}MB"
     inputs:
       - rss:
@@ -86,7 +86,7 @@ templates:
       strict: no
     pushbullet:
       apikey: PUSHBULLET_API_KEY
-      title: "[F] {{imdb_name}}"
+      title: '[F] {{imdb_name}}'
       body: "{{title}}\n\n{{imdb_url}}\n\nSize: {{content_size}}MB"
     inputs:
       - rss:
@@ -100,7 +100,7 @@ tasks:
   TV-SHOWS:
     template: tv
     priority: 1
-    
+
   IMPORT-MOVIES:
     imdb_list:
       login: IMDB_USER_EMAIL

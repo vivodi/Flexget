@@ -2,18 +2,18 @@
 
 This plugin produces an [entry](/guide/entry) for each movie or series on a public [AniDB](http://www.anidb.net) wishlist. These entries can then be added to the <plugin:movie_list>, used to initiate a search with <plugin:discover>, or passed to some other [output plugin](/plugins/index.md#output). Results are cached for two hours to avoid flooding the site.
 
-**Notes:** 
+**Notes:**
 
- * Like with other APIs used by FlexGet the AniDB list is cached for 2 hours to avoid hammering.
- * Adding this plugin to your movie tasks or preset will NOT cause movies or series in the trakt list to be accepted since this is an input, not a filter.
- * You can find the **user_id** on their profile page. Their wishlist must be public.
+- Like with other APIs used by FlexGet the AniDB list is cached for 2 hours to avoid hammering.
+- Adding this plugin to your movie tasks or preset will NOT cause movies or series in the trakt list to be accepted since this is an input, not a filter.
+- You can find the **user_id** on their profile page. Their wishlist must be public.
 
 ## Configuration
 
-| Option | Description |
-| --- | --- |
-| user_id | Your or another user's AniDB id.|
-| type |Type of items to be listed, can be one of: `movies` or `shows` |
+| Option      | Description                                                                        |
+| ----------- | ---------------------------------------------------------------------------------- |
+| user_id     | Your or another user's AniDB id.                                                   |
+| type        | Type of items to be listed, can be one of: `movies` or `shows`                     |
 | strip_dates | If set to `yes` the year will be removed from the end of titles that contain them. |
 
 ## Examples

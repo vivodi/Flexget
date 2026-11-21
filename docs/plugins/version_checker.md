@@ -34,4 +34,3 @@ Alternatively, you can also set the interval (in days) for requests:
 version_checker:
   interval: 7
 ```
-

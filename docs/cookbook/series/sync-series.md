@@ -6,24 +6,24 @@ This is useful if your feeds break and you have downloaded a bunch of series fil
 
 ```yaml
 sync-series:
-    manual: yes
-    filesystem:
-      path:
+  manual: yes
+  filesystem:
+    path:
+      - /[path to your series folders]/
+    regexp: '.*\.(mp4|avi|mkv)$'
+    recursive: yes
+  disable: builtins
+  configure_series:
+    settings:
+      set:
+        tracking: no
+    from:
+      filesystem:
         - /[path to your series folders]/
-      regexp: '.*\.(mp4|avi|mkv)$'
-      recursive: yes
-    disable: builtins
-    configure_series:
-      settings:
-        set:
-          tracking: no
-      from:
-        filesystem:
-          - /[path to your series folders]/
 
-    exec: echo "Found {{title}}"
+  exec: echo "Found {{title}}"
 ```
 
-Your folder names need to be very clear and clean "Subfolder should be series names".. 
+Your folder names need to be very clear and clean "Subfolder should be series names"..
 
 To run this task, use: flexget execute --task sync-series

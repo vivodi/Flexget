@@ -1,12 +1,15 @@
-#  Filter RSS Feed to different folders
-This setup will take a RSS Feed that you want to download everything from. For example, a RSS Feed of your torrent sites Bookmarks/Favorites/...  and will filter TV shows, Movies, and other (everything else) into separate locations. 
-* Replace 'RSS Feed URL' with your Feeds URL 
-* Change the downloader plugin (used here deluge) to your downloaders plugin, and change the set sections accordingly (may not be possible for all downloaders) 
-* Change the folder locations from 'D:\...' to your setups. 
+# Filter RSS Feed to different folders
+
+This setup will take a RSS Feed that you want to download everything from. For example, a RSS Feed of your torrent sites Bookmarks/Favorites/... and will filter TV shows, Movies, and other (everything else) into separate locations.
+
+- Replace 'RSS Feed URL' with your Feeds URL
+- Change the downloader plugin (used here deluge) to your downloaders plugin, and change the set sections accordingly (may not be possible for all downloaders)
+- Change the folder locations from 'D:\...' to your setups.
+
 ```yaml
 templates:
   book:
-    rss: 
+    rss:
       url: '<RSS Feed URL>'
       all_entries: no
     # Replace with your Downloader plugin
@@ -15,7 +18,7 @@ templates:
       queuetotop: yes
     accept_all: yes
     no_entries_ok: yes
-  
+
 tasks:
   book-tv:
     priority: 1
@@ -34,7 +37,7 @@ tasks:
     priority: 2
     # Set your download location and label acording to downloader plugin
     set:
-      main_file_only:  yes
+      main_file_only: yes
       keep_subs: yes
       hide_sparse_files: no
       movedone: 'D:\Movies'
@@ -47,14 +50,14 @@ tasks:
     if:
       - imdb_name == None: reject
     template: book
-      
+
   book-other:
     priority: 3
     metainfo_series: yes
     imdb_lookup: yes
     tvmaze_lookup: yes
     if:
-      - has_field('imdb_name'): 
+      - has_field('imdb_name'):
           # For IMDB lookup issues failuers
           if:
             - imdb_name != None: reject
@@ -65,7 +68,7 @@ tasks:
       label: 'Bookmarks'
     template: book
 ```
-Uses plugins: <plugin:template>, <plugin:priority>, <plugin:rss>, <plugin:deluge>, <plugin:no_entries_ok>, <plugin:set>, <plugin:exists_series>, <plugin:tvmaze_lookup>, <plugin:imdb_lookup>, <plugin:accept_all>, <plugin:metainfo_series>, <plugin:require_field>, <plugin:if>, <plugin:metainfo_movie>
 
+Uses plugins: <plugin:template>, <plugin:priority>, <plugin:rss>, <plugin:deluge>, <plugin:no_entries_ok>, <plugin:set>, <plugin:exists_series>, <plugin:tvmaze_lookup>, <plugin:imdb_lookup>, <plugin:accept_all>, <plugin:metainfo_series>, <plugin:require_field>, <plugin:if>, <plugin:metainfo_movie>
 
 [Back to The Cookbook](/cookbook/index)

@@ -18,7 +18,6 @@ Config:
 nfo_lookup: yes
 ```
 
-
 Example of a full task
 ----------------------
 
@@ -35,5 +34,3 @@ imdb_lookup: yes
 make_html:
   file: ~/tmp/filmes-no-nas.html
 ```
-
-

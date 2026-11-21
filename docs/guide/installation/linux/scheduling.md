@@ -1,10 +1,11 @@
 # Scheduling
 
 ## Configuration
-Before scheduling FlexGet you must [write a configuration file](/guide/configuration/index) and test that it works correctly.  The SQLite database file will get created in the same directory with the configuration file, so please make sure the user executing flexget has write access to that path.
 
+Before scheduling FlexGet you must [write a configuration file](/guide/configuration/index) and test that it works correctly. The SQLite database file will get created in the same directory with the configuration file, so please make sure the user executing flexget has write access to that path.
 
 ## Scheduling
+
 FlexGet can be periodically executed from user crontab or via systemd. Another popular option is to run it as a continuously running daemon with built in scheduling.
 
 ### Daemon Mode
@@ -20,6 +21,7 @@ To start the daemon at system boot you could use following cronjob:
 Note that the path in this example needs to be adapted to your environment. There are also some other methods available, listed [here](/guide/daemon.md#starting-the-daemon).
 
 (using-cronjobs)=
+
 ### Using Cronjobs
 
 #### Detemine full path to executable

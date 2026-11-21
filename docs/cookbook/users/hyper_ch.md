@@ -35,8 +35,6 @@ Some of the thoughts I put into it:
 
 Also at the end you'll find a little movies.sh bash script which I use to add movies to the movie_queue from the shell.
 
-
-
 ```yaml
 ##########################################################################################################################################################
 #                                                                                                                                                        #
@@ -67,7 +65,6 @@ templates:
       - ~/rtorrent/Downloads/
       - ~/rtorrent/Watch/
     interval: 5 minutes
-
 
   movies:
     inputs:
@@ -125,11 +122,11 @@ tasks:
     require_field: tvdb_genres
     regexp:
       reject:
-        - documentary: {from: tvdb_genres}
-        - talk show: {from: tvdb_genres}
-        - game show: {from: tvdb_genres}
-        - reality: {from: tvdb_genres}
-        - news: {from: tvdb_genres}
+        - documentary: { from: tvdb_genres }
+        - talk show: { from: tvdb_genres }
+        - game show: { from: tvdb_genres }
+        - reality: { from: tvdb_genres }
+        - news: { from: tvdb_genres }
 
   premiers_hq:
     template: tv_common
@@ -144,19 +141,15 @@ tasks:
     require_field: tvdb_genres
     regexp:
       reject:
-        - documentary: {from: tvdb_genres}
-        - talk show: {from: tvdb_genres}
-        - game show: {from: tvdb_genres}
-        - reality: {from: tvdb_genres}
-        - news: {from: tvdb_genres}
+        - documentary: { from: tvdb_genres }
+        - talk show: { from: tvdb_genres }
+        - game show: { from: tvdb_genres }
+        - reality: { from: tvdb_genres }
+        - news: { from: tvdb_genres }
 
   movie_feeds:
     template: movies
-
 ```
-
-
-
 
 ```yaml
 ##########################################################################################################################################################
@@ -183,9 +176,6 @@ series:
     - Supernatural
     - [.... add more shows ....]
 ```
-
-
-
 
 ```bash
 ##########################################################################################################################################################

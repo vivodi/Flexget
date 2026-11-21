@@ -12,7 +12,7 @@ set:
 ## Set as a sub-plugin
 
 Certain plugins enable set commands to be called for a specific subset of entries from a task. Currently <plugin:regexp> and <plugin:series> support this format. The use of set in these cases is best understandable through examples.
- To set the stop ratio option for Some Show:
+To set the stop ratio option for Some Show:
 
 ```yaml
 series:
@@ -20,6 +20,7 @@ series:
       set:
         ratio: 2.0
 ```
+
 This example will set the label for this regexp, but not that regexp.
 
 ```yaml
@@ -37,34 +38,34 @@ Calling set however does not do much unless another plugin uses the information 
 
 **<plugin:deluge>**
 
- * `path`
- * `movedone`
- * `label`
- * `queuetotop`
- * `addpaused`
- * `maxupspeed`
- * `maxdownspeed`
- * `maxconnections`
- * `maxupslots`
- * `ratio`
- * `removeatratio`
- * `compact`
- * `automanaged`
- * `content_filename`
+- `path`
+- `movedone`
+- `label`
+- `queuetotop`
+- `addpaused`
+- `maxupspeed`
+- `maxdownspeed`
+- `maxconnections`
+- `maxupslots`
+- `ratio`
+- `removeatratio`
+- `compact`
+- `automanaged`
+- `content_filename`
 
 **<plugin:transmission>**
 
- * `path`
- * `content_filename`
- * `addpaused`
- * `maxconnections`
- * `maxupspeed`
- * `maxdownspeed`
- * `ratio`
+- `path`
+- `content_filename`
+- `addpaused`
+- `maxconnections`
+- `maxupspeed`
+- `maxdownspeed`
+- `ratio`
 
 **<plugin:download>**
 
- * `path`
- * `filename`
+- `path`
+- `filename`
 
 Options configured from the set plugin will override configuration values set directly in the plugin that is reading them.

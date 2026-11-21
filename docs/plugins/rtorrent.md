@@ -4,10 +4,10 @@ This plugin adds URL's directly into rTorrent.
 
 **Supports**
 
-* Protocols XMLRPC, SCGI and Local SCGI
-* Dynamically setting the download directory and custom attributes (numeric 1-5 and named) supporting [jinja replacement](/guide/jinja)
-* Magnet urls
-* HTTP Digest authentication (**NOTE**: if 401 error code is returned, it falls back to either Basic or Digest depending on config setting)
+- Protocols XMLRPC, SCGI and Local SCGI
+- Dynamically setting the download directory and custom attributes (numeric 1-5 and named) supporting [jinja replacement](/guide/jinja)
+- Magnet urls
+- HTTP Digest authentication (**NOTE**: if 401 error code is returned, it falls back to either Basic or Digest depending on config setting)
 
 ## Syntax
 
@@ -20,23 +20,23 @@ rtorrent:
 
 ## Options
 
-| Name | Info | Description |
-| --- | --- | --- |
-| uri | Text | rTorrent URI. IE: scgi://localhost:5000, http://localhost:80/RPC2, /home/rtorrent/rtorrent.sock  |
-| username | Text | Username when using HTTP for basic auth |
-| password | Text | Password when using HTTP for basic auth |
-| digest_auth | [yes\|no] | Use HTTP Digest authentication |
-| mkdir | [yes\|no] | Create the destination folder on the rTorrent server (default: yes) |
-| start | [yes\|no] | Automatically start newly added torrent (default: yes) |
-| action | [add\|update\|delete\|purge] | Default is add. Purge deletes a torrent and it's associated data|
-| path | Directory | Destination for downloaded file(s). Supports [jinja replacement](/guide/jinja). <br>**Note:** Will contain incomplete ongoing downloads.|
-| priority | [off\|low\|medium\|high] | Set torrent priority (default off) |
-| custom1 | Text | Set custom field |
-| custom2 | Text | Set custom field |
-| custom3 | Text | Set custom field |
-| custom4 | Text | Set custom field |
-| custom5 | Text | Set custom field |
-| custom_fields | dictionary | Set named custom fields |
+| Name          | Info                         | Description                                                                                                                              |
+| ------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| uri           | Text                         | rTorrent URI. IE: scgi://localhost:5000, http://localhost:80/RPC2, /home/rtorrent/rtorrent.sock                                          |
+| username      | Text                         | Username when using HTTP for basic auth                                                                                                  |
+| password      | Text                         | Password when using HTTP for basic auth                                                                                                  |
+| digest_auth   | [yes\|no]                    | Use HTTP Digest authentication                                                                                                           |
+| mkdir         | [yes\|no]                    | Create the destination folder on the rTorrent server (default: yes)                                                                      |
+| start         | [yes\|no]                    | Automatically start newly added torrent (default: yes)                                                                                   |
+| action        | [add\|update\|delete\|purge] | Default is add. Purge deletes a torrent and it's associated data                                                                         |
+| path          | Directory                    | Destination for downloaded file(s). Supports [jinja replacement](/guide/jinja). <br>**Note:** Will contain incomplete ongoing downloads. |
+| priority      | [off\|low\|medium\|high]     | Set torrent priority (default off)                                                                                                       |
+| custom1       | Text                         | Set custom field                                                                                                                         |
+| custom2       | Text                         | Set custom field                                                                                                                         |
+| custom3       | Text                         | Set custom field                                                                                                                         |
+| custom4       | Text                         | Set custom field                                                                                                                         |
+| custom5       | Text                         | Set custom field                                                                                                                         |
+| custom_fields | dictionary                   | Set named custom fields                                                                                                                  |
 
 ### Example
 
@@ -59,8 +59,7 @@ tasks:
       uri: http://192.168.0.20/rtorrent
 ```
 
-
-### Example: Move completed  1
+### Example: Move completed 1
 
 Create rTorrent action on complete
 
@@ -69,7 +68,8 @@ File .rtorrent.rc
 ```ini
 system.method.set_key = event.download.finished,move_complete,"execute=mv,-u,$d.get_base_path=,$d.get_custom1=;d.set_directory=$d.get_custom1="
 ```
-*This configuration for rtorrent is outdated and needs to be updated.*
+
+_This configuration for rtorrent is outdated and needs to be updated._
 [Source](https://github.com/rakshasa/rtorrent/issues/242)
 
 Add TVShows to rTorrent and set the download directory to `/data/downloads/TV/{{ tvdb_series_name }}`
@@ -85,7 +85,7 @@ tasks:
       custom1: /data/downloads/TV/{{ tvdb_series_name }}
 ```
 
-### Example: Move completed  2
+### Example: Move completed 2
 
 **NOTE:** Unsure how/if this works, original rTorrent plugin author wrote this so it probably does ...
 

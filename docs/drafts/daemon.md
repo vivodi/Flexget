@@ -1,18 +1,16 @@
 # Daemon / Scheduler
+
 Implement daemon mode + scheduler.
 
 **Configuration draft**:
 
 ```yaml
 schedule:
-  default:
+  default: .
     .
+  feed_name: .
     .
-  feed_name:
-    .
-    .
-  another_feed:
-    .
+  another_feed: .
     .
 ```
 

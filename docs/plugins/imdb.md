@@ -1,15 +1,16 @@
 # Filter IMDB
+
 This module allows filtering based on IMDB score, votes and genres etc.
 Results are cached so this doesn't cause unnecessary load to [imdb](http://www.imdb.com).
 
+**Notes:**
 
-**Notes:** 
-
- * If [Entry](/guide/entry) doesn't have `imdb_id` present plugin will try to use imdb's search function. This does not work on 100% of cases and in some rare cases it may even get wrong movie details.
- * To reject non imdb compatible entries, use <plugin:require_field> plugin on the 'imdb_id' field.
- * This plugin doesn't keep any track of accepted movies, if you want to prevent same movie being accepted multiple times use <plugin:seen_movies> plugin alongside.
+- If [Entry](/guide/entry) doesn't have `imdb_id` present plugin will try to use imdb's search function. This does not work on 100% of cases and in some rare cases it may even get wrong movie details.
+- To reject non imdb compatible entries, use <plugin:require_field> plugin on the 'imdb_id' field.
+- This plugin doesn't keep any track of accepted movies, if you want to prevent same movie being accepted multiple times use <plugin:seen_movies> plugin alongside.
 
 ## Example
+
 ```yaml
 imdb:
   min_score: 6.2
@@ -19,6 +20,7 @@ imdb:
 ```
 
 ## Full configuration
+
 ```yaml
 Note: All parameters are optional. Some are mutually exclusive.
 
@@ -65,13 +67,13 @@ Note: All parameters are optional. Some are mutually exclusive.
         # reject movies by these writers
         reject_writers:
             - nm0093051
-        
+
         # reject movies/TV shows with any of these ratings
         reject_mpaa_ratings:
             - PG_13
             - R
             - X
-            
+
         # accept movies/TV shows with only these ratings
         accept_mpaa_ratings:
             - PG

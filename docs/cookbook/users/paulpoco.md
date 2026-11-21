@@ -15,29 +15,29 @@ templates:
       apikey: apikey_here
     # Make there's 50GB free before adding more downloads
     free_space:
-      path: "/media/sdb2"
+      path: '/media/sdb2'
       space: 50000
     # Make sure all filenames are Windows safe (for samba)
     pathscrub: windows
     regexp:
       reject:
-        - (s|d)ub(s|bed)?\b: {from: title}
-        - \b(duo|tri|quadri|tetra|penta)logy\b: {from: title}
-        - \b3-?D\b: {from: title}
-        - \btrailer\b: {from: title}
-        - \bR5\b: {from: title}
-        - \bWEBSCR\b: {from: title}
-        - \bscreener\b: {from: title}
-        - \bTS\b: {from: title}
-        - \bCam\b: {from: title}
-        - '{C_P}': {from: title}
-        - TrTd TeaM: {from: title}
-        - \[TNTVillage\](/TNTVillage\): {from: title}
-        - \[facepalm\](/facepalm\): {from: title}
-        - \bASAP\b: {from: title}
+        - (s|d)ub(s|bed)?\b: { from: title }
+        - \b(duo|tri|quadri|tetra|penta)logy\b: { from: title }
+        - \b3-?D\b: { from: title }
+        - \btrailer\b: { from: title }
+        - \bR5\b: { from: title }
+        - \bWEBSCR\b: { from: title }
+        - \bscreener\b: { from: title }
+        - \bTS\b: { from: title }
+        - \bCam\b: { from: title }
+        - '{C_P}': { from: title }
+        - TrTd TeaM: { from: title }
+        - \[TNTVillage\](/TNTVillage\): { from: title }
+        - \[facepalm\](/facepalm\): { from: title }
+        - \bASAP\b: { from: title }
     content_filter:
       reject:
-        - 'password.txt' 
+        - 'password.txt'
         - '*.rar'
         - '*.wmv'
         - '*.avi'
@@ -49,8 +49,8 @@ templates:
     configure_series:
       from:
         text:
-          url: "http://next-episode.net/PAGES/misc/export_calendar?z&u=username&k=next-episode.ics"
-          entry: 
+          url: 'http://next-episode.net/PAGES/misc/export_calendar?z&u=username&k=next-episode.ics'
+          entry:
             title: ^SUMMARY:(.*) - [0-9](/0-9)+x[0-9](/0-9)+.*$
             url: ^SUMMARY:(.*) - [0-9](/0-9)+x[0-9](/0-9)+.*$
     # a seperate yml to contain the shows next-episode.net doesn't have
@@ -62,8 +62,8 @@ templates:
     set:
       quality: 720p hdtv+
       upgrade: yes
-      path: "/media/sdb2/Torrents"
-      movedone: "/media/sdb2/TV/{{ series_name }}/Season {{ series_season }}"
+      path: '/media/sdb2/Torrents'
+      movedone: '/media/sdb2/TV/{{ series_name }}/Season {{ series_season }}'
       content_filename: >
         {{ series_name }} - {{ series_id }}
         {% if tvdb_ep_name|default(False) %}- {{ tvdb_ep_name }} {% endif %}- {{ quality|upper }}
@@ -72,7 +72,7 @@ templates:
       username: xxxxxxxx
       password: xxxxxxxx
       queuetotop: yes
-   
+
   moviesQue:
     discover:
       what:
@@ -88,7 +88,7 @@ templates:
       reject_mpaa_ratings:
         - X
     content_filter:
-      reject: 
+      reject:
         - '*.rar'
         - '*.wmv'
         - '*.avi'
@@ -101,12 +101,12 @@ templates:
         - ts
         - hindi
         - german
-        - s\d+e\d+: {from: title}
-        - '\d{4}.\d{2}.\d{2}': {from: title}
-        - \d+x\d+: {from: title}        
+        - s\d+e\d+: { from: title }
+        - '\d{4}.\d{2}.\d{2}': { from: title }
+        - \d+x\d+: { from: title }
     imdb_required: yes
     seen_movies: strict
-    exists_movie: 
+    exists_movie:
       - /media/sdb2/Movies
       - /media/sdb2/Torrents
     proper_movies: yes
@@ -115,7 +115,7 @@ templates:
       password: xbmcxbmc
       queuetotop: yes
     set:
-      path: "/media/sdb2/Torrents"
+      path: '/media/sdb2/Torrents'
       movedone: "/media/sdb2/Movies/{{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }})"
       content_filename: |
         {{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }}) - {{ quality }}
@@ -142,7 +142,7 @@ templates:
       reject_mpaa_ratings:
         - X
     content_filter:
-      reject: 
+      reject:
         - '*.rar'
         - '*.wmv'
         - '*.avi'
@@ -156,14 +156,14 @@ templates:
         - ts
         - hindi
         - german
-        - s\d+e\d+: {from: title}
-        - '\d{4}.\d{2}.\d{2}': {from: title}
-        - \d+x\d+: {from: title}
+        - s\d+e\d+: { from: title }
+        - '\d{4}.\d{2}.\d{2}': { from: title }
+        - \d+x\d+: { from: title }
     imdb_required: yes
     imdb_lookup: yes
     seen_movies: strict
     limit_new: 4
-    exists_movie: 
+    exists_movie:
       - /media/sdb2/Movies
       - /media/sdb2/Torrents
     proper_movies: yes
@@ -172,7 +172,7 @@ templates:
       password: xbmcxbmc
       queuetotop: yes
     set:
-      path: "/media/sdb2/Torrents"
+      path: '/media/sdb2/Torrents'
       movedone: "/media/sdb2/Movies/{{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }})"
       content_filename: |
         {{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }}) - {{ quality }}
@@ -186,7 +186,7 @@ templates:
       list: library
   movies2:
     imdb_lookup: yes
-    exists_movie: 
+    exists_movie:
       - /media/sdb2/Movies
       - /media/sdb2/Torrents
     deluge:
@@ -194,7 +194,7 @@ templates:
       password: xxxxxxxxxx
       queuetotop: yes
     set:
-      path: "/media/sdb2/Torrents"
+      path: '/media/sdb2/Torrents'
       movedone: "/media/sdb2/Movies/{{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }})"
       content_filename: |
         {{ imdb_name|replace('/', '_')|replace(':', ' -') }} ({{ imdb_year }}) - {{ quality }}
@@ -225,8 +225,8 @@ tasks:
     template:
       - tv
     rss: http://rss.thepiratebay.se/208
- 
-  extratorrentTV:  
+
+  extratorrentTV:
     priority: 1
     template:
       - tv
@@ -247,7 +247,7 @@ tasks:
         from: 0
         to: 4
       title_from: url
-      links_re: [ magnet ]
+      links_re: [magnet]
     manipulate:
       - title:
           from: url
@@ -264,7 +264,7 @@ tasks:
         from: 0
         to: 2
       title_from: url
-      links_re: [ magnet ]
+      links_re: [magnet]
     manipulate:
       - title:
           from: url
@@ -282,7 +282,7 @@ tasks:
   extratorrent_movies:
     template: movies
     rss: http://extratorrent.com/rss.xml?cid=4&type=last
-     
+
   AddMovieTorrents:
     # it's a feed that scan a dir for torrent, it's like the watch thing of deluge
     # but this is better because flexget process the torrent, and then give it to deluge
@@ -315,9 +315,10 @@ series:
   - Fast Food Mania
   - Fish Tank Kings
   - Frys Planet Word
-  - "The Librarians (US)"
+  - 'The Librarians (US)'
 ```
 
 ## Attachments
-* [My config.yml file (1.2.231)](configs/paulpoco/config.yml)
-* [My series.yml file (1.2.231)](configs/paulpoco/series.yml)
+
+- [My config.yml file (1.2.231)](configs/paulpoco/config.yml)
+- [My series.yml file (1.2.231)](configs/paulpoco/series.yml)

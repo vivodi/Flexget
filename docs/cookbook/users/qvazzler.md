@@ -9,6 +9,7 @@ This guide is very complex (+ work in progress) and has many smaller use-cases b
 :::
 
 ### Intro
+
 One issue that many flexget users have suffered in the past has been the lack of speed to get to those latest torrents. That is, until users cvium and liight gave us the IRC daemon, which acts similarly to autodl.
 
 Now if you are like me, you are managing multiple configurations, maybe on behalf of friends or family. This should hopefully set you along the right path.
@@ -17,14 +18,14 @@ I am assuming that you have decent skill in the linux shell (bash/others).
 
 **Pros:**
 
-+ Ability to use a single IRC daemon for multiple user configs on the same machine.
-+ Season pack support
-+ Trakt support
-+ Various cleaner tasks
+- Ability to use a single IRC daemon for multiple user configs on the same machine.
+- Season pack support
+- Trakt support
+- Various cleaner tasks
 
 **Cons:**
 
-* Takes a little longer to get right.
+- Takes a little longer to get right.
 
 ### How does it work?
 
@@ -33,6 +34,7 @@ Basically you have one IRC Daemon config, along with other regular configs.
 Whenever a new torrent is announced in an IRC channel you're in, the irc daemon sends that torrent to the api of each of the regular user configs.
 
 ### The IRC Config
+
 ```yaml
 variables: variables.yml
 schedules: no
@@ -40,7 +42,7 @@ schedules: no
 templates:
   global:
     disable: seen
-    accept_all: yes    
+    accept_all: yes
 
 irc:
   torrentleech:
@@ -49,7 +51,7 @@ irc:
     nickserv_password: '{? torrentleech.qvazzler.nickserv_password ?}'
     port: 7011
     rsskey: '{? torrentleech.qvazzler.rsskey ?}'
-    channels: ["#tlannounces"]
+    channels: ['#tlannounces']
     task_re:
       torrentleech:
         - regexp: '(TV :: Episodes HD)|(Movies :: Bluray)|(Movies :: WEBRip)|(Movies :: BDRip)'
@@ -60,7 +62,7 @@ irc:
     nickserv_password: '{? iptorrents.qvazzler.nickserv_password ?}'
     port: 6667
     passkey: '{? iptorrents.qvazzler.passkey ?}'
-    channels: ["#ipt.announce"]
+    channels: ['#ipt.announce']
     task_re:
       iptorrents:
         - regexp: (TV\/x265)|(TV\/x264)|(TV\/Web-DL)|(Movie\/Web-DL)|(Movie\/HD\/Bluray)
@@ -73,18 +75,18 @@ irc:
     port: 6667
     task: morethantv
     authkey: '{? morethantv.qvazzler.authkey ?}'
-    channels: ["#Announce"]
+    channels: ['#Announce']
   #sceneaccess:
-    #tracker_file: '{? general.config_path ?}/{? sceneaccess.trackerfile ?}'
-    #port: 6667
-    #nickname: '{? sceneaccess.moldrag.nickname ?}'
-    #nickserv_password: '{? sceneaccess.moldrag.nickserv_password ?}'
-    #authkey: '{? sceneaccess.moldrag.authkey ?}'
-    #channels: ["#announce"]
-    #task_re:
-      #sceneaccess:
-        #- regexp: (Movies\/DVD-R)|(Movies\/x264)|(TV\/HD-x264)|(TV\/SD-x264)
-          #field: irc_category
+  #tracker_file: '{? general.config_path ?}/{? sceneaccess.trackerfile ?}'
+  #port: 6667
+  #nickname: '{? sceneaccess.moldrag.nickname ?}'
+  #nickserv_password: '{? sceneaccess.moldrag.nickserv_password ?}'
+  #authkey: '{? sceneaccess.moldrag.authkey ?}'
+  #channels: ["#announce"]
+  #task_re:
+  #sceneaccess:
+  #- regexp: (Movies\/DVD-R)|(Movies\/x264)|(TV\/HD-x264)|(TV\/SD-x264)
+  #field: irc_category
   alpharatio:
     tracker_file: '{? general.config_path ?}/{? alpharatio.trackerfile ?}'
     port: 6667
@@ -102,26 +104,26 @@ tasks:
   sceneaccess:
     exec:
       on_output:
-        for_accepted: 
-          - >- 
+        for_accepted:
+          - >-
             bash
             '{? general.config_path?}/{? general.notifyscript ?}'
             "{?title?}"
             "{?url?}"
             "{?subscribers.moldrag.url?}"
             >> "{? general.config_path ?}/logs/injections/{?task?}/{?title?}.log"
-          #- >-
             #bash
             #'{? general.config_path?}/{? general.notifyscript ?}'
             #"{?title?}"
             #"{?url|replace(sceneaccess.moldrag.authkey, sceneaccess.qvazzler.authkey)?}"
             #"{?subscribers.qvazzler.url?}"
             #>> "{? general.config_path ?}/logs/{?task?}/{?title?}.log"
+          #- >-
 
   torrentleech:
     exec:
       on_output:
-        for_accepted: 
+        for_accepted:
           - >-
             bash
             '{? general.config_path?}/{? general.notifyscript ?}'
@@ -201,7 +203,6 @@ sceneaccess:
   moldrag:
     authkey: x
     nickname: moldrag-bot
-
 ```
 
 It can feel a bit daunting figuring out all the variables by yourself. The best way to get a good idea is to look inside the trackers file that you've gotten from the autodl community, what variables they surface in it. Also the reading the IRC rules in whatever place you're getting the trackers from is a good idea. (For example, appending -bot to your nick is required in many rules when you downloading stuff automatically)
@@ -269,7 +270,9 @@ done
 ```
 
 ### Here's what one of the regular configs look like. (NOTE: Uses Trakt, you need a scrobbler via XBMC/Kodi or Plex)
-- Runs as a daemon. Execute it with 
+
+- Runs as a daemon. Execute it with
+
 ```console
 $ flexget -c config.yml -l logs/flexget.log -L verbose daemon start --daemonize
 ```
@@ -292,10 +295,25 @@ web_server:
   web_ui: yes
 
 schedules:
-  - tasks: [copy_trakt_follow_watchlist, copy_trakt_backlog_watchlist, copy_trakt_watchlist_movies, fill_movie_list, get_movies_720p, get_series_begin, get_series, get_series_packs]
+  - tasks:
+      [
+        copy_trakt_follow_watchlist,
+        copy_trakt_backlog_watchlist,
+        copy_trakt_watchlist_movies,
+        fill_movie_list,
+        get_movies_720p,
+        get_series_begin,
+        get_series,
+        get_series_packs,
+      ]
     interval:
       hours: 1
-  - tasks: [clean_trakt_movies_list, clean_trakt_shows_list, clean_trakt_shows_backlog_list]
+  - tasks:
+      [
+        clean_trakt_movies_list,
+        clean_trakt_shows_list,
+        clean_trakt_shows_backlog_list,
+      ]
     interval:
       days: 5
 
@@ -337,36 +355,37 @@ templates:
             #tags: [adventure]
             all_tags: yes
         #- torrentleech:
-            #rss_key: '{? torrentleech.rss_key ?}'
-            #username: '{? torrentleech.username ?}'
-            #password: '{? torrentleech.password ?}'
+        #rss_key: '{? torrentleech.rss_key ?}'
+        #username: '{? torrentleech.username ?}'
+        #password: '{? torrentleech.password ?}'
         #- iptorrents:
-            #rss_key: '{? iptorrents.rss_key ?}'
-            #uid: 123
-            #password: '{? iptorrents.password ?}'
-            #category:
-              #- Movie-HD-Bluray
-              #- Movie-DVD-R
+        #rss_key: '{? iptorrents.rss_key ?}'
+        #uid: 123
+        #password: '{? iptorrents.password ?}'
+        #category:
+        #- Movie-HD-Bluray
+        #- Movie-DVD-R
         # This is only for season pack downloading
         #- sceneaccess:
-            #username: '{? sceneaccess.username ?}'
-            #password: '{? sceneaccess.password ?}'
-            #gravity_multiplier: 100
-            #category:
-              #browse:
-                #- Movies/x264
-              #archive:
-                #- Movies/Packs
+        #username: '{? sceneaccess.username ?}'
+        #password: '{? sceneaccess.password ?}'
+        #gravity_multiplier: 100
+        #category:
+        #browse:
+        #- Movies/x264
+        #archive:
+        #- Movies/Packs
 
       #ignore_estimations: no
     #set:
-      #content_filename: "{? imdb_name|replace('/', '_')|replace(':', ' -') ?} ({? imdb_year ?}) - {? quality ?}"
+    #content_filename: "{? imdb_name|replace('/', '_')|replace(':', ' -') ?} ({? imdb_year ?}) - {? quality ?}"
     template:
       - transmit-movies
   download-show:
     discover:
       what:
-        - next_series_episodes: yes
+        - next_series_episodes:
+            yes
             #backfill: yes
             #from_start: yes
       from:
@@ -378,33 +397,34 @@ templates:
             #tags: [adventure]
             all_tags: yes
         #- torrentleech:
-            #rss_key: '{? torrentleech.rss_key ?}'
-            #username: '{? torrentleech.username ?}'
-            #password: '{? torrentleech.password ?}'
+        #rss_key: '{? torrentleech.rss_key ?}'
+        #username: '{? torrentleech.username ?}'
+        #password: '{? torrentleech.password ?}'
         #- iptorrents:
-            #rss_key: '{? iptorrents.rss_key ?}'
-            #uid: 123
-            #password: '{? iptorrents.password ?}'
-            #category:
-              #- TV-x264
-              #- TV-Web-DL
+        #rss_key: '{? iptorrents.rss_key ?}'
+        #uid: 123
+        #password: '{? iptorrents.password ?}'
+        #category:
+        #- TV-x264
+        #- TV-Web-DL
         #- sceneaccess:
-            #username: '{? sceneaccess.username ?}'
-            #password: '{? sceneaccess.password ?}'
-            #gravity_multiplier: 100
-            #category:
-              #archive:
-                #- TV/HD-x264
+        #username: '{? sceneaccess.username ?}'
+        #password: '{? sceneaccess.password ?}'
+        #gravity_multiplier: 100
+        #category:
+        #archive:
+        #- TV/HD-x264
 
       release_estimations: strict #only download those with air dates
     #set:
-      #content_filename: "{? series_name ?} - {? series_id ?} ({? quality|upper ?})"
+    #content_filename: "{? series_name ?} - {? series_id ?} ({? quality|upper ?})"
     template:
       - transmit-series
   download-show-pack:
     discover:
       what:
-        - next_series_seasons: yes
+        - next_series_seasons:
+            yes
             #backfill: yes
             #from_start: yes
       from:
@@ -418,7 +438,7 @@ templates:
 
       release_estimations: strict #only download those with air dates
     #set:
-      #content_filename: "{? series_name ?} - {? series_id ?} ({? quality|upper ?})"
+    #content_filename: "{? series_name ?} - {? series_id ?} ({? quality|upper ?})"
     template:
       - transmit-series
 tasks:
@@ -638,7 +658,7 @@ tasks:
       - backlog
       - seen
       - retry_failed
-    limit_new: 1     
+    limit_new: 1
     filesystem:
       path:
         - /tmp/
@@ -662,9 +682,9 @@ tasks:
     if:
       - trakt_watched == False: reject
 
-    #exec:    
-      #on_exit:
-        #for_accepted: rm -r '{?location?}'
+    #exec:
+    #on_exit:
+    #for_accepted: rm -r '{?location?}'
 ```
 
 A small snippet of variables.yml (you get the idea):
@@ -679,4 +699,5 @@ trakt_lists:
 These are the names of the lists I use in trakt. You will need to create your own lists and provide their URL names here. I have 1-b etc because I've sneaked in some html into my list names, and that gives you 1-b-.. etc in the URL.
 
 Notes about the user config:
+
 - The old_files task is UNTESTED! Use with caution.

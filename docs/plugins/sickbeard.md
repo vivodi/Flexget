@@ -1,28 +1,28 @@
 # Sickbeard
+
 This plugin creates an [Entry](/guide/entry) for each show in your [sickbeard](http://sickbeard.com/) show list (including ended ones).
 This plugin can be used with the <plugin:discover> or <plugin:configure_series> plugins to add those shows to the shows list.
 
 ## Plugin Settings
+
 Currently the following settings are required:
 
-
-|  Option  |  Description  |
-| --- | --- |
-| **base_url** | This is the URL of your sickbeard installation (usually http://localhost)  |
-| **api_key** | This is API key of your sickbeard installation (can be found under config->general->API)   |
+| Option       | Description                                                                              |
+| ------------ | ---------------------------------------------------------------------------------------- |
+| **base_url** | This is the URL of your sickbeard installation (usually http://localhost)                |
+| **api_key**  | This is API key of your sickbeard installation (can be found under config->general->API) |
 
 The following settings are optional:
 
-
-|  Option  |  Description  |
-| --- | --- |
-| **port** | This is the port used by your sickbeard installation (8081 by deafult). Use if your Sickbeard port is different than 80  |
-| **include_ended** |  Decides whether to retrieve ended shows. Default is True  |
-| **only_monitored** |  Retrieves only shows that are not marked as 'Paused' in sickbeard. Default is False  |
-| **include_data** |  Will return the show quality profile. Default is false  |
-
+| Option             | Description                                                                                                             |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| **port**           | This is the port used by your sickbeard installation (8081 by deafult). Use if your Sickbeard port is different than 80 |
+| **include_ended**  | Decides whether to retrieve ended shows. Default is True                                                                |
+| **only_monitored** | Retrieves only shows that are not marked as 'Paused' in sickbeard. Default is False                                     |
+| **include_data**   | Will return the show quality profile. Default is false                                                                  |
 
 ### Example 1: Add all listed shows to series list
+
 ```yaml
 configure_series:
   settings:

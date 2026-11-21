@@ -8,12 +8,13 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ## Configuration
 
-| Option |Type|  Description | Default |
-| --- | ---| --- |---|
-|**phone_number**|text|Phone number to SMS. **Required**
-|**password**|text|Service password. **Required**
+| Option           | Type | Description                       | Default |
+| ---------------- | ---- | --------------------------------- | ------- |
+| **phone_number** | text | Phone number to SMS. **Required** |
+| **password**     | text | Service password. **Required**    |
 
 ### Example:
+
 :::{warning}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
@@ -26,4 +27,3 @@ notify:
           phone_number: 6534563456345
           password: PASSWORD
 ```
-

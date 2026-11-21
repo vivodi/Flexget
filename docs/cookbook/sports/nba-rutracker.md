@@ -10,7 +10,7 @@ variables:
 tasks:
   nba_tracker:
     rss:
-      url: "http://feed.rutracker.cc/atom/f/{? rtr_f_id ?}.atom"
+      url: 'http://feed.rutracker.cc/atom/f/{? rtr_f_id ?}.atom'
       other_fields:
         # we'll use this feed entry attribute to filter only recent entries
         - updated
@@ -18,10 +18,10 @@ tasks:
       accept:
         # you could filter entries by your team's name, at least NBA section
         # has pretty rigid title format rules
-        - "Golden State Warriors"
+        - 'Golden State Warriors'
         # WA-A-ARRIORS! =)
         # remove this "match-all" regexp to enable filtering by team
-        - "."
+        - '.'
       reject:
         # screw commentary in Russian
         - RU

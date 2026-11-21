@@ -1,4 +1,5 @@
 # `--cli-config`
+
 Allows specifying configuration values from commandline parameters.
 
 Commandline values are specified in YAML by variable prefixed with dollar sign ($).

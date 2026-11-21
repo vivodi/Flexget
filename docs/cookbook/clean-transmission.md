@@ -5,7 +5,7 @@ The clean_transmission plugin used to exist to remove old torrents from transmis
 ```yaml
 tasks:
   remove stale torrents:
-    from_transmission: 
+    from_transmission:
       host: localhost
       port: 9091
       username: myusername
@@ -24,10 +24,13 @@ tasks:
 ```
 
 ## Defining Criteria
+
 In order to determine what fields are available from the torrent client it is easiest to run a test like this:
+
 ```console
 $ flexget --test execute --tasks "remove stale torrents" --dump
 ```
+
 The `--test` will ensure nothing is actually removed while you are testing, and the `--dump` means that all the available entry fields will be printed out. You can then determine which entry fields you would like to filter on.
 
 ## Plugins used:
@@ -38,9 +41,11 @@ The `--test` will ensure nothing is actually removed while you are testing, and 
 - <plugin:transmission> When the transmission plugin is used with the 'action' as remove, all accepted entries will be removed from transmission. The 'purge' action could be used instead to remove the torrent as well as the data from the drive.
 
 ## Transitioning from clean_transmission
+
 Here is how you can emulate the old options for `clean_transmission` with this new system.
 
 ### transmission_seed_limits
+
 If you want to make sure the built in transmission seed limits (ratio and/or idle time) are respected, you can set the `only_complete` option for `from_transmission` plugin to `yes`. You can also check the `transmission_seed_ratio_ok` and/or `transmission_idle_limit_ok` fields as shown in the example above.
 
 ```yaml
@@ -49,6 +54,7 @@ from_transmission:
 ```
 
 ### min_ratio
+
 Replace the `3.0` in the following example with your desired minimum ratio.
 
 ```yaml
@@ -57,6 +63,7 @@ if:
 ```
 
 ### finished_for
+
 Replace the `days=3` with the amount of time you would like the torrent to be finished for.
 
 ```yaml
@@ -65,6 +72,7 @@ if:
 ```
 
 ### delete_files
+
 If you would like the files to be deleted as well, use the `purge` action with transmission plugin rather than `remove`.
 
 ```yaml
@@ -73,16 +81,18 @@ transmission:
 ```
 
 ### directories
+
 If you want to only remove files downloaded on specific directories.
 
 ```yaml
 regexp:
   reject_excluding:
-    - "/storage/downloads/(tv|movies)":
+    - '/storage/downloads/(tv|movies)':
         from: transmission_downloadDir
 ```
 
 ### tracker
+
 If you only want to remove torrents from a given tracker.
 
 ```yaml
@@ -91,7 +101,9 @@ regexp:
     - my_tracker:
         from: transmission_trackers
 ```
+
 Or if you want to remove torrents from multiple trackers.
+
 ```yaml
 regexp:
   reject_excluding:
@@ -100,6 +112,7 @@ regexp:
 ```
 
 ### preserve_tracker
+
 If do not want to remove any torrents from a given tracker.
 
 ```yaml

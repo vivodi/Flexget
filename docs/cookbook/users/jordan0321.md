@@ -3,15 +3,17 @@
 This is my current flexget configuration. I'll update this to add comments and explanations soon.
 
 Here are some things to know about my motivation for this configuration:
-* My wife and I have about 60+ shows between the two of us that we download
-* My son is a fan of
-  * CFL - Saskatchewan Roughriders
-  * NFL - Seattle Seahawks and New York Jets
-  * NHL - Pittsburgh Penguins and Winnipeg Jets
+
+- My wife and I have about 60+ shows between the two of us that we download
+- My son is a fan of
+  - CFL - Saskatchewan Roughriders
+  - NFL - Seattle Seahawks and New York Jets
+  - NHL - Pittsburgh Penguins and Winnipeg Jets
 
 ```console
 jordan@claire:~/.flexget$ cat config.yml
 ```
+
 ```yaml
 templates:
   clairetransmission:
@@ -64,7 +66,7 @@ tasks:
   tstn_nfl:
     rss: http://www.thesportstorrentnetwork.co.uk/rss.php?cat=27
     headers:
-      Cookie: "uid=xxxxx; pass=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      Cookie: 'uid=xxxxx; pass=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
     regexp:
       accept:
         - seahawks
@@ -84,7 +86,7 @@ tasks:
   tstn_nhl:
     rss: http://www.thesportstorrentnetwork.co.uk/rss.php?cat=1
     headers:
-      Cookie: "uid=xxxxx; pass=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      Cookie: 'uid=xxxxx; pass=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
     regexp:
       accept:
         - penguins
@@ -93,7 +95,7 @@ tasks:
         - french
     template:
       - clairetransmission
-      - emailinfo      
+      - emailinfo
       - privatetracker
     transmission:
       path: /mnt/big1/sports/NHL
@@ -138,12 +140,12 @@ tasks:
         regexp: details.php\?id=(?P<id>\d+).*
         format: download.php?torrent=\g<id>
     template:
-#      - clairetransmission
+      #      - clairetransmission
       - emailinfo
-#    transmission:
-#      bandwidthpriority: 1
-#      ratio: -1
-#      path: /mnt/big1/sports/CFL
+    #    transmission:
+    #      bandwidthpriority: 1
+    #      ratio: -1
+    #      path: /mnt/big1/sports/CFL
     download: /mnt/big1/torrents/
     email:
       to:
@@ -158,16 +160,17 @@ tasks:
     email:
       to:
         - jordan@xxxxxxxx.ca
-        - christy@xxxxxxxx.ca 
+        - christy@xxxxxxxx.ca
     template:
       - emailinfo
-
 ```
 
 My email template:
+
 ```console
 jordan@claire:~/.flexget$ cat templates/showrss.template
 ```
+
 ```jinja
 {% if task.accepted -%}
 {{task.accepted|length}} new torrent(s) has/have just been added:
@@ -178,6 +181,7 @@ jordan@claire:~/.flexget$ cat templates/showrss.template
 ```
 
 The contents of the ~Series_To_RSS folder:
+
 ```console
 jordan@claire:$ ls -l /mnt/big1/tvshows/~Series_To_RSS
 total 0

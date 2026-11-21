@@ -6,4 +6,3 @@ By asking the user for a few basic questions, we can build a task (or maybe more
 ## Design
 
 Core functionality should be separated from actual usage in order to easily apply this to both CLI and WEBUI, as it will be relevant in both.
-

@@ -1,7 +1,9 @@
 # BuffaloLinkstation (out-of-date)
 
 ## Python set-up
+
 Assuming you are using the IPKG package manager, you will first need to set up python by using:
+
 ```console
 $ ipkg install python27 py27-setuptools
 $ easy_install-2.7 pip
@@ -10,6 +12,7 @@ $ easy_install-2.7 pip
 You might want to remove old version of python25 (including py25* packages and /opt/local/lib/python2.5/ directory) before going any further.
 
 ## FlexGet setup
+
 You now can use pip to install FlexGet:
 
 ```console
@@ -40,13 +43,16 @@ $ /opt/local/bin/flexget
 You will need a configuration file, whereas the most simple version you find on the homepage and more complete versions in the cookbook, linked below.
 
 ## FlexGet upgrade
+
 Run the following command:
+
 ```console
 $ /opt/local/bin/pip install --upgrade flexget
 $ /opt/local/bin/flexget --check
 ```
 
 Sometimes upgrading doesn't work, especially when you have multiple version of PHP installed. In that case you need to reinstall. Run the following to uninstall flexget (no worries, your settings stay where they are):
+
 ```console
 $ /opt/local/bin/pip uninstall flexget
 ```
@@ -56,6 +62,7 @@ After that make sure that the /opt/local/lib/python<version>/site-packages does 
 After deleting everything, just reinstall.
 
 ## Cron job
+
 If you want FlexGet to automatically run e.g. every 45 minutes you can include the following in your crontab:
 
 ```text

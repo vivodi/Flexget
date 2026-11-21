@@ -1,5 +1,6 @@
 # Problems with using pip
-Make sure your `pip` command uses python version that is compatible with FlexGet. 
+
+Make sure your `pip` command uses python version that is compatible with FlexGet.
 
 ```console
 $ pip --version
@@ -33,9 +34,11 @@ ImportError: cannot import name IncompleteRead
 Solution in the forum was to remove pip from OS package manager. And the follow [this](https://pip.pypa.io/en/latest/installing/#install-pip).
 
 ## Default python version switched
+
 ```console
 [root@foobar ~]# pip install --upgrade flexget
 ```
+
 ```pytb
 Traceback (most recent call last):
   File "/usr/bin/pip", line 5, in <module>
@@ -52,6 +55,7 @@ pkg_resources.DistributionNotFound: pip==1.2.1
 This is most likely because operating system has changed from using python 2.7 to 3.2. Reinstall pip and FlexGet.
 
 ## Command not found
+
 If for some reason the flexget executable is not in place even after installing with pip you may get error like.
 
 ```console
@@ -72,6 +76,7 @@ $ curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py | sudo py
 ```
 
 ## Distribute package
+
 ```pytb
 Traceback (most recent call last):
 File "/usr/local/lib/python2.7/site-packages/distribute-0.6.14-py2.7.egg/setuptools/command/egg_info.py", line 308, in run
@@ -96,6 +101,7 @@ $ sudo pip uninstall distribute
 ```
 
 ## A plugin with the same name is already registered
+
 For some reason the pip leaves files hanging from older version sometimes. If you encounter this it's best to do is update pip and do some cleanup.
 
 Upgrade pip with
@@ -129,8 +135,8 @@ $ pip install flexget
 ```
 
 ## ImportError: cannot import name IncompleteRead
-This is caused by a bug in Ubuntu's pip package. You'll need to uninstall pip with apt, then install with the instructions [here](https://pip.pypa.io/en/latest/installing.html#install-pip).
 
+This is caused by a bug in Ubuntu's pip package. You'll need to uninstall pip with apt, then install with the instructions [here](https://pip.pypa.io/en/latest/installing.html#install-pip).
 
 ### Removing leftovers
 

@@ -1,6 +1,7 @@
 # Set deluge options trough series groups
 
 ## Movedone groups
+
 ```yaml
 series:
   settings:
@@ -18,4 +19,3 @@ series:
 ```
 
 You can use this in feed or preset
-

@@ -1,12 +1,13 @@
 # Discover
-Creates entries based on search results. Queries are produced based on another input plugin(s).
 
+Creates entries based on search results. Queries are produced based on another input plugin(s).
 
 This may seem a bit scary at first, but just remember discover is normal input like rss feed
 
 Cookbook example: [discoverfeed](/cookbook/movies/discover-feed)
 
 ## Config Format
+
 ```yaml
 discover:
   what:
@@ -23,21 +24,24 @@ discover:
 
 ## Options
 
-| Option | Default | Description |
-| --- | --- | --- |
-|limit| - | Set max results from each search engine. |
-|interval| 5 hours| Time between trying searches again. |
-|release_estimations|strict|Can be `loose`, `strict` or `ignore`, `smart` or `optimistic: <interval>`. <br/><br/> `strict` will reject all episodes/movies without air dates.<br/> `loose` will check for release dates, if release date can not be determined perform search anyway.<br/>`optimistic` sets the estimation mode to `strict` but starts searching `optimistic: <interval>` units (eg. 7 days) before release date. <br/>`ignore` no release date checking will be attempted (try to use `optimistic` if possible)<br/> `smart` will reject entries that are identified but do not contain a release date and accept entries that are not found |
+| Option              | Default | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| limit               | -       | Set max results from each search engine.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| interval            | 5 hours | Time between trying searches again.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| release_estimations | strict  | Can be `loose`, `strict` or `ignore`, `smart` or `optimistic: <interval>`. <br/><br/> `strict` will reject all episodes/movies without air dates.<br/> `loose` will check for release dates, if release date can not be determined perform search anyway.<br/>`optimistic` sets the estimation mode to `strict` but starts searching `optimistic: <interval>` units (eg. 7 days) before release date. <br/>`ignore` no release date checking will be attempted (try to use `optimistic` if possible)<br/> `smart` will reject entries that are identified but do not contain a release date and accept entries that are not found |
 
 ### Supported search engines
+
 An overview of available [search plugins](/plugins/index.md#search) can be found [here](/plugins/index.md#search). For a list of installed search plugins use command `flexget plugins --interface search`.
 
 ### Reruns
+
 When using <plugin:next_series_episodes> as an input for `discover` it will attempt to retrieve new episodes until it fails to find more (up to 100 runs). The number of reruns can be limited with <plugin:max_reruns> plugin.
 
 ## Examples
 
 ### Search next series episodes
+
 ```yaml
 discover:
   what:
@@ -51,6 +55,7 @@ series:
 Requires <plugin:series> configuration or <plugin:configure_series> in the task.
 
 ### Search movie list
+
 This example would produce results from the piratebay search engine based on the movies in the list `movies` (default name) in the <plugin:movie_list> plugin. It will only search for movies that have a release date that is no more than 30 days in the future.
 
 ```yaml
@@ -63,7 +68,7 @@ tasks:
         - movie_list: movies
       from:
         - piratebay:
-            category: "highres movies"
+            category: 'highres movies'
             sort_by: seeds
       interval: 1 day
     list_match:
@@ -88,4 +93,3 @@ discover:
 ```
 
 See <plugin:list_match> and <plugin:movie_list> for further information.
-

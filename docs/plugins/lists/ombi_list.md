@@ -4,16 +4,16 @@ The `ombi_list` plugin integrates FlexGet with your Ombi instance, allowing you 
 
 ## Options
 
-| Option        | Type   | Required | Description                                                                          |
-|---------------|--------|----------|--------------------------------------------------------------------------------------|
-| `url`         | str    | Yes      | Ombi server URL (e.g. `https://ombi.yourdomain.com`)                                 |
-| `api_key`     | str    | Yes      | Ombi API key                                                                         |
-| `type`        | str    | Yes      | List type: `movies`, `shows`, `seasons`, or `episodes`                               |
-| `status`      | str    | No       | Filter by request status (`requested`, `approved`, `denied`) (movies/episodes only)  |
-| `hide_available` | bool | No      | Exclude available episodes (episodes only, default: `no`)                            |
-| `on_remove`   | str    | No       | Use `"deleted"` to actually delete when used in `list_remove`                        |
+| Option           | Type | Required | Description                                                                         |
+| ---------------- | ---- | -------- | ----------------------------------------------------------------------------------- |
+| `url`            | str  | Yes      | Ombi server URL (e.g. `https://ombi.yourdomain.com`)                                |
+| `api_key`        | str  | Yes      | Ombi API key                                                                        |
+| `type`           | str  | Yes      | List type: `movies`, `shows`, `seasons`, or `episodes`                              |
+| `status`         | str  | No       | Filter by request status (`requested`, `approved`, `denied`) (movies/episodes only) |
+| `hide_available` | bool | No       | Exclude available episodes (episodes only, default: `no`)                           |
+| `on_remove`      | str  | No       | Use `"deleted"` to actually delete when used in `list_remove`                       |
 
-*For `shows` and `seasons`, `status` and `hide_available` are not supported.*
+_For `shows` and `seasons`, `status` and `hide_available` are not supported._
 
 ## Example
 

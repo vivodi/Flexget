@@ -1,7 +1,9 @@
 # Advanced Tips And Tricks
+
 Here you can find some advanced YML configuration tricks. These are mainly for those who really like to tinker with application.
 
 ## Defining download paths as variables (yaml-references)
+
 In case you have multiple download locations, or path is long, you may wish to use variables instead of typing full path on each download location.
 
 Example:
@@ -46,6 +48,7 @@ feeds:
 ```
 
 ## Extending feed configuration
+
 In case you have similar feed configurations you can use use one of them as template, or create separate non-used template outside feeds list.
 
 Example:
@@ -67,4 +70,5 @@ feeds:
 In above example `feed B` also has everything configured in `feed A`, but the rss value has been overwritten with another site.
 
 ## Disable feeds without commenting them out
+
 You can disable feeds temporarily by prefixing names with _ character. This is much easier than commenting out all lines.

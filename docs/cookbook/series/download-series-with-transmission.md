@@ -1,7 +1,7 @@
 # Download series with transmission (advanced)
 
-
 **config.yml** - template section:
+
 ```yaml
 templates:
   global:
@@ -35,7 +35,7 @@ templates:
     # -> I've got multiple volumes with tv series in my setup and not all of them are always
     # -> connected or mounted to my system, but I will check them with the plugin exists_series.
     # -> So I used the plugin adv_exec to execute a shell script which manages my volumes.
-    # -> The script creates symbolic links for each "real" volume and creates "fake" folders 
+    # -> The script creates symbolic links for each "real" volume and creates "fake" folders
     # -> for each missed volume in ~/.flexget/exists_series/folder[0|1|2|...](/0|1|2|...)
     adv_exec:
       on_start:
@@ -118,7 +118,7 @@ feeds:
       - transmissionrpc
       - tv
     priority: 50
-    
+
 # Inspired by the great wiki cookbook entry "Sort Downloads" (https://flexget.com/wiki/Cookbook/SortDownloads)
 # I designed some "feeds" that manages my downloaded series on my local machine and on my network storage.
 # It will sort the completed torrents by "<series_name>/Season <series_season>/<file>" (remote and local)
@@ -218,7 +218,9 @@ Uses plugins: <plugin:template>, <plugin:email>, <plugin:transmission>, `adv_exe
 [Back to The Cookbook](/cookbook/index)
 
 ## referenced helper script(s) in config.yml
+
 **manage_exists_series.sh**:
+
 ```bash
 EXISTS_SERIES="/Users/flexget/.flexget/exists_series"
 VOLUMES=(

@@ -1,4 +1,5 @@
 # URL Rewrite
+
 Read [how URL rewriting works](/guide/url-rewriters).
 
 Allows manipulating download pages into proper download URLs. If information required to generate the URL is not present, the site needs urlrewriting plugin.
@@ -25,6 +26,7 @@ http://imaginary.org/download/1234/test.torrent
 ```
 
 ## Escaping
+
 Few regexp characters absolutely need to be escaped with `\` (in context of urls). At least + and ? metacharacters.
 
 **Example**

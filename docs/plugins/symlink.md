@@ -2,16 +2,16 @@
 
 ## Syntax:
 
-|  Option  |  Values  |  Description  |
-| --- | --- | --- |
-| to | \<directory path> | Accepted entries are moved to this directory. Capable of *value replacement. Defaults to download path. Entry field `move_to` can be used to override the given path on a per entry basis. |
-| existing | \<fail/ignore> | If the link already exists, choose to have the entry fail, or accept the entry (but ignore the command to create the symlink). Default is `fail`.
-| rename | \<filename> | Accepted entries are renamed to this filename (inside of the `to` directory). Capable of *value replacement. |
-| link_type | \<soft/hard> | Hardlinking directories creates new dirs and recursively hardlinks all files. Default is `soft`. |
+| Option    | Values            | Description                                                                                                                                                                                |
+| --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| to        | \<directory path> | Accepted entries are moved to this directory. Capable of *value replacement. Defaults to download path. Entry field `move_to` can be used to override the given path on a per entry basis. |
+| existing  | \<fail/ignore>    | If the link already exists, choose to have the entry fail, or accept the entry (but ignore the command to create the symlink). Default is `fail`.                                          |
+| rename    | \<filename>       | Accepted entries are renamed to this filename (inside of the `to` directory). Capable of *value replacement.                                                                               |
+| link_type | \<soft/hard>      | Hardlinking directories creates new dirs and recursively hardlinks all files. Default is `soft`.                                                                                           |
 
 *Note: Info on value replacement can be found in the example [here](/guide/jinja). Commonly used replacement values come from the `Entry field` found [here](/guide/entry)
-## Examples
 
+## Examples
 
 ### Watchlist directory
 

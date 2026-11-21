@@ -1,7 +1,9 @@
 # qBittorrent
-Downloads content from entry URL and loads it into the  qBittorrent bittorrent client.
+
+Downloads content from entry URL and loads it into the qBittorrent bittorrent client.
 
 ## Requirements
+
 - The `qbittorrent` extra provided by FlexGet is installed.
   ```console
   $ pip install flexget[qbittorrent]
@@ -19,25 +21,25 @@ qbittorrent: yes
 
 **Options**
 
-|  Name  |  Description  |
-| --- | --- |
-| host | qBittorrent host (default *localhost*) |
-| port | qBittorrent port (default *8080*) |
-| username | qBittorrent username that was set in the WebUI options. Can be omitted if *Bypass authentication for localhost* is checked |
-| password | qBittorrent password that was set in the WebUI options. Can be omitted if *Bypass authentication for localhost* is checked |
-| use_ssl | Connect to the provided hostname using https (default *False*) |
-| verify_cert | Enable or disable SSL certficate verification (default *True*) |
-| path | The download location |
-| incomplete_path | The temporary download location for incomplete downloads |
-| label | Assigns corresponding qBittorrent label/category |
-| tags | Assign one or more tags to torrent. Can be used both in config and in a task. |
-| maxdownspeed | Set torrent download speed limit. Unit in kilobytes/second |
-| maxupspeed | Set torrent upload speed limit. Unit in kilobytes/second |
-| add_paused | Add torrents in the paused state (default: *False*) |
-| skip_check | Skip initial hash check (default: *False*) |
-| ratio_limit | Set torrent ratio limit. Unit is a float. Default is -2 if unspecified (server-side). -2 means the global limit should be used, -1 means no limit. |
-| seeding_time_limit | Set torrent seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side). |
-| inactive_seeding_time_limit | Set innactive seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side). |
+| Name                        | Description                                                                                                                                        |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| host                        | qBittorrent host (default _localhost_)                                                                                                             |
+| port                        | qBittorrent port (default _8080_)                                                                                                                  |
+| username                    | qBittorrent username that was set in the WebUI options. Can be omitted if _Bypass authentication for localhost_ is checked                         |
+| password                    | qBittorrent password that was set in the WebUI options. Can be omitted if _Bypass authentication for localhost_ is checked                         |
+| use_ssl                     | Connect to the provided hostname using https (default _False_)                                                                                     |
+| verify_cert                 | Enable or disable SSL certficate verification (default _True_)                                                                                     |
+| path                        | The download location                                                                                                                              |
+| incomplete_path             | The temporary download location for incomplete downloads                                                                                           |
+| label                       | Assigns corresponding qBittorrent label/category                                                                                                   |
+| tags                        | Assign one or more tags to torrent. Can be used both in config and in a task.                                                                      |
+| maxdownspeed                | Set torrent download speed limit. Unit in kilobytes/second                                                                                         |
+| maxupspeed                  | Set torrent upload speed limit. Unit in kilobytes/second                                                                                           |
+| add_paused                  | Add torrents in the paused state (default: _False_)                                                                                                |
+| skip_check                  | Skip initial hash check (default: _False_)                                                                                                         |
+| ratio_limit                 | Set torrent ratio limit. Unit is a float. Default is -2 if unspecified (server-side). -2 means the global limit should be used, -1 means no limit. |
+| seeding_time_limit          | Set torrent seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side).                                         |
+| inactive_seeding_time_limit | Set innactive seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side).                                       |
 
 ### Examples
 

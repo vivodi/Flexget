@@ -1,7 +1,9 @@
 # torznab
+
 Designed to search using Torznab indexers with with <plugin:discover> plugins. Tested using [Jackett](https://github.com/Jackett/Jackett), though should work with any Torznab indexer.
 
 ## Config format
+
 ```yaml
 discover:
   what:
@@ -13,11 +15,11 @@ discover:
         [searcher]: <value>
         [categories]: <values>
 ```
-| Option | Default | Description |
-| --- | --- | --- |
-|searcher| search | Can be `movie`, `tv`, `tvsearch` or `search`. <br/><br/>`tv` and `tvsearch` are aliases.<br/>`tv` and `movie` both take advantage of metadata provided by torznab feeds and matches the results with metadata available in the flexget entry already (trakt_id, imdb_id, etc.).<br/>`search` is a simple search without the additional checks described above. |
-|categories| -| List of znab categories to restrict the search to, see [newznab documentation](https://newznab.readthedocs.io/en/latest/misc/api/#predefined-categories) for the category ids. |
 
+| Option     | Default | Description                                                                                                                                                                                                                                                                                                                                                    |
+| ---------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| searcher   | search  | Can be `movie`, `tv`, `tvsearch` or `search`. <br/><br/>`tv` and `tvsearch` are aliases.<br/>`tv` and `movie` both take advantage of metadata provided by torznab feeds and matches the results with metadata available in the flexget entry already (trakt_id, imdb_id, etc.).<br/>`search` is a simple search without the additional checks described above. |
+| categories | -       | List of znab categories to restrict the search to, see [newznab documentation](https://newznab.readthedocs.io/en/latest/misc/api/#predefined-categories) for the category ids.                                                                                                                                                                                 |
 
 ## CLI
 
@@ -62,10 +64,12 @@ Categories:
     └─ 7020: Books/EBook
     └─ 7030: Books/Comics
   8000: Other
-```  
+```
 
 ## Examples
+
 ### Search for movies from trakt watchlist
+
 ```yaml
 tasks:
   discovermovies:
@@ -95,7 +99,9 @@ tasks:
       username: transmission
       add_paused: Yes
 ```
+
 ### Search for HD tv shows
+
 ```yaml
 torznab:
   url: http://jackett:9117/api/v2.0/indexers/all/results/torznab/api

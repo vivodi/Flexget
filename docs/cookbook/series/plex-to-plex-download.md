@@ -7,7 +7,7 @@ import_series:
   from:
     plex:
       server: 192.168.0.20
-      section: 3  
+      section: 3
 plex:
   section: 3
   server: 111.222.333.444

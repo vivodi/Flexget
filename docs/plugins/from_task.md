@@ -19,7 +19,7 @@ tasks:
         - from_task: my-custom-searches
       from:
         - search_rss: http://somewhere
-  
+
   # Sub task to do some additional processing
   custom-searches:
     rss: http://someplace

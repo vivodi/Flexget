@@ -1,10 +1,13 @@
 # `service`
+
 **`WARNING:`** This plugin (Windows Service Installer) is not very well tested. Somebody please improve this documentation.
 
 This CLI command can be used to install a windows service which runs the FlexGet daemon.
 
 ## Usage
+
 ### REQUIREMENTS
+
 **`PYWIN32`**
 This plugin requires pywin32 to be installed. Download [here](https://sourceforge.net/projects/pywin32/files/pywin32/Build%20220/).
 

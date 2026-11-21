@@ -1,4 +1,5 @@
 ### New movies plugin
+
 ```yaml
 movies:
   comedy, scifi:
@@ -11,11 +12,11 @@ movies:
   musical:
     action: reject # explicit
 
-# how to handle actor accepts?
-	
+  # how to handle actor accepts?
+
   actor[jackie, chan]:
     action: accept
-    
+
 # what about musical with jackie chan?
 
 # languages? primary language?

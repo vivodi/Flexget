@@ -1,10 +1,10 @@
 # Telegram
+
 :::{tip}
 Telegram is a part of the [notifier](/plugins/index.md#notifier-services-output) plugin system.
 :::
 
 Send a message to one or more Telegram users or groups upon accepting a download.
-
 
 ## Preparations
 
@@ -19,15 +19,14 @@ Send a message to one or more Telegram users or groups upon accepting a download
 
 ## Configuration
 
-|Option|Type|Description|Default|
-|---|---|---|---|
-|bot_token|text|**Required.** Bot token.|N/A
-|parse_mode|text|[Message parsing](https://core.telegram.org/bots/api#formatting-options). Can be `html`, `markdown` or `markdown_legacy`.|None
-|disable_previews|boolean|Disable web page previews in messages.|False
-|recipients|array|**At least one is required.** List of recipients type. Can be `chat_id`(recommended), `username`, `group` or `fullname`. See config example for details. Note: Values here are case-sensitive.|N/A
-|socks_proxy|text|`socks5://user:pass@host:port` If no authentication is required, `user:pass` should be omitted, and you can omit the `@` at your discretion.|None
-|images|array|Image paths, the specified images will be sent to Telegram.|None
-  
+| Option           | Type    | Description                                                                                                                                                                                    | Default |
+| ---------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| bot_token        | text    | **Required.** Bot token.                                                                                                                                                                       | N/A     |
+| parse_mode       | text    | [Message parsing](https://core.telegram.org/bots/api#formatting-options). Can be `html`, `markdown` or `markdown_legacy`.                                                                      | None    |
+| disable_previews | boolean | Disable web page previews in messages.                                                                                                                                                         | False   |
+| recipients       | array   | **At least one is required.** List of recipients type. Can be `chat_id`(recommended), `username`, `group` or `fullname`. See config example for details. Note: Values here are case-sensitive. | N/A     |
+| socks_proxy      | text    | `socks5://user:pass@host:port` If no authentication is required, `user:pass` should be omitted, and you can omit the `@` at your discretion.                                                   | None    |
+| images           | array   | Image paths, the specified images will be sent to Telegram.                                                                                                                                    | None    |
 
 In case of message error when using `parse_mode`, the parsing will fall back to basic. This can be caused due to unclosed tags (watch out for wandering underscore when using markdown)
 
@@ -37,6 +36,7 @@ Methods other than `chat_id` require sending a message just before the first run
 Not all Telegram users have a username. In such cases you would have to use the `fullname` approach. Otherwise, it is much easier to use the `username` configuration.
 
 ## Configuration examples
+
 :::{note}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
@@ -65,6 +65,7 @@ my-task:
 ```
 
 ## Example using Jinja2 template and markdown
+
 ```yaml
 templates:
   my_template_name:

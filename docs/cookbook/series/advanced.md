@@ -1,4 +1,5 @@
 # Advanced example with setting groups and qualities
+
 How to use most of the series plugin features, with template:
 
 ```yaml
@@ -11,8 +12,8 @@ templates:
 
       720p:
         - house
-        - chuck 
- 
+        - chuck
+
       normal:
         - the colbert report
 
@@ -26,5 +27,4 @@ feeds:
   my-feed-b:
     rss: http://example.com/feed-b.rss
     template: tv
-
 ```

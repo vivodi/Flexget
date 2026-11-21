@@ -15,7 +15,7 @@ parameterize:
     # Any configuration setting which should be dynamic
     # can use Jinja to reference entry fields from the entries
     # produced by the plugin in the 'using' part of the config.
-    plugin_to_be_configured: "{{parameterized_config_value}}"
+    plugin_to_be_configured: '{{parameterized_config_value}}'
   using:
     # This is the input plugin which will produce the dynamic
     # config values for use in the above 'plugin' section.
@@ -23,12 +23,13 @@ parameterize:
 ```
 
 ### Example
+
 This plugin can probably best be explained with an example. If you have a list of urls for rss feeds in a csv file, and want to use the <plugin:rss> plugin to fetch all of those feeds, the parameterize plugin can accomplish that with the following.
 
 ```yaml
 parameterize:
   plugin:
-    rss: "{{url}}"
+    rss: '{{url}}'
   using:
     csv: /my/list_of_rss_feeds
 ```

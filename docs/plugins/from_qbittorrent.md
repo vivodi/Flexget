@@ -1,25 +1,27 @@
 # From QBittorrent
+
 This plugin creates an entry for each item you have loaded in qbittorrent.
 
 :::{warning}
-This plugin requires the `qbittorrent-api` library. 
+This plugin requires the `qbittorrent-api` library.
 :::
 
 To install it, run:
+
 ```console
 $ pip install qbittorrent-api
 ```
 
 ## Options
 
-| Name | Info | Description |
-| --- | --- | --- |
-| host | Text | Where qbittorrent is listening |
-| port | Number | Connected port  |
-| username | Text |  |
-| password | Text |  |
-| category | Text | Create entries only from given category name |
-| completed | [yes\|no] | Create only completed torrents |
+| Name      | Info      | Description                                  |
+| --------- | --------- | -------------------------------------------- |
+| host      | Text      | Where qbittorrent is listening               |
+| port      | Number    | Connected port                               |
+| username  | Text      |                                              |
+| password  | Text      |                                              |
+| category  | Text      | Create entries only from given category name |
+| completed | [yes\|no] | Create only completed torrents               |
 
 ## Provides entry fields
 
@@ -47,8 +49,6 @@ $ pip install qbittorrent-api
 - qbittorrent_is_errored
 - qbittorrent_is_paused
 - qbittorrent_is_uploading
-
-
 
 **Example:**
 

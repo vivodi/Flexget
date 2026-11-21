@@ -1,6 +1,6 @@
 # Ghent
 
-This is my configuration.  I try to keep things as simple as possible.  I lean heavily towards scene releases as they're confirmed clean and have good quality.
+This is my configuration. I try to keep things as simple as possible. I lean heavily towards scene releases as they're confirmed clean and have good quality.
 
 Because I pull from a site that uses unrarred files and you subscribe to shows along with another site that is more vanilla I have 2 templates that are anchored to each other using the power of YAML.
 
@@ -12,9 +12,9 @@ Updated: 2016-07-07
 secrets: secrets.yml
 
 schedules:
-#  - tasks: seed-series-db
-#    interval:
-#      hours: 4
+  #  - tasks: seed-series-db
+  #    interval:
+  #      hours: 4
   - tasks: extract-rars
     interval:
       minutes: 15
@@ -128,7 +128,6 @@ templates:
             - TASTETV
             - TLA
             - W4F
-
 
 tasks:
   # task: seed-series-db

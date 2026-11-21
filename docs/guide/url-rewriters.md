@@ -1,4 +1,5 @@
 # URL Rewriters
+
 ## What are they for
 
 Many RSS-feeds (and other inputs) don't provide URLs directly to a torrent-file, but instead point to a download page, often with a completely different domain name. This makes these feeds almost useless for automating downloading in most of the applications. FlexGet overcomes this by providing clean and easy way to add custom functionality for such sites.
@@ -15,37 +16,37 @@ URL Rewriters do not need to be configured aside from generic <plugin:urlrewrite
 
 As of 2017-06 following rewriters are included. To get up to date list run command `flexget plugin --interface urlrewriter`.
 
-* 1337x
-* animeindex
-* anirena
-* archetorrent   
-* bakabt         
-* cinemageddon   
-* deadfrog
-* descargas2020
-* divxatope      
-* extratorrent   
-* eztv           
-* frenchtorrentdb
-* google
-* google_cse
-* hliang
-* iptorrents     
-* koreus         
-* newtorrents    
-* nnm-club       
-* nyaa           
-* piratebay      
-* <plugin:rmz>
-* serienjunkies  
-* shortened      
-* torrent411
-* torrentday
-* torrentleech   
+- 1337x
+- animeindex
+- anirena
+- archetorrent
+- bakabt
+- cinemageddon
+- deadfrog
+- descargas2020
+- divxatope
+- extratorrent
+- eztv
+- frenchtorrentdb
+- google
+- google_cse
+- hliang
+- iptorrents
+- koreus
+- newtorrents
+- nnm-club
+- nyaa
+- piratebay
+- <plugin:rmz>
+- serienjunkies
+- shortened
+- torrent411
+- torrentday
+- torrentleech
 
 ### Custom rewriting with regexp
 
-For unsupported sites you can often rewrite by using regexp. 
+For unsupported sites you can often rewrite by using regexp.
 
 This works only when URL is only slightly different from the download page, see <plugin:urlrewrite> plugin for more information.
 

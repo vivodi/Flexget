@@ -1,46 +1,49 @@
 # Anime Relations
+
 Populates an entry with ID fields on different databases
 
 ```yaml
 anime_relations: true
 ```
+
 The plugin doesn't search for titles, only existing ID fields on the entry so at least one is required. It prioritizes the same order as the table below.
+
 - If the source ID can match multiple results it will pick the most recent one.
   - When falling back to `tvdb_id` or `tmdb_id` it will try to use season information to narrow results down.
 
-
 ## Populated fields
-| Field | Source | Searchable | Unique |
-| --- | --- | --- | --- |
-| `anidb_id` | [AniDB](plugin:anidb_list) | ✔ | ✔ |
-| `al_id` | <plugin:anilist> | ✔ | ✔ |
-| `mal_id` | [MyAnimeList](plugin:my_anime_list) | ✔ | ✔ |
-| `animecountdown_id` | [Anime Countdown](https://animecountdown.com) | ✔ | ✔ |
-| `ann_id` | [Anime News Network](https://www.animenewsnetwork.com) | ✔ | ✔ |
-| `animeplanet_id` | [Anime Planet](https://anime-planet.com) | ✔ | ✔ |
-| `anisearch_id` | [aniSearch](http://anisearch.com) | ✔ | ✔ |
-| `imdb_id` | [IMDB](plugin:imdb_lookup) | ✔ | ❌ |
-| `kitsu_id` | <plugin:kitsu> (Can be extracted from the plugin's `url` field) | ✔ | ✔ |
-| `livechart_id` | [LiveChart](https://www.livechart.me) | ✔ | ✔ |
-| `simkl_id` | [SIMKL](https://simkl.com) | ✔ | ✔ |
-| `tmdb_id` | [TMDB](plugin:tmdb_lookup) | ✔ | ❌ |
-| `tmdb_offset` | Episode offset in relation to AniDB. <br> For cases where TMDB merges seasons/cours into a single season | ❌ | ❌ |
-| `tmdb_season` | TMDB season in relation to AniDB | ❌ | ❌ |
-| `tvdb_id` | [TVDB](plugin:thetvdb_lookup) | ✔ | ❌ |
-| `tvdb_offset` | Episode offset in relation to AniDB. <br> For cases where TVDB merges seasons/cours into a single season | ❌ | ❌ |
-| `tvdb_season` | TVDB season in relation to AniDB | ❌ | ❌ |
 
-
+| Field               | Source                                                                                                   | Searchable | Unique |
+| ------------------- | -------------------------------------------------------------------------------------------------------- | ---------- | ------ |
+| `anidb_id`          | [AniDB](plugin:anidb_list)                                                                               | ✔          | ✔      |
+| `al_id`             | <plugin:anilist>                                                                                         | ✔          | ✔      |
+| `mal_id`            | [MyAnimeList](plugin:my_anime_list)                                                                      | ✔          | ✔      |
+| `animecountdown_id` | [Anime Countdown](https://animecountdown.com)                                                            | ✔          | ✔      |
+| `ann_id`            | [Anime News Network](https://www.animenewsnetwork.com)                                                   | ✔          | ✔      |
+| `animeplanet_id`    | [Anime Planet](https://anime-planet.com)                                                                 | ✔          | ✔      |
+| `anisearch_id`      | [aniSearch](http://anisearch.com)                                                                        | ✔          | ✔      |
+| `imdb_id`           | [IMDB](plugin:imdb_lookup)                                                                               | ✔          | ❌     |
+| `kitsu_id`          | <plugin:kitsu> (Can be extracted from the plugin's `url` field)                                          | ✔          | ✔      |
+| `livechart_id`      | [LiveChart](https://www.livechart.me)                                                                    | ✔          | ✔      |
+| `simkl_id`          | [SIMKL](https://simkl.com)                                                                               | ✔          | ✔      |
+| `tmdb_id`           | [TMDB](plugin:tmdb_lookup)                                                                               | ✔          | ❌     |
+| `tmdb_offset`       | Episode offset in relation to AniDB. <br> For cases where TMDB merges seasons/cours into a single season | ❌         | ❌     |
+| `tmdb_season`       | TMDB season in relation to AniDB                                                                         | ❌         | ❌     |
+| `tvdb_id`           | [TVDB](plugin:thetvdb_lookup)                                                                            | ✔          | ❌     |
+| `tvdb_offset`       | Episode offset in relation to AniDB. <br> For cases where TVDB merges seasons/cours into a single season | ❌         | ❌     |
+| `tvdb_season`       | TVDB season in relation to AniDB                                                                         | ❌         | ❌     |
 
 ## Example
 
 ```yaml
 anime_relations: true
 mock:
-  - {title: 'Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season', al_id: 108632}
+  - { title: 'Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season', al_id: 108632 }
 accept_all: true
 ```
+
 ### Result:
+
 ```text
 ─── Accepted ───────────────────────────────────────────────────────────────────────
 title                      : Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season
@@ -64,5 +67,6 @@ tvdb_season                : 2
 ```
 
 #### Additional Information:
+
 - The relations are based on AniDB
 - The plugin gets the information from [Fribb/anime-lists](https://github.com/Fribb/anime-lists) and [Anime-Lists/anime-lists](https://github.com/Anime-Lists/anime-lists)

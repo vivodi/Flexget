@@ -1,4 +1,5 @@
 # List Remove
+
 :::{tip}
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::

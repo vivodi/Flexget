@@ -7,10 +7,12 @@ Follow the instructions for your operating system [here](https://docs.docker.com
 ## Running a Docker FlexGet image
 
 ### Official Image
+
 - [flexget/flexget](https://hub.docker.com/r/flexget/flexget)
 - [ghcr.io/flexget/flexget](https://github.com/flexget/flexget/pkgs/container/flexget)
 
 This image is based on python:3.11-alpine. It includes:
+
 - `boto3`
 - `deluge-client`
 - `ftputil`
@@ -27,6 +29,7 @@ If you need other pip or alpine packages, you can create a custom script to run 
 ### Usage
 
 #### docker cli
+
 ```console
 $ docker run -d \
     --name flexget \
@@ -39,12 +42,14 @@ $ docker run -d \
 
 **Parameters:**
 
-- `-v /host/config:/config` *(required)*: Mounts the host configuration directory to `/config` inside the container.
-- `-e TZ=$TIMEZONE` *(optional)*: Sets the container timezone (e.g., `Asia/Tokyo`). Defaults to `UTC`.
-- `-p 5050:5050` *(optional)*: Exposes the port for the WebUI.
+- `-v /host/config:/config` _(required)_: Mounts the host configuration directory to `/config` inside the container.
+- `-e TZ=$TIMEZONE` _(optional)_: Sets the container timezone (e.g., `Asia/Tokyo`). Defaults to `UTC`.
+- `-p 5050:5050` _(optional)_: Exposes the port for the WebUI.
 
 #### docker compose
+
 Create a file called `compose.yaml`:
+
 ```yaml
 services:
   flexget:
@@ -53,16 +58,18 @@ services:
     command:
       - daemon
       - start
-      - --autoreload-config         # optional
+      - --autoreload-config # optional
     ports:
-      - 5050:5050                   # optional: for webui
+      - 5050:5050 # optional: for webui
     environment:
-      - TZ=$TIMEZONE                # optional: defaults to UTC
+      - TZ=$TIMEZONE # optional: defaults to UTC
     volumes:
-      - /host/config:/config        # required
-      - /host/downloads:/downloads 
+      - /host/config:/config # required
+      - /host/downloads:/downloads
 ```
+
 In the same directory as the `compose.yaml` file, run:
+
 ```console
 $ docker compose up
 ```
@@ -72,15 +79,17 @@ Replace `volumes:` host paths (eg. `/host/config`) with the host directory path 
 Replace `$TIMEZONE` with desired timezone. See list of valid timezones [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). Use the name in the tz database name column. Defaults to UTC if not specified.
 
 Valid image tags:
- - latest (default) - latest tagged version release
- - develop - latest commit on develop branch
- - major.minor.patch version (e.g. flexget/flexget:3.4.0)
- - major.minor version (e.g flexget/flexget:3.4)
- - major version (e.g. flexget/flexget:3)
+
+- latest (default) - latest tagged version release
+- develop - latest commit on develop branch
+- major.minor.patch version (e.g. flexget/flexget:3.4.0)
+- major.minor version (e.g flexget/flexget:3.4)
+- major version (e.g. flexget/flexget:3)
 
 #### Custom entrypoint
 
 `entrypoint.sh`
+
 ```sh
 #!/bin/sh
 
@@ -116,30 +125,37 @@ services:
 FROM flexget/flexget
 
 RUN set -x; \
-    apk add --no-cache PKG 
-    # or 
+    apk add --no-cache PKG
+    # or
     pip install --no-cache-dir PKG
 
 ```
+
 Build the image:
+
 ```console
 $ docker build -t <flexget image tag here>
 ```
+
 To upgrade your image to the latest FlexGet version make sure you add the --pull argument to your build command:
+
 ```console
 $ docker build --pull -t <flexget image tag here>
 ```
 
 ### Upgrading
+
 Since config files may need updating when the minor version gets bumped, best practice would be to pin the minor version in your compose file or docker run command. e.g. `flexget/flexget:3.13` If you are not pinning it, make sure you understand what docker commands will cause new versions to be pulled, and check [Upgrade Actions](/guide/upgrading/upgrade-actions) and make sure everything is working as expected after upgrading.
 
 #### Compose
+
 Run `docker compose pull` (after updating your pinned version if set) to pull the latest image.
 
 ### 3rd party images
-  - [linuxserver/flexget](https://hub.docker.com/r/linuxserver/flexget) / [ghcr.io/linuxserver/flexget](https://github.com/linuxserver/docker-flexget/pkgs/container/flexget) / lscr.io/linuxserver/flexget
-  - [wiserain/flexget](https://hub.docker.com/r/wiserain/flexget) / [ghcr.io/wiserain/flexget](https://github.com/wiserain/docker-flexget/pkgs/container/flexget)
-  
+
+- [linuxserver/flexget](https://hub.docker.com/r/linuxserver/flexget) / [ghcr.io/linuxserver/flexget](https://github.com/linuxserver/docker-flexget/pkgs/container/flexget) / lscr.io/linuxserver/flexget
+- [wiserain/flexget](https://hub.docker.com/r/wiserain/flexget) / [ghcr.io/wiserain/flexget](https://github.com/wiserain/docker-flexget/pkgs/container/flexget)
+
 ### Build your own image
 
 If you want to build your own, the Synology installation has a docker option with [instructions](synology-nas/docker) (adjust to your OS as needed since some instructions are Synology specific such as the volume paths).

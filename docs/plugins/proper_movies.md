@@ -1,7 +1,9 @@
 # Proper movies
+
 Keep track of downloaded movies and force re-download if proper version from same quality appears.
 
 ## Configuration:
+
 Set a time limit on how long to look for propers:
 
 ```yaml

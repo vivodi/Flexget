@@ -1,4 +1,5 @@
 # Existing series
+
 This plugin will reject all entries that represent an episode of a series that is already on disk.
 
 ## Example
@@ -10,7 +11,7 @@ exists_series: /storage/series/
 ## Example
 
 ```yaml
-exists_series: 
+exists_series:
   - /storage/series/
   - /downloads/series/
 ```

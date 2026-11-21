@@ -10,7 +10,6 @@ Chaque partie à son renommage de fichiers de la forme (NomSerie - SXXEXX - Qual
 Chaque partie déplace les fichiers terminés dans un dossier de la forme (VotreChemin/NomSerie/SXX/).
 La partie film, déplace le fichiers téléchargé dans un dossier personnalisé.
 
-
 Sample configuration file for downloading tvshows in HD VOSTFR since T411, movie with watchlist's IMDB in HD VOSTFR, deluged with software.
 -A Part VOSTFR / HD tvshows to get the latest episodes.
 -A Part VOSTFR / HD animated tvshows to get the latest episodes.
@@ -24,10 +23,10 @@ The movie part move the finish file in to a folder.
 
 ```yaml
 #Envois de mail lorsqu'un fichier est téléchargé
-﻿email:
+email:
   from: xx.xx@gmail.com
   to:
-   - xx.xx@gmail.com
+    - xx.xx@gmail.com
   subject: Flexget
   smtp_host: smtp.gmail.com
   smtp_port: 587
@@ -40,18 +39,18 @@ templates:
     plugin_priority:
       headers: 250
 
-# DL des series VOSTFR en HD
-  
+  # DL des series VOSTFR en HD
+
   tv-my_shows:
     template:
       - t411
     series:
-#Télécharge le dernier épisode de la série
+      #Télécharge le dernier épisode de la série
       - Better Call Saul:
           identified_by: ep
       - Community:
           identified_by: ep
-#Télécharge à partir de l'épisode S06E10
+      #Télécharge à partir de l'épisode S06E10
       - Cougar Town:
           begin: S06E10
       - Brooklyn Nine-Nine:
@@ -93,35 +92,35 @@ templates:
       - True Detective:
           identified_by: ep
       - Two And A Half Men:
-            begin: S12E14
+          begin: S12E14
       - Workaholics:
           begin: S05E01
       - Vikings:
           begin: S03E10
       - The X-Files:
           identified_by: ep
-#Envois le fichiers torrent à deluge et renomme le fichier une fois téléchargé de la forme The Simpsons - S20E15 - 720p.avi et déplace le fichier dans le dossier /Series/NomDeLaSerie/S**
+    #Envois le fichiers torrent à deluge et renomme le fichier une fois téléchargé de la forme The Simpsons - S20E15 - 720p.avi et déplace le fichier dans le dossier /Series/NomDeLaSerie/S**
     deluge:
-      content_filename: "{{series_name}} - {{series_id}} - {{quality}}"
+      content_filename: '{{series_name}} - {{series_id}} - {{quality}}'
       movedone: "/Series/{{ series_name }}/{{'S%02d'|format(series_season)}}"
       label: tv
-#Reject les torrent comportant les mots x265 et h265
+    #Reject les torrent comportant les mots x265 et h265
     regexp:
       reject:
         - x265
         - h265
 
-# DL des serie animes en VF et en HD
+  # DL des serie animes en VF et en HD
 
   tv-my_shows_fr_anime:
     template:
       - t411
     series:
       - Simpson:
-#          identified_by: ep
-           begin: S27E15
+          #          identified_by: ep
+          begin: S27E15
     deluge:
-      content_filename: "{{series_name}} - {{series_id}} - {{quality}}"
+      content_filename: '{{series_name}} - {{series_id}} - {{quality}}'
       movedone: "/Series/{{ series_name }}/{{'S%02d'|format(series_season)}}"
       label: tv
     regexp:
@@ -129,8 +128,7 @@ templates:
         - x265
         - h265
 
-
-# DL des series animes en VOSTFR et en HD
+  # DL des series animes en VOSTFR et en HD
 
   tv-my_shows_anime:
     template:
@@ -149,7 +147,7 @@ templates:
       - Bojack Horseman:
           identified_by: ep
     deluge:
-      content_filename: "{{series_name}} - {{series_id}} - {{quality}}"
+      content_filename: '{{series_name}} - {{series_id}} - {{quality}}'
       movedone: "/Series/{{ series_name }}/{{'S%02d'|format(series_season)}}"
       label: tv
     regexp:
@@ -158,8 +156,7 @@ templates:
         - h265
 
 tasks:
-
-#Taches Series VOSTFR et VF
+  #Taches Series VOSTFR et VF
 
   My_TV_Shows:
     priority: 1
@@ -168,7 +165,7 @@ tasks:
     discover:
       what:
         - emit_series: yes
-#Utilise l'api T411 en allant chercher dans la catégorie Série TV, puis dans les sous-catégorie VOSTFR et TVripHD 1080 et TVripHD720
+      #Utilise l'api T411 en allant chercher dans la catégorie Série TV, puis dans les sous-catégorie VOSTFR et TVripHD 1080 et TVripHD720
       from:
         - t411:
             category: Série TV
@@ -177,7 +174,6 @@ tasks:
               - TVripHD 1080
               - TVripHD 720
 
-  
   My_TV_Shows_fr_anime:
     priority: 2
     template:
@@ -208,23 +204,23 @@ tasks:
               - TVripHD 1080
               - TVripHD 720
 
-#Télécharge et déplace les films dans le dossier /Films
+  #Télécharge et déplace les films dans le dossier /Films
   movie_vo:
     deluge:
-      movedone: "/Films/"
+      movedone: '/Films/'
       label: movies
-#Rejete les torrents comportant les mots x265 et h265
+    #Rejete les torrents comportant les mots x265 et h265
     regexp:
       reject:
         - x265
         - h265
-#Récupère la liste des films depuis la Watchlist d'IMDB de l'utilisateur ur****
+    #Récupère la liste des films depuis la Watchlist d'IMDB de l'utilisateur ur****
     discover:
       what:
         - imdb_list:
             list: watchlist
             user_id: urxxxx
-#Effectue une recherche sur T411 dans la catégorie FIlms avec la qualité VOSTFR, HDrip 1080 et HDrip 720
+      #Effectue une recherche sur T411 dans la catégorie FIlms avec la qualité VOSTFR, HDrip 1080 et HDrip 720
       from:
         - t411:
             category: Films
@@ -233,7 +229,6 @@ tasks:
               - HDrip 1080
               - HDrip 720
 ```
-
 
 PS : Je tiens à remercier olygraph2, lildadou3 et jonybat pour leurs aides
 I want to thank olygraph2, lildadou3 and jonybat for their help

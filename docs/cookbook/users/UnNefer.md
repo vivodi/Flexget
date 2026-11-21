@@ -2,7 +2,7 @@
 
 **UNNEFER'S ULTIMATE FLEXGET CONFIG**
 
-*Flexget (v1.2.149) + Transmission + File Renaming + Sorting + Cleaning + Email Notifications*
+_Flexget (v1.2.149) + Transmission + File Renaming + Sorting + Cleaning + Email Notifications_
 
 No more headaches trying to get Flexget to work and do the things you want it to - This config does the lot. My config will do everything, it'll find what you want to download, rename the file when downloaded, move the file to a folder of your choice, clean all the leftover files and folders, and then email you to let you know what has been done.
 
@@ -10,14 +10,11 @@ Just follow the instructions included in the config and you're all set.
 
 Enjoy :)
 
+_Note 1: Make sure you download the 2x Email Templates that are attached and save them to your Flexget Templates folder (.flexget/templates/) - create the folder if it does not exist._
 
+_Note 2: Do not forget to set the "reject", "quality", "min_year" and "min_score" to the values you want._
 
-
-*Note 1: Make sure you download the 2x Email Templates that are attached and save them to your Flexget Templates folder (.flexget/templates/) - create the folder if it does not exist.*
-
-*Note 2: Do not forget to set the "reject", "quality", "min_year" and "min_score" to the values you want.*
-
-*Note 3: Make sure that after you have edited the config file, that indentation is correct. There should be no extra spaces on blank lines and everything should be indented using double spaces.*
+_Note 3: Make sure that after you have edited the config file, that indentation is correct. There should be no extra spaces on blank lines and everything should be indented using double spaces._
 
 ```yaml
 #########################################################################################################################################################################################
@@ -94,7 +91,7 @@ templates:
         - WEB
         - WEB-DL
     series:
-      group 1:      
+      group 1:
         - TVSERIESNAME1
         - TVSERIESNAME2
         - TVSERIESNAME3
@@ -103,7 +100,7 @@ tasks:
   Drarbg task:
     rss: http://rss.thepiratebay.se/user/a73c56ac59c186a918b8c882ace545b4
     priority: 1
-    template: 
+    template:
       - tv
       - transmissionrpc
     set:
@@ -122,7 +119,7 @@ tasks:
   EZTV task:
     rss: http://ezrss.it/feed/
     priority: 2
-    template: 
+    template:
       - tv
       - transmissionrpc
     set:
@@ -141,14 +138,14 @@ tasks:
   YIFY task:
     rss: http://yify-torrents.com/rss/0/All/All/0
     priority: 3
-    content_size: 
+    content_size:
       max: 2500
       min: 1000
     regexp:
-      reject_excluding: 
+      reject_excluding:
         - YIFY
     queue_movies: yes
-    template: 
+    template:
       - movies
       - transmissionrpc
     imdb:
@@ -180,7 +177,7 @@ tasks:
         group 1:
           parse_only: yes
     regexp:
-      reject: 
+      reject:
         - sample
     require_field: series_name
     accept_all: yes
@@ -197,11 +194,11 @@ tasks:
       smtp_password: GMAILPASSWORD
       smtp_tls: yes
       template: html-moved.template
-    exec: 
+    exec:
       allow_background: yes
       auto_escape: yes
-      on_exit: 
-        phase: "/bin/rm -rf /TVDOWNLOADLOCATION/*"
+      on_exit:
+        phase: '/bin/rm -rf /TVDOWNLOADLOCATION/*'
 
   sort-movies:
     find:
@@ -226,7 +223,9 @@ tasks:
       smtp_tls: yes
       template: html-moved.template
 ```
+
 ## Attachments
-* [UnNefer's HTML-DOWNLOADED Template](configs/UnNefer/html-downloaded.template)
-* [UnNefer's HTML-MOVED Template](configs/UnNefer/html-moved.template)
-* [UnNefer's Ultimate Flexget Config File](configs/UnNefer/config.yml.unnefer)
+
+- [UnNefer's HTML-DOWNLOADED Template](configs/UnNefer/html-downloaded.template)
+- [UnNefer's HTML-MOVED Template](configs/UnNefer/html-moved.template)
+- [UnNefer's Ultimate Flexget Config File](configs/UnNefer/config.yml.unnefer)

@@ -2,13 +2,12 @@
 
 Output plugin for [pyLoad](http://pyload.net/) download manager.
 
-
 ## Features
 
-* Scan the accepted feeds for urls
-* Scan the feed's html page for additional urls
-* Check for prefered hoster
-* Add found links as package to pyLoad
+- Scan the accepted feeds for urls
+- Scan the feed's html page for additional urls
+- Check for prefered hoster
+- Add found links as package to pyLoad
 
 ## Configuration
 
@@ -31,6 +30,7 @@ pyload:
 ```
 
 Default values for the config elements:
+
 ```yaml
 pyload:
   api: http://localhost:8000/api
@@ -41,7 +41,6 @@ pyload:
   enabled: yes
 ```
 
-
 ### API Access
 
 The **api** parameter should be the address of the webinterface followed by "/api", in case the webinterface runs locally on port 8000 the default value will suffice.
@@ -51,6 +50,7 @@ Don't forget to set the correct **username** and **password**.
 
 You can define the naming format for the packages to be added with every entry by specifying the **package** parameter accordingly. It is [Jinja](/guide/jinja) enabled and, therefore, allows for a dynamic formatting by applying the [entry](/guide/entry)'s field values.
 For example, the following will result in packages like "Foobar - S01E05":
+
 ```yaml
 pyload:
   ...
@@ -65,6 +65,7 @@ This is not yet possible for the definition of the **folder** parameter, which c
 The **queue** parameter specifies whether new packages should be queued immediately or added to the collection instead.
 
 ### Hosters and URL Parsing
+
 By default this plugin will accept all hoster, if you want to filter prefered ones lookup the names at pyloads [plugin overview](https://github.com/pyload/pyload/wiki/Supported-Hoster) first.
 Then simply create a list like this:
 
@@ -82,6 +83,7 @@ If **queue** is activated downloads will start immediately, otherwise go to coll
 When **parse_url** is activated pyload will load the html page at the feed url and check it for additional links. This is useful for hoster who don't include any links in the feed content. This requires that the feed url to link at an article or page related to the entry and **not** on a general page or front page. You should first make sure that this is the case so no wrong links gets added.
 
 ### How to add a password to a package
+
 You can define the password for the package send to pyload, this password will be used for extraction.
 
 For example, the following will result in the package password "test123":

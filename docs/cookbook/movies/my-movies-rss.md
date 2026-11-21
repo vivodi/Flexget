@@ -1,4 +1,5 @@
 # Generate my (unwatched) movies list with Imdb details
+
 Generates RSS with Imdb details, ordered by imdb score. Throw in `imdb_rated` plugin and you get list of unwatched movies!
 
 ```yaml
@@ -13,7 +14,6 @@ templates:
       reverse: yes
 
 tasks:
-
   rss-unwatched:
     template: generate
     filesystem: /storage/movies/

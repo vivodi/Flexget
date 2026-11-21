@@ -14,7 +14,7 @@ series:
 
 **Supported notations:**
 
- * [Group] Series
- * Series XviD-Group
+- [Group] Series
+- Series XviD-Group
 
 To disallow certain groups use <plugin:regexp> plugin to reject them.

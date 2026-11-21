@@ -1,4 +1,5 @@
 # Plugin chaining
+
 Consider single tv preset for all series feeds ..
 
 ```yaml
@@ -30,7 +31,7 @@ presets:
         - name
    premieres:
      series_premieres: yes
-     quality: 
+     quality:
        min: hdtv
        max: 720p
 
@@ -62,6 +63,7 @@ series_premieres:
 However re-implementing the quality into the series_premieres goes a bit against my practice. So it would make more sense to be able to utilize the existing quality plugin somehow.
 
 ## Plugin chaining
+
 Make filtering API to plugins that works per entries. Example
 
 ```python
@@ -85,12 +87,13 @@ Allow configuring these plugins inside other plugins when appropriate.
 Make some easy way to call all these from a plugin, maybe something similar to plugin_urlrewrite which provides urlrewrite framework.
 
 ### pros
- * we could potentially refactor almost all filtering plugins to this approach, would allow some very interesting combinations
+
+- we could potentially refactor almost all filtering plugins to this approach, would allow some very interesting combinations
 
 ### cons
- * this will cause confusion since previously chaining was not really possible (with the exception of set)
- * how deep does the chaining end up going? 
 
+- this will cause confusion since previously chaining was not really possible (with the exception of set)
+- how deep does the chaining end up going?
 
 If this approach is taken, will we eventually end up with ugly yaml like
 

@@ -1,15 +1,17 @@
 # Complete working example for Transmission
-**`ATTENTION:`** This recipe is for an older version of FlexGet and may not be valid anymore. An updated guide with similar features has been posted for deluge [here](/cookbook/deluge). 
+
+**`ATTENTION:`** This recipe is for an older version of FlexGet and may not be valid anymore. An updated guide with similar features has been posted for deluge [here](/cookbook/deluge).
 
 this is a user contributed recipe. it is the setup i have on my ubuntu VPS that acts as a seedbox but you can adapt it to suit your needs easily.  
 it is a complete A-Z recipe for setting up flexget with transmission with a whole bunch of features that makes torrenting a lot less tedious.
 
-----
+---
+
 **FEATURES:**
 
 - auto download movie torrents matching your imdb watchlists:
   - remember downloaded movies and never download the same movie twice.
-  - 2 different watchlists: 
+  - 2 different watchlists:
     - main imdb watchlist for downloading torrents that are 'dvdrips' or 'bdrips' with a resolution lower than '720p'
     - hd watchlist for downloading torrents that are 'bdrips' with a resolution of exactly '720p'
 
@@ -52,7 +54,7 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
   - ability to display a list of files that are on the final folder at your VPS/SB without actually downloading them.
   - logs failures to a text file.
 
-----
+---
 
 **SPECIAL REQUIREMENTS:**
 
@@ -63,11 +65,11 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
 - an apple device to install boxcar app on (mac/ipod touch/iphone/ipad)
 - everything is tested and works perfectly on ubuntu 12.04 and your results may vary with other versions.
 
-----
+---
 
 **GET THE 3RD PARTY STUFF READY:**
 
-**IMDB:**  
+**IMDB:**
 
 ```text
 log into your imdb account and add a few movies to your default "Watchlist".
@@ -91,13 +93,13 @@ log into your boxcar account and create a new provider at http://boxcar.io/site/
 open up the newly created provider and make note of the "Your API key is:" field.
 ```
 
-----
+---
 
 **PREPARE TRANSMISSION**
 
 ssh or log in to your ubuntu box and run the following commands one after the other:
 
-**note:** replace "djnitehawk" with your username  
+**note:** replace "djnitehawk" with your username
 
 ```console
 $ cd ~/
@@ -172,76 +174,76 @@ then copy and paste the following text into nano:
 
 ```json
 {
-    "alt-speed-down": 1024, 
-    "alt-speed-enabled": false, 
-    "alt-speed-time-begin": 540, 
-    "alt-speed-time-day": 127, 
-    "alt-speed-time-enabled": false, 
-    "alt-speed-time-end": 1020, 
-    "alt-speed-up": 1024, 
-    "bind-address-ipv4": "0.0.0.0", 
-    "bind-address-ipv6": "::", 
-    "blocklist-enabled": false, 
-    "blocklist-url": "http://www.example.com/blocklist", 
-    "cache-size-mb": 4, 
-    "dht-enabled": false, 
-    "download-dir": "/home/djnitehawk/Downloads/OTHER", 
-    "download-limit": 100, 
-    "download-limit-enabled": 0, 
-    "download-queue-enabled": true, 
-    "download-queue-size": 3, 
-    "encryption": 1, 
-    "idle-seeding-limit": 60, 
-    "idle-seeding-limit-enabled": false, 
-    "incomplete-dir": "", 
-    "incomplete-dir-enabled": false, 
-    "lpd-enabled": true, 
-    "max-peers-global": 300, 
-    "message-level": 2, 
-    "peer-congestion-algorithm": "", 
-    "peer-limit-global": 300, 
-    "peer-limit-per-torrent": 100, 
-    "peer-port": 54321, 
-    "peer-port-random-high": 65535, 
-    "peer-port-random-low": 43211, 
-    "peer-port-random-on-start": false, 
-    "peer-socket-tos": "default", 
-    "pex-enabled": false, 
-    "port-forwarding-enabled": false, 
-    "preallocation": 0, 
-    "prefetch-enabled": 1, 
-    "queue-stalled-enabled": true, 
-    "queue-stalled-minutes": 60, 
-    "ratio-limit": 5, 
-    "ratio-limit-enabled": false, 
-    "rename-partial-files": true, 
-    "rpc-authentication-required": true, 
-    "rpc-bind-address": "0.0.0.0", 
-    "rpc-enabled": true, 
-    "rpc-password": "YOUR_PASSWORD_GOES_HERE", 
-    "rpc-port": 12345, 
-    "rpc-url": "/transmission/", 
-    "rpc-username": "djnitehawk", 
-    "rpc-whitelist": "127.0.0.1", 
-    "rpc-whitelist-enabled": false, 
-    "scrape-paused-torrents-enabled": true, 
-    "script-torrent-done-enabled": true, 
-    "script-torrent-done-filename": "/home/djnitehawk/tex/tex.sh", 
-    "seed-queue-enabled": false, 
-    "seed-queue-size": 10, 
-    "speed-limit-down": 1024, 
-    "speed-limit-down-enabled": false, 
-    "speed-limit-up": 1024, 
-    "speed-limit-up-enabled": false, 
-    "start-added-torrents": true, 
-    "trash-original-torrent-files": true, 
-    "umask": 0, 
-    "upload-limit": 1024, 
-    "upload-limit-enabled": 0, 
-    "upload-slots-per-torrent": 100, 
-    "utp-enabled": true, 
-    "watch-dir": "", 
-    "watch-dir-enabled": false
+  "alt-speed-down": 1024,
+  "alt-speed-enabled": false,
+  "alt-speed-time-begin": 540,
+  "alt-speed-time-day": 127,
+  "alt-speed-time-enabled": false,
+  "alt-speed-time-end": 1020,
+  "alt-speed-up": 1024,
+  "bind-address-ipv4": "0.0.0.0",
+  "bind-address-ipv6": "::",
+  "blocklist-enabled": false,
+  "blocklist-url": "http://www.example.com/blocklist",
+  "cache-size-mb": 4,
+  "dht-enabled": false,
+  "download-dir": "/home/djnitehawk/Downloads/OTHER",
+  "download-limit": 100,
+  "download-limit-enabled": 0,
+  "download-queue-enabled": true,
+  "download-queue-size": 3,
+  "encryption": 1,
+  "idle-seeding-limit": 60,
+  "idle-seeding-limit-enabled": false,
+  "incomplete-dir": "",
+  "incomplete-dir-enabled": false,
+  "lpd-enabled": true,
+  "max-peers-global": 300,
+  "message-level": 2,
+  "peer-congestion-algorithm": "",
+  "peer-limit-global": 300,
+  "peer-limit-per-torrent": 100,
+  "peer-port": 54321,
+  "peer-port-random-high": 65535,
+  "peer-port-random-low": 43211,
+  "peer-port-random-on-start": false,
+  "peer-socket-tos": "default",
+  "pex-enabled": false,
+  "port-forwarding-enabled": false,
+  "preallocation": 0,
+  "prefetch-enabled": 1,
+  "queue-stalled-enabled": true,
+  "queue-stalled-minutes": 60,
+  "ratio-limit": 5,
+  "ratio-limit-enabled": false,
+  "rename-partial-files": true,
+  "rpc-authentication-required": true,
+  "rpc-bind-address": "0.0.0.0",
+  "rpc-enabled": true,
+  "rpc-password": "YOUR_PASSWORD_GOES_HERE",
+  "rpc-port": 12345,
+  "rpc-url": "/transmission/",
+  "rpc-username": "djnitehawk",
+  "rpc-whitelist": "127.0.0.1",
+  "rpc-whitelist-enabled": false,
+  "scrape-paused-torrents-enabled": true,
+  "script-torrent-done-enabled": true,
+  "script-torrent-done-filename": "/home/djnitehawk/tex/tex.sh",
+  "seed-queue-enabled": false,
+  "seed-queue-size": 10,
+  "speed-limit-down": 1024,
+  "speed-limit-down-enabled": false,
+  "speed-limit-up": 1024,
+  "speed-limit-up-enabled": false,
+  "start-added-torrents": true,
+  "trash-original-torrent-files": true,
+  "umask": 0,
+  "upload-limit": 1024,
+  "upload-limit-enabled": 0,
+  "upload-slots-per-torrent": 100,
+  "utp-enabled": true,
+  "watch-dir": "",
+  "watch-dir-enabled": false
 }
 ```
 
@@ -254,7 +256,7 @@ $ sudo service transmission-daemon start
 $ rm prep-dirs.sh
 ```
 
-----
+---
 
 **PREPARE THE POSTPROCESSING SCRIPT**
 
@@ -273,6 +275,7 @@ $ nano tex.sh
 then copy and paste the following text into nano:
 
 **note:** replace these with your information:
+
 - `djnitehawk`
 - `YOUR_PASSWORD_GOES_HERE`
 - `MY_EMAIL@EMAIL_DOMAIN.COM`
@@ -332,7 +335,7 @@ if [ -d "$SRC_DIR" ]; then
       RAR_FILES[i++](/i++)="$RAR"
     fi
   done
-  
+
   rm -f -R "$DST_DIR"
   mkdir "$DST_DIR"
 
@@ -392,7 +395,7 @@ and then run the following command:
 $ chmod 777 tex.sh
 ```
 
-----
+---
 
 **PREPARE FLEXGET**
 
@@ -411,6 +414,7 @@ $ nano config.yml
 then copy and paste the following text into nano:
 
 **note:** replace these with your information:
+
 - `djnitehawk`
 - `YOUR_PASSWORD_GOES_HERE`
 - `YOUR_THETVDB_ACCOUNT_ID`
@@ -503,7 +507,7 @@ if any errors are found, edit the config.yml again and double check your work.
 $ flexget --check
 ```
 
-----
+---
 
 **PREPARE THE CRON SCRIPT**
 
@@ -591,16 +595,17 @@ once transmission finishes a torrent, give a bit of time for the postprocessing 
 
 the following section will describe how to setup an automated download manager which will grab everything from the "Ready" folder with the directory structure intact. Once a file is downloaded, it will remove the file from the VPS/SB to free up space. once, all files from the "Ready" folder are downloaded, it will clean up any empty folders from the VPS/SB also.
 
-----
+---
 
 **PREPARE THE DOWNLOAD MANAGER SCRIPT**
 
 the download manager setup has been moved to a separate page here:
+
 ```{toctree}
 download-manager-setup
 ```
 
-----
+---
 
 **MISC STUFF**
 
@@ -621,12 +626,12 @@ port: 54321 (transmission daemon)
 port: 12345 (transmission webui/remote/clients)
 ```
 
-----
+---
 
 **FEEDBACK & SUPPORT:**
 
 if you have any questions or have any ideas to improve this recipe, please send me a message via [facebook](http://djnitehawk.com) and i will try my best to get back to you. no guarantees though :-)
 
-----
+---
 
 [Back to The Cookbook](/cookbook/index)

@@ -1,23 +1,25 @@
 # Filtering
+
 All plugins may do following actions (sometimes referred as operation) to [entry](/guide/entry).
 
-* Accept
-* Reject
-* Fail
+- Accept
+- Reject
+- Fail
 
-|State|Effect|
-|---|---|
-|Reject|Entry will be permanently removed. Other plugins may **not** change this status.|
-|Accept|Entry will be marked accepted. Other plugins may still be reject it.|
-|Failed|Entry was accepted and tried to be processed but an error prevented it being completed.|
-|Undecided|Entry is not marked to any category _(default)_|
-
+| State     | Effect                                                                                  |
+| --------- | --------------------------------------------------------------------------------------- |
+| Reject    | Entry will be permanently removed. Other plugins may **not** change this status.        |
+| Accept    | Entry will be marked accepted. Other plugins may still be reject it.                    |
+| Failed    | Entry was accepted and tried to be processed but an error prevented it being completed. |
+| Undecided | Entry is not marked to any category _(default)_                                         |
 
 ## Represented as a schematic
+
 ![](images/filter-operations-1.png)
 ![](images/filter-operations-2.png)
 
 ## Scenario
+
 Assuming configuration:
 
 ```yaml

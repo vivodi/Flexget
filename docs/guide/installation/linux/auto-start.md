@@ -2,7 +2,6 @@
 
 Some options how to start FlexGet Automatically on boot
 
-
 ## Cron
 
 Probably easiest and most compatible if used virtualenv.
@@ -17,8 +16,8 @@ put
 @reboot /path/to/flexget daemon start -d
 ```
 
-
 ### Systemd system unit (Ubuntu >=18.04, Arch Linux, Fedora, etc.)
+
 To have flexget run as a system unit.
 
 `sudo nano /usr/lib/systemd/system/flexget.service`
@@ -60,7 +59,7 @@ $ sudo systemctl enable flexget
 $ sudo systemctl disable flexget
 ```
 
-Read the systemd log: 
+Read the systemd log:
 
 ```console
 $ journalctl -u flexget
@@ -74,13 +73,14 @@ $ systemctl stop flexget
 $ systemctl start flexget
 ```
 
-
 ### Systemd user unit (Ubuntu >=18.04, Arch Linux, Fedora, etc)
+
 To have FlexGet accessible as a systemd user unit.
 
 See [here](https://wiki.archlinux.org/index.php/Systemd/User#User_Services) for more.
 
 `sudo nano /usr/lib/systemd/user/flexget.service` or `vim ~/.config/systemd/user/flexget.service`
+
 ```ini
 [Unit]
 Description=FlexGet Daemon
@@ -97,17 +97,20 @@ WantedBy=default.target
 
 Allows users who are not logged in to run long-running services.
 A user manager is spawned for the user at boot and kept around after logouts.
+
 ```console
 $ sudo loginctl enable-linger <username>
 ```
 
 Any end-users can enable or disable it using :
+
 ```console
 $ systemctl --user enable flexget
 $ systemctl --user disable flexget
 ```
 
-Read log: 
+Read log:
+
 ```console
 $ journalctl --user --user-unit flexget
 ```
@@ -120,9 +123,8 @@ $ systemctl --user stop flexget
 $ systemctl --user start flexget
 ```
 
-
-
 ### Insserv script (Debian compatible)
+
 This script allows the flexget daemon to automatically start on system boot.
 
 All of the following should be done as the root user.
@@ -144,7 +146,7 @@ CONFIG=""
 # Defaults to the FGUSER $HOME/.flexget directory
 LOG=""
 
-# Log verbosity 
+# Log verbosity
 # Available options : none critical error warning info verbose debug trace
 # Defaults to info
 LEVEL=""
@@ -161,12 +163,12 @@ Then, create the /etc/init.d/flexget file :
 # Provides:          flexget
 # Required-Start:    $network $remote_fs
 # Required-Stop:     $network $remote_fs
-# Should-Start:      
-# Should-Stop:       
+# Should-Start:
+# Should-Stop:
 # Default-Start:     2 3 4 5
 # Default-Stop:      0 1 6
 # Short-Description: Flexget
-# Description:       FlexGet is a multipurpose automation tool 
+# Description:       FlexGet is a multipurpose automation tool
 #                    for content like torrents, nzbs, podcasts,
 #                    comics, series, movies, etc.
 ### END INIT INFO
@@ -236,7 +238,7 @@ conf_check() {
                 OPTIONS="$OPTIONS"
         else
                 OPTIONS="$OPTIONS -l $LOG/flexget.log"
-                if [ ! -d "$LOG" ]; then 
+                if [ ! -d "$LOG" ]; then
                         mkdir -p -m 750 $LOG
                         chown $FGUSER $LOG
                 fi
@@ -315,21 +317,27 @@ $ chmod +x /etc/init.d/flexget
 ```
 
 And then, generate the necessary symlinks for the service to start on boot :
+
 ```console
 $ insserv -d flexget
 ```
+
 OR
+
 ```console
 $ update-rc.d flexget defaults
 ```
 
 To start, stop or check if the daemon is running :
+
 ```console
 $ /etc/init.d/flexget start
 $ /etc/init.d/flexget stop
 $ /etc/init.d/flexget status
 ```
+
 OR
+
 ```console
 $ service flexget start
 $ service flexget stop
@@ -339,8 +347,9 @@ $ service flexget status
 ### Upstart script (Ubuntu =<16.04)
 
 `sudo nano /etc/init/flexget.conf`
+
 ```bash
-# Flexget daemon autostart                                                                                                                                                      
+# Flexget daemon autostart
 
 description "Flexget daemon"
 author "Kempe / Shrike"
@@ -363,7 +372,8 @@ env loglvl=info
 exec start-stop-daemon -S --chuid $user --user $user --exec /usr/local/bin/flexget -- --loglevel $loglvl daemon start
 ```
 
-Read log: 
+Read log:
+
 ```console
 $ sudo tail -f /var/log/upstart/flexget.log
 ```

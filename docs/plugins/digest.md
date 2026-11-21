@@ -1,17 +1,23 @@
 # Digest
+
 This plugin works as an output plugin, and collects entries from tasks to be combined into another task (usually for notification.) The `from_digest` plugin is then used in the task where the entries should be acted upon, e.g. notifications sent.
 
 ## Configuration
+
 ```yaml
 digest: <listname>
 ```
+
 or
+
 ```yaml
 digest:
   list: <listname>
   state: [accepted|rejected|failed|undecided]
 ```
+
 You can also specify a list of states to be digested.
+
 ```yaml
 digest:
   list: <listname>
@@ -21,8 +27,11 @@ digest:
 ```
 
 ## Examples
+
 These examples are incomplete, and contain comments where other plugins should be set up.
+
 ### Daily Email
+
 ```yaml
 tasks:
   download task 1:
@@ -46,15 +55,16 @@ tasks:
       # the email settings
 
 schedules:
-- tasks: [download task 1, download task 2]
-  interval:
-    hours: 1
-- tasks: daily email task
-  interval:
-    days: 1
+  - tasks: [download task 1, download task 2]
+    interval:
+      hours: 1
+  - tasks: daily email task
+    interval:
+      days: 1
 ```
 
 ### Last 50 entries HTML
+
 ```yaml
 tasks:
   download task 1:
@@ -76,7 +86,7 @@ tasks:
       # the make_html settings
 
 schedules:
-- tasks: [download task 1, download task 2, generate html]
-  interval:
-    hours: 1
+  - tasks: [download task 1, download task 2, generate html]
+    interval:
+      hours: 1
 ```

@@ -4,7 +4,6 @@ Allows defining config templates containing one or more plugins and re-using the
 
 ```yaml
 templates:
-
   tv:
     series:
       - foo
@@ -28,13 +27,13 @@ tasks:
 
   third-task:
     rss: http://example3.com
-    template: 
+    template:
       - tv
       - movies
-
 ```
 
 ## Execute tasks with a given template
+
 To execute all tasks that have certain template you can use `--template NAME` or `-T NAME`.
 
 **Examples:**
@@ -72,7 +71,7 @@ template-b:
 
 Why is it incompatible?
 
-*Template-a* has list under series where as *template-b* has key value-pairs.
+_Template-a_ has list under series where as _template-b_ has key value-pairs.
 
 For merging to work they need to be in same format:
 
@@ -110,7 +109,7 @@ series:
     - bar
 ```
 
-Simple values cannot never be merged. So for example multiple `rss: <url>` or `include: <file>` cannot be defined within task & template. Include accepts list format for files so that can be used instead. 
+Simple values cannot never be merged. So for example multiple `rss: <url>` or `include: <file>` cannot be defined within task & template. Include accepts list format for files so that can be used instead.
 
 ## Global template
 
@@ -118,7 +117,7 @@ Simple values cannot never be merged. So for example multiple `rss: <url>` or `i
 New users should avoid using global templates as it is way too easy to shoot yourself in the foot if you're not careful.
 :::
 
-Allow specifying plugins for every task without being explicitly told so. 
+Allow specifying plugins for every task without being explicitly told so.
 
 ```yaml
 templates:
@@ -146,4 +145,5 @@ template:
   - no_global
   - template-b
 ```
+
 TIP : If you need a more advanced template feature, you may want to use YAML anchors.

@@ -6,7 +6,7 @@ Check if your configuration file is still valid, there may have been some change
 $ flexget check
 ```
 
-If your configuration doesn't pass check, have a look at [upgrade actions](/guide/upgrading/upgrade-actions) to see if there are any actions you must take. 
+If your configuration doesn't pass check, have a look at [upgrade actions](/guide/upgrading/upgrade-actions) to see if there are any actions you must take.
 
 The behavior of certain plugins may also have changed, so checking [upgrade actions](/guide/upgrading/upgrade-actions) even if your config passes check is advisable.
 

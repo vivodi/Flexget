@@ -1,10 +1,10 @@
 # 404notfound
 
-This is my current flexget configuration. I think mine is a little different than most because I'm not on a linux machine. I think most people use transmission to manage their torrent downloads. I didn't have much luck getting transmission-qt to work. What I do instead is to save the torrents to a blackhole and use a script to pass them to aria2. I'll post the script once I finish debugging. 
+This is my current flexget configuration. I think mine is a little different than most because I'm not on a linux machine. I think most people use transmission to manage their torrent downloads. I didn't have much luck getting transmission-qt to work. What I do instead is to save the torrents to a blackhole and use a script to pass them to aria2. I'll post the script once I finish debugging.
 
 Also, I haven't seen anyone else use both torrent files and magnet links. Below is a technique that will download the torrent file if available or create a file containing the magnet link for future parsing.
 
-*** Update *** 
+*** Update ***
 
 Added section to download comic book series. Still torn between using series or just downloading everything or using a regexp to match titles. The series plugin works pretty good so far for this purpose.
 
@@ -24,12 +24,12 @@ schedules:
 templates:
   tv-common:
     inputs:
-      - rss: http://kat.ph/tv/?rss=1      
+      - rss: http://kat.ph/tv/?rss=1
       - rss: http://showrss.info/feeds/all.rss
       - rss: http://rss.thepiratebay.se/208
   wrestling-common:
     headers:
-      Cookie: "uid=757956; pass=f12a628f6b0673b4b62e40e343c37e69"   
+      Cookie: 'uid=757956; pass=f12a628f6b0673b4b62e40e343c37e69'
     download: yes
     set:
       path: D:/Blackhole/Torrents/WWE/
@@ -42,13 +42,13 @@ tasks:
       - rss: http://kickass.to/usearch/category%3Acomics%20seeds%3A100%20age%3Amonth/?rss=1
       - rss: http://kickass.to/usearch/category%3Acomics%20user%3ANemesis43%20seeds%3A100/?rss=1
     set:
-      path:  D:/Blackhole/Torrents/Comics/    
-    if:      
+      path: D:/Blackhole/Torrents/Comics/
+    if:
       - "'magnet' not in url.lower()":
           download: yes
       - "'magnet' in url.lower()":
           exec: 'echo "{{url}}" > "D:/Blackhole/Torrents/Comics/{{title}}.magnet"'
-    torrent_alive: yes    
+    torrent_alive: yes
     manipulate:
       - title:
           replace:
@@ -97,7 +97,7 @@ tasks:
         - New Suicide Squad Futures End # One-Shot
         - Superboy Futures End # One-Shot
         - Superman Unchained:
-            begin: 8 
+            begin: 8
         - Swamp Thing Futures End # One-Shot
         - Trinity Of Sin The Phantom Stranger Futures End # One-Shot
         - Worlds' Finest Futures End # One-Shot
@@ -130,19 +130,19 @@ tasks:
             begin: 3
 
         # Titan Publishing
-        - Doctor Who The Eleventh Doctor # Miniseries        
+        - Doctor Who The Eleventh Doctor # Miniseries
 
   Bunch-O-Comics:
     inputs:
       - rss: http://kickass.to/usearch/category%3Acomics%20user%3ANemesis43%20seeds%3A100/?rss=1
     set:
-      path:  D:/Blackhole/Torrents/Comics/    
-    if:      
+      path: D:/Blackhole/Torrents/Comics/
+    if:
       - "'magnet' not in url.lower()":
           download: yes
       - "'magnet' in url.lower()":
           exec: 'echo "{{url}}" > "D:/Blackhole/Torrents/Comics/{{title}}.magnet"'
-    torrent_alive: yes    
+    torrent_alive: yes
     manipulate:
       - title:
           replace:
@@ -170,31 +170,31 @@ tasks:
             - Monday\.Night\.Raw
             - WWE\.Monday\.Night\.Raw
       - Friday Night Smackdown:
-          quality: "<=720p"
+          quality: '<=720p'
           name_regexp:
             - Friday\.Night\.Smackdown
       - Main Event:
-          quality: "<=720p"
+          quality: '<=720p'
           name_regexp:
             - Main\.Event
       - NXT:
-          quality: "<=720p"
+          quality: '<=720p'
   tv:
     template: tv-common
     pushover:
-        userkey: 
-            - uiwATa3P8esXjPRqf66A45uYmWJWfF
-        apikey: aqg1jyzhxj5dQbP43xdUwpBAXiBhq5
-        device: lg-ls720
-        title: Snatched {{series_name}}
-        message: Episode {{series_id}}
-    if:      
+      userkey:
+        - uiwATa3P8esXjPRqf66A45uYmWJWfF
+      apikey: aqg1jyzhxj5dQbP43xdUwpBAXiBhq5
+      device: lg-ls720
+      title: Snatched {{series_name}}
+      message: Episode {{series_id}}
+    if:
       - "'magnet' not in url.lower()":
           download: yes
       - "'magnet' in url.lower()":
           exec: 'echo "{{url}}" > "D:/Blackhole/Torrents/TV/{{title}}.magnet"'
     set:
-      path:  D:/Blackhole/Torrents/TV/
+      path: D:/Blackhole/Torrents/TV/
     torrent_alive: yes
     regexp:
       reject:
@@ -277,5 +277,4 @@ tasks:
         - The Vampire Diaries
         - Veep
         - Wipeout
-
 ```

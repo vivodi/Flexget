@@ -1,13 +1,13 @@
 # showRSS to Transmission, file copying/renaming from TVDB and updating Kodi
 
-This configuration is to be used with the a website like [showRSS](http://new.showrss.info/) where you choose which series you want to watch.  Flexget will grab all the series every 30 minutes and send them to Transmission to download.  When the download is complete, Flexget is called again to copy and rename all the files in the download directory.  Finally Flexget tells Kodi to update its video library. 
-
+This configuration is to be used with the a website like [showRSS](http://new.showrss.info/) where you choose which series you want to watch. Flexget will grab all the series every 30 minutes and send them to Transmission to download. When the download is complete, Flexget is called again to copy and rename all the files in the download directory. Finally Flexget tells Kodi to update its video library.
 
 ## config.yml
+
 ```yaml
 tasks:
   # downloading task and remove finished torrents
-  # called via cron every 30 minutes. 
+  # called via cron every 30 minutes.
   download-showrss:
     rss:
       url: http://showrss.info/user/MYID.rss?magnets=true&namespaces=true&name=clean&quality=null&re=null
@@ -33,7 +33,7 @@ tasks:
       settings:
         group 1:
           parse_only: yes
-      group 1: 
+      group 1:
         - Scandal (2012):
             alternate_name: Scandal US
         - Once Upon a Time (2011):
@@ -73,40 +73,46 @@ tasks:
 ```
 
 ## download-showrss task
-This configuration (**download-showrss**) grabs all the series based on the website RSS url for your account (replace **MYID** with your account) and sends to a local Transmission.  The same download task will clean up Transmission once seeding is complete.
+
+This configuration (**download-showrss**) grabs all the series based on the website RSS url for your account (replace **MYID** with your account) and sends to a local Transmission. The same download task will clean up Transmission once seeding is complete.
 
 command:
+
 ```console
 $ crontab -e
-``` 
+```
 
 to run every 30 minutes
+
 ```text
 0,30 * * * * /usr/local/bin/flexget -l /var/log/flexget.log execute --tasks=download-showrss
 ```
 
- - <plugin:all_series>: The RSS url determines what shows to grab so we grab them all
- - <plugin:transmission>: Use the local Transmission service to download and use all defaults
- - `clean_transmission`: Remove torrents that are done downloading/seeding.  The **transmission_seed_limits** option must be set in order for this plugin to work
+- <plugin:all_series>: The RSS url determines what shows to grab so we grab them all
+- <plugin:transmission>: Use the local Transmission service to download and use all defaults
+- `clean_transmission`: Remove torrents that are done downloading/seeding. The **transmission_seed_limits** option must be set in order for this plugin to work
 
 ## sort-shows task
-The second task (**sort-shows**) is called when Transmission completes, set in the **script-torrent-done-filename** option.  This task will move and rename downloads and then tell a running Kodi instance to update its library.
+
+The second task (**sort-shows**) is called when Transmission completes, set in the **script-torrent-done-filename** option. This task will move and rename downloads and then tell a running Kodi instance to update its library.
 
 file-name:
+
 ```text
 torrent-done.sh
 ```
 
 content:
+
 ```bash
 /usr/local/bin/flexget -l /var/log/flexget.log execute --tasks sort-shows
 ```
 
- - <plugin:filesystem>: Go through the directory where Transmission downloads and find video files
- - <plugin:accept_all>: We don't want to reject anything that has been downloaded
- - <plugin:disable>: Disable the **seen** plugin since we may want to re-download a show manually
- - <plugin:regexp>: Ignore video samples
- - <plugin:series>: The series plugin is used to list all of the shows we want to go through.  Since we do not want anything rejected, we have to set the **parse_only** option.  To apply that option to every series we need to create a group and apply the setting to the group.  <plugin:all_series> with **parse_only** did not work for some reason.
- - <plugin:thetvdb_lookup>: Look up the file naming so that Kodi with scrape properly
- - <plugin:copy>: Use copy instead of move so that seeding will work.  `clean_transmission` plugin will delete the original download
- - <plugin:kodi_library>: Send a remote command to Kodi to update the video library
+- <plugin:filesystem>: Go through the directory where Transmission downloads and find video files
+- <plugin:accept_all>: We don't want to reject anything that has been downloaded
+- <plugin:disable>: Disable the **seen** plugin since we may want to re-download a show manually
+- <plugin:regexp>: Ignore video samples
+- <plugin:series>: The series plugin is used to list all of the shows we want to go through. Since we do not want anything rejected, we have to set the **parse_only** option. To apply that option to every series we need to create a group and apply the setting to the group. <plugin:all_series> with **parse_only** did not work for some reason.
+- <plugin:thetvdb_lookup>: Look up the file naming so that Kodi with scrape properly
+- <plugin:copy>: Use copy instead of move so that seeding will work. `clean_transmission` plugin will delete the original download
+- <plugin:kodi_library>: Send a remote command to Kodi to update the video library

@@ -1,6 +1,8 @@
 # Remove ended shows you have already collected from a trakt list
+
 If you are using configure_series with a trakt list, periodically you may wish to remove shows which have ended. Nobody wants to do that manually, so here is a task to help.
-The `list_add` is optional, but maybe you want to move the show to an *Archive* list after having it removed from your *Watching* list?
+The `list_add` is optional, but maybe you want to move the show to an _Archive_ list after having it removed from your _Watching_ list?
+
 ```yaml
 trakt_list:
   username: '***'

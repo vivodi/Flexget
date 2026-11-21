@@ -1,4 +1,5 @@
 # Generate download RSS for other clients
+
 This will produce rss-feed containing all matches with direct downloadable urls (resolved). This is useful if you wish to hook up FlexGet with a client that does not have a [watch directory](#watch-directory) support, or if you wish to perform downloading in a another computer. Only downside is that you need a HTTP server like Apache to host the RSS-feed.
 
 :::{admonition} What is a watch directory
@@ -28,4 +29,3 @@ feeds:
 Uses plugins: <plugin:template>, <plugin:make_rss>
 
 [Back to The Cookbook](/cookbook/index)
-

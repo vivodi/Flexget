@@ -60,7 +60,6 @@ Use following pipx command instead:
 $ pipx inject flexget transmission-rpc
 ```
 
-
 ## Next Step
 
 Continue to [Scheduling](linux/scheduling).

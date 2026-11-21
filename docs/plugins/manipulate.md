@@ -1,4 +1,5 @@
 # Manipulate
+
 Mainly for advanced users only. Allows setting and cleaning entry fields with regexp.
 
 Syntax:
@@ -24,6 +25,7 @@ To see what results your configuration has, use [--dump](/cli/execute.md#argumen
 When using extract functionality manipulate will join all returned groups together with separator. The default separator is single space.
 
 ## Example 1
+
 Title is filled with garbage that series plugin does not like.
 
 eg.
@@ -45,6 +47,7 @@ The (.*) part is what this regexp is extracting (capture group), so everything a
 Regexp can return any number of groups, value is combination of these (separated with a space).
 
 ## Example 2
+
 Some badly written site has invalid URLs. Uses \&amp; instead of &
 
 ```yaml
@@ -58,6 +61,7 @@ manipulate:
 Currently these are fixed automatically by `urlfix` plugin.
 
 ## Example 3
+
 You can do multiple manipulates in a row, and they will be executed in order. You can also do multiple manipulates on the same field.
 
 ```yaml
@@ -67,23 +71,25 @@ manipulate:
   - filename:
       from: title
   - title:
-      replace:            
+      replace:
         regexp: '[\.-]'
         format: ' '
 ```
 
 ## Example 4
+
 You can control how the regex hits are output using \1, \2, etc in format.
 
 ```yaml
 manipulate:
   - title:
-      replace:            
+      replace:
         regexp: '(.*)/(.*)/(.*)'
         format: '\2.\1.\3'
 ```
 
 ## Example 5
+
 The series plugin operates on both the title and description fields. If you want to exclude the description field, you can simply remove it:
 
 ```yaml

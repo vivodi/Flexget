@@ -1,21 +1,21 @@
 # Kitsu
 
-This plugin produces an [entry](/guide/entry) for each movie or series in a public [Kitsu.io](http://www.kitsu.io) library. 
+This plugin produces an [entry](/guide/entry) for each movie or series in a public [Kitsu.io](http://www.kitsu.io) library.
 
-**Notes:** 
+**Notes:**
 
- * Like with other APIs used by FlexGet the kitsu.io library is cached for 2 hours to avoid hammering.
- * You can find the **username** on their profile page or in the url. Only public entries in the libraries will be visible to this plugin.
+- Like with other APIs used by FlexGet the kitsu.io library is cached for 2 hours to avoid hammering.
+- You can find the **username** on their profile page or in the url. Only public entries in the libraries will be visible to this plugin.
 
 ## Configuration
 
-| Option | Description |
-| --- | --- |
-| username | (required) Your or another user's kitsu.io username |
-| lists | (required) list of libraries can contain `current`, `planned`, `completed`, `on_hold`, `dropped` |
-| type | anime types can contain `ona`,`ova`,`tv`,`movie`,`music`,`special` |
-| latest | If set to `yes` only the latest episode of the anime will be added as Entry (by appending the episode number to the end of the title) |
-| status | can be `airing` or `finished`. Depends on the field `endDate` in the kitsu.io api which seems not always to be set or available at all. If it causes problems just remove this option |
+| Option   | Description                                                                                                                                                                           |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| username | (required) Your or another user's kitsu.io username                                                                                                                                   |
+| lists    | (required) list of libraries can contain `current`, `planned`, `completed`, `on_hold`, `dropped`                                                                                      |
+| type     | anime types can contain `ona`,`ova`,`tv`,`movie`,`music`,`special`                                                                                                                    |
+| latest   | If set to `yes` only the latest episode of the anime will be added as Entry (by appending the episode number to the end of the title)                                                 |
+| status   | can be `airing` or `finished`. Depends on the field `endDate` in the kitsu.io api which seems not always to be set or available at all. If it causes problems just remove this option |
 
 ## Examples
 

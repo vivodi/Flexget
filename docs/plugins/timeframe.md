@@ -6,13 +6,13 @@ Specify a timeframe in which FlexGet waits for the chosen quality. The desired q
 
 ## Settings
 
-| Option | Description |
-| --- | --- |
-| identified_by | Define how entries are identified, default `auto` which uses entry id [field](/guide/entry). Supports [Jinja Template](/guide/jinja) |
-| target | The target quality that should be upgraded to. Upgrades will not continue after target is met. |
-| wait | How long to wait for `target` quality. |
-| on_waiting | The action to preform on entries which are pending for the `target` quality. `do_nothing` won't act on the entry ([undecided](/guide/filtering)). Default is `reject`|
-| on_reached | The action to perform on entries which reach the `target` quality or timeframe has expired. `do_nothing` won't act on the entry ([undecided](/guide/filtering)). Default is `accept`|
+| Option        | Description                                                                                                                                                                          |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| identified_by | Define how entries are identified, default `auto` which uses entry id [field](/guide/entry). Supports [Jinja Template](/guide/jinja)                                                 |
+| target        | The target quality that should be upgraded to. Upgrades will not continue after target is met.                                                                                       |
+| wait          | How long to wait for `target` quality.                                                                                                                                               |
+| on_waiting    | The action to preform on entries which are pending for the `target` quality. `do_nothing` won't act on the entry ([undecided](/guide/filtering)). Default is `reject`                |
+| on_reached    | The action to perform on entries which reach the `target` quality or timeframe has expired. `do_nothing` won't act on the entry ([undecided](/guide/filtering)). Default is `accept` |
 
 ## Syntax:
 
@@ -26,6 +26,7 @@ timeframe:
 ```
 
 ### Example for movies
+
 In this example, the first task will download movies based on imdb ratings. It will wait for 720p-1080p for 1 day, if not fall back to best found.
 
 ```yaml
@@ -46,7 +47,6 @@ tasks:
 
 Series currently has the concept of timeframe. In the future series will be migrated to leverage this timeframe plugin.
 
-
 ```yaml
 tasks:
   existing_tv_shows:
@@ -62,6 +62,7 @@ tasks:
 ```
 
 ### Example with custom identifier
+
 The <plugin:metainfo_series> and <plugin:metainfo_movie> plugins will, by default, set an identifier.
 
 You can override the format using [Jinja Templates](/guide/jinja).
@@ -70,7 +71,7 @@ You can override the format using [Jinja Templates](/guide/jinja).
 tasks:
   some_task:
     timeframe:
-      identifier: "{{ some_field }}"
+      identifier: '{{ some_field }}'
       wait: 1 day
 ```
 
@@ -99,4 +100,3 @@ tasks:
       target: 1080p
       propers: yes
 ```
-

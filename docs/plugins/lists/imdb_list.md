@@ -1,4 +1,5 @@
 # IMDb list
+
 :::{tip}
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
@@ -11,24 +12,24 @@ Creates an [Entry](/guide/entry) for each item in an IMDb list.
 
 This plugin is useful for example when used in a task with the <plugin:movie_list> plugin to add movies from your IMDb watchlist to your movie list, or to filter entries directly against the watchlist via <plugin:list_match> (see example below).
 
-**Notes:** 
+**Notes:**
 
- * In order to avoid IMDB lockout due to hammering, credentials are cached to DB on first successful login and are used with every call to the plugin after that. (Password itself is not saved, just the login, resolved user ID and generated cookies)
- * When matching against the list, it will skip any entry that does not have an `imdb_id`, so using `imdb_lookup: yes` is advised.
+- In order to avoid IMDB lockout due to hammering, credentials are cached to DB on first successful login and are used with every call to the plugin after that. (Password itself is not saved, just the login, resolved user ID and generated cookies)
+- When matching against the list, it will skip any entry that does not have an `imdb_id`, so using `imdb_lookup: yes` is advised.
 
 ## Cookies
 
 In order to login into imdb we have to rely on browser cookies. You can get the cookie information from your browser. The required fields are:
 
-* ubid-main
-* at-main
+- ubid-main
+- at-main
 
 **Get Cookie from Chrome:**
 
-* Click the tree top right dots
-* More Tools > Developer Tools
-* Go to the Application tab, and on the left side select Cookies > https://www.imdb.com/
-* Copy the content of ubid-main and sess-at-main into cookie
+- Click the tree top right dots
+- More Tools > Developer Tools
+- Go to the Application tab, and on the left side select Cookies > https://www.imdb.com/
+- Copy the content of ubid-main and sess-at-main into cookie
 
 Cookies can be added to the config in several ways:
 
@@ -38,8 +39,8 @@ Cookies can be added to the config in several ways:
 imdb_list:
   login: my_login
   cookies:
-    ubid-main: "<<from cookie>>"
-    at-main: "<<from cookie>>"
+    ubid-main: '<<from cookie>>'
+    at-main: '<<from cookie>>'
   list: watchlist
 ```
 
@@ -51,8 +52,8 @@ variables.yaml:
 imdb:
   login: mylogin@mail.com
   cookies:
-    ubid-main: "xxx-xxxxxxxx-xxxxxxx"
-    at-main: "XxXxXxXxXxXxXxXxXx"
+    ubid-main: 'xxx-xxxxxxxx-xxxxxxx'
+    at-main: 'XxXxXxXxXxXxXxXxXx'
   list: 'mylist'
 ```
 
@@ -86,7 +87,7 @@ imdb_list:
 file.json
 
 ```yaml
-{"ubid-main":"xxx-xxxxxxxx-xxxxxxx","at-main":"XxXxXxXxXxXxXxXxXx"}
+{ 'ubid-main': 'xxx-xxxxxxxx-xxxxxxx', 'at-main': 'XxXxXxXxXxXxXxXxXx' }
 ```
 
 ## Example
@@ -95,14 +96,13 @@ file.json
 imdb_list:
   login: 123@abc.com
   cookies:
-    ubid-main: "xxxxxxxxxxxx"
-    at-main: "xxxxxxxxxx"
+    ubid-main: 'xxxxxxxxxxxx'
+    at-main: 'xxxxxxxxxx'
   list: watchlist
   force_language: es-mx # Optional - Force Specified Language
 ```
 
 You can force a returned language using the `force_language` parameter. A list of valid language values can be found here [here](http://www.science.co.il/Language/Locale-codes.asp), You will need to select the proper **LCID language string**.
-
 
 **List Action Example**
 
@@ -114,8 +114,8 @@ list_match:
     - imdb_list:
         login: 123@abc.com
         cookies:
-          ubid-main: "xxxxxxxxxxxx"
-          at-main: "xxxxxxxxxx"
+          ubid-main: 'xxxxxxxxxxxx'
+          at-main: 'xxxxxxxxxx'
         list: watchlist
 download: /downloads/
 ```

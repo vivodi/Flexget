@@ -1,6 +1,8 @@
 # Create a manual CLI based Search for a Series
+
 This example is missing an output, but it was designed to use Deluge since movedone and content_filename are included.
 This task was created to do two things:
+
 1. Grab / Start a folder for a series
 2. Catch up a Series if episodes where missing.
 
@@ -13,28 +15,27 @@ $ flexget --test execute --tasks SearchEZTV --cli-config "show=[Yourshowname],se
 $ flexget --test execute --tasks SearchEZTV --cli-config "show=[Yourshowname]" --disable-advancement
 ```
 
-
 ```yaml
 SearchEZTV:
-    discover:
-      what:
-        - mock: 
+  discover:
+    what:
+      - mock:
           - title: $show
-      from:
-        - search_rss: http://www.ezrss.it/search/index.php?show_name={{search_term}}&season=$season&show_name_exact=false&quality=hdtv&mode=rss
-      type: any
-    thetvdb_lookup: yes
-    exists_series:
-      - /TV/$show
-    series:
-      settings:
-        hdtv:
-          set:
-            movedone: '/TV/{{series_name}}/Season {{series_season}}'
-            content_filename: "{{ series_name }} - {{ series_id }} - {{ ep_name|default('Unknown') }}  - {{ quality|upper }}"
+    from:
+      - search_rss: http://www.ezrss.it/search/index.php?show_name={{search_term}}&season=$season&show_name_exact=false&quality=hdtv&mode=rss
+    type: any
+  thetvdb_lookup: yes
+  exists_series:
+    - /TV/$show
+  series:
+    settings:
       hdtv:
-        - $show
-    manual: yes
+        set:
+          movedone: '/TV/{{series_name}}/Season {{series_season}}'
+          content_filename: "{{ series_name }} - {{ series_id }} - {{ ep_name|default('Unknown') }}  - {{ quality|upper }}"
+    hdtv:
+      - $show
+  manual: yes
 ```
 
 Notes:

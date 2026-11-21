@@ -10,34 +10,33 @@ The `default` template will notify you of all downloaded entries, and of any fai
 
 ## Config
 
-| Options |Type|  Description | Default |
-| --- | ---| --- |---|
-| to | email| The email address(es) of the recipient(s). **Required.**
-| from| email| The email address from which the email will be sent. |`flexget_notifer@flexget.com` | 
-| smtp_host | text|The host of the smtp server. |`localhost`| 
-| smtp_port |numeric| The port of the smtp server. | `25`| 
-| smtp_username |text| The username to use to connect to the smtp server| 
-| smtp_password |text| The password to use to connect to the smtp server| 
-| smtp_tls |yes/no| Should TLS be used to connect | no|
-| smtp_ssl | yes/no|Should SSL be used to connect| no
-|html| yes/no | Should parse message as HTML|no
-|autofrom| yes/no | Automatically Generate From address based on username and system hostname|no
-
-
-
+| Options       | Type    | Description                                                               | Default                       |
+| ------------- | ------- | ------------------------------------------------------------------------- | ----------------------------- |
+| to            | email   | The email address(es) of the recipient(s). **Required.**                  |
+| from          | email   | The email address from which the email will be sent.                      | `flexget_notifer@flexget.com` |
+| smtp_host     | text    | The host of the smtp server.                                              | `localhost`                   |
+| smtp_port     | numeric | The port of the smtp server.                                              | `25`                          |
+| smtp_username | text    | The username to use to connect to the smtp server                         |
+| smtp_password | text    | The password to use to connect to the smtp server                         |
+| smtp_tls      | yes/no  | Should TLS be used to connect                                             | no                            |
+| smtp_ssl      | yes/no  | Should SSL be used to connect                                             | no                            |
+| html          | yes/no  | Should parse message as HTML                                              | no                            |
+| autofrom      | yes/no  | Automatically Generate From address based on username and system hostname | no                            |
 
 ### Built-In Templates
 
-- `default`: This will send emails with a list of accepted entries, and/or a list of failed entries. (this template is used automatically if you do not specify one.)  
+- `default`: This will send emails with a list of accepted entries, and/or a list of failed entries. (this template is used automatically if you do not specify one.)
 - `html`: This attempts to make html formatted emails with images for series and movies.
 - `rss`
 
 <b>Note: When using html template, use `tvdb_lookup: yes` in your task, to make sure metainfo is filled in.</b>
 
 ### Custom Templates
+
 You can create your own custom templates for the email plugin in the jinja2 templating language. They should be placed in `/templates` in config path, and their filename specified as the `template` option. See the [default template](https://github.com/Flexget/Flexget/blob/develop/flexget/templates/task/default.template) for an example.
 
 ### Examples
+
 :::{warning}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
@@ -47,7 +46,7 @@ Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wi
 ```yaml
 notify:
   task:
-    template: html  # Optional, if you want html instead of plain text
+    template: html # Optional, if you want html instead of plain text
     via:
       - email:
           from: xxx@xxx.xxx
@@ -61,7 +60,7 @@ notify:
 ```yaml
 notify:
   task:
-    template: html  # Optional, if you want html instead of plain text
+    template: html # Optional, if you want html instead of plain text
     via:
       - email:
           from: xxx@xxx.xxx
@@ -74,11 +73,13 @@ notify:
           smtp_password: my_smtp_password
           html: yes # To parse template as HTML
 ```
+
 **Gmail example**
+
 ```yaml
 notify:
   task:
-    template: html  # Optional, if you want html instead of plain text
+    template: html # Optional, if you want html instead of plain text
     via:
       - email:
           from: from@gmail.com
@@ -90,7 +91,9 @@ notify:
           smtp_tls: yes
           html: yes # To parse template as HTML
 ```
+
 **Config example - Autofrom option for systems with local MTA**
+
 ```yaml
 notify:
   task:
@@ -99,4 +102,3 @@ notify:
           autofrom: yes
           to: xxx@xxx.xxx
 ```
-

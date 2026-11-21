@@ -10,10 +10,10 @@ This plugin allows Flexget to send notifications to a [Microsoft Teams](https://
 
 | Option           | Type | Description                | Default |
 | ---------------- | ---- | -------------------------- | ------- |
-| **web_hook_url** | URL  | Web hook URL. **Required** |
-| title            | text | Message title              |
-| message          | text | Message to be sent         |
-| theme_color      | text | Set message color          |
+| **web_hook_url** | URL  | Web hook URL. **Required** |         |
+| title            | text | Message title              |         |
+| message          | text | Message to be sent         |         |
+| theme_color      | text | Set message color          |         |
 
 ## Examples
 

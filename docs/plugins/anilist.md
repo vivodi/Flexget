@@ -10,7 +10,7 @@ This plugin produces an [entry](/guide/entry) for each item on a user's [AniList
 
 | Option          | Description                                                                                            | Default               | Possible Values                                                      |
 | --------------- | ------------------------------------------------------------------------------------------------------ | --------------------- | -------------------------------------------------------------------- |
-| username        | _(Required)_ AniList username.                                                                         |                       |
+| username        | _(Required)_ AniList username.                                                                         |                       |                                                                      |
 | status          | Your defined status on AniList.                                                                        | `current`, `planning` | `current`, `planning`, `completed`, `dropped`, `paused`, `repeating` |
 | release\_status | Airing status of the show.                                                                             | `all`                 | `releasing`, `finished`, `not_yet_released`, `cancelled`             |
 | format          | Type of items to be listed.                                                                            | `all`                 | `tv`, `tv_short`, `ova`, `movie`, `special`, `ona`                   |

@@ -18,11 +18,11 @@ Open _Scheduling Tasks_ from windows _Control panel_.
 
 **1.** Create new Task
 
-![](images/scheduling-1.png)
+![Screenshot of how to schedule tasks](images/scheduling-1.png)
 
 **2.** Open the newly created task
 
-![](images/scheduling-2.png)
+![Screenshot of how to schedule tasks](images/scheduling-2.png)
 
 **3.** Command to execute. If you stored `config.yml` under `Documents and Settings\<user profile>\flexget\` then the `Start in` is not necessary. \\
 **NOTE:**
@@ -30,12 +30,12 @@ Open _Scheduling Tasks_ from windows _Control panel_.
 - If you would like to avoid the cmd window popup, you can use the `flexget-headless` executable instead of plain `flexget`.
 - If you have not added the python scripts folder to your PATH environment variable, you should use the full path to flexget in this step. i.e. `C:\Python26\Scripts\flexget-headless.exe --cron execute` for python 2.6
 
-![](images/scheduling-3.png)
+![Screenshot of how to schedule tasks](images/scheduling-3.png)
 
 **4.** Go into _Schedule_ tab. And press _Advanced_ button.
 
-![](images/scheduling-4.png)
+![Screenshot of how to schedule tasks](images/scheduling-4.png)
 
 **5.** Enter scheduling values.
 
-![](images/scheduling-5.png)
+![Screenshot of how to schedule tasks](images/scheduling-5.png)

@@ -29,7 +29,7 @@ Same approach would be used for all features. Some of the plugins would need to 
 
 Ps. As an addition to timeframe I would like to set "deadline" for series, get something regardless of the quality before certain time.
 
-### Plugins to do ?
+## Plugins to do ?
 
 ```yaml
 timeframe:
@@ -69,7 +69,7 @@ upgrade:
 
 Using combination of these plugins might get a bit interesting ...
 
-### Generic use in task
+## Generic use in task
 
 This could be used in task standalone
 
@@ -79,7 +79,7 @@ timeframe:
   target: 720p
 ```
 
-### Standalone with movies
+## Standalone with movies
 
 ```yaml
 rss: .....
@@ -97,7 +97,7 @@ imdb:
 - I hate how identified_by NEEDS to use jinja2 formatting, it makes no sense for enduser
   (gazp) We could make this field be the inside of a jinja `{{}}` block (or even add the {{ magically only when the user didn't have them.) So you could write `imdb_id` or `series_name + series_id`
 
-### With new movies plugin
+## With new movies plugin
 
 ```yaml
 rss: ....

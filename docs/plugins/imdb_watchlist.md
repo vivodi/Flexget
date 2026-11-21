@@ -11,7 +11,7 @@ This plugin is useful for example when used in a task with the <plugin:movie_lis
 - Adding this to your movie tasks or preset will NOT cause movies in IMDB's watchlist to be accepted since this is an input, not a filter.
 - If you are using a list other than the `watchlist`, `ratings` or `checkins`, you currently have to look up the list id from imdb and use that instead of the name.
 
-## Example:
+## Example
 
 ```yaml
 tasks:
@@ -25,5 +25,6 @@ tasks:
       - movie_list: imdb_movies
 ```
 
-Your user id can be found [here](http://www.imdb.com/list/watchlist) when you are logged in.<br>
+Your user id can be found [here](http://www.imdb.com/list/watchlist) when you are logged in.
+
 You can force a returned language using the `force_language` parameter. A list of valid language values can be found [here](http://web.archive.org/web/20151206203420/http://www.science.co.il/Language/Locale-codes.asp). You will need to select the proper **LCID language string**.

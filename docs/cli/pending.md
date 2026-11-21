@@ -6,7 +6,7 @@ View and manage entries [pending approval](plugin:pending_approval).
 
 | Sub-command | Option                                                                          | Description                                                          |
 | ----------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `list`      | List pending entries                                                            |
+| `list`      | List pending entries                                                            |                                                                      |
 |             | _optional:_                                                                     |                                                                      |
 |             | `--task-name <task_name>`                                                       | Filter by `<task_name>`                                              |
 |             | `--approved`                                                                    | Show only approved entires                                           |
@@ -19,7 +19,7 @@ View and manage entries [pending approval](plugin:pending_approval).
 | `reject`    |                                                                                 | Reject pending entries                                               |
 |             | _positional:_                                                                   |                                                                      |
 |             | `(<entry_id>\|all)`                                                             | Reject one pending entry by ID, or all pending entries               |
-| `clear`     | Clear all unapproved pending entries                                            |
+| `clear`     | Clear all unapproved pending entries                                            |                                                                      |
 |             | _optional:_                                                                     |                                                                      |
 |             | `--task-name <task_name>`                                                       | Filter by task name                                                  |
 

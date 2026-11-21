@@ -9,7 +9,9 @@ MQTT is a part of the [notifier](/plugins/index.md#notifier-services-output) plu
 | Option | Type | Description | Default |
 | ------ | ---- | ----------- | ------- |
 
-### Sorry, Beautiful documentation is work-in-progress. Use this for now / fix me.
+:::{todo}
+Sorry, Beautiful documentation is work-in-progress. Use this for now / fix me
+:::
 
 ```yaml
 broker_address: "iot.eclipse.org"

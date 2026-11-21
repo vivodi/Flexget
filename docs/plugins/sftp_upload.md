@@ -5,6 +5,7 @@ Upload files to a SFTP server.
 ## Prerequisites
 
 - The `sftp` extra provided by FlexGet is installed.
+
   ```console
   $ pip install flexget[sftp]
   ```

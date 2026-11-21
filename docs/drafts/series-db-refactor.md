@@ -12,13 +12,13 @@ The idea is to adapt series plugin so that followed series (and all settings for
 
 ## Questions
 
-The current Series db model gets updated from the config each time a task is run, so that things like series CLI work. How do we adapt that to new system? What named series list would the go in? <BR>
+The current Series db model gets updated from the config each time a task is run, so that things like series CLI work. How do we adapt that to new system? What named series list would the go in?\
 _**Answer:**_ A default series list will be updated via the config on each task run. We'll also seperate `series-tracking` capabilities and `series-list` ones via API/CLI.
 
-Is there a way to change settings for a whole db list? Or are they always stored per series? <BR>
+Is there a way to change settings for a whole db list? Or are they always stored per series?\
 _**Answer:**_ Yes, `series_list` can be changed globally via API/CLI.
 
-configure_series, Does it write a list to db, or pass a text config to series plugin still? <BR>
+configure_series, Does it write a list to db, or pass a text config to series plugin still?\
 _**Answer:**_ Writes to `series_list` with a default name, does not deletes values from it, just marks relevant ones as `active` (similar to how we currently use `in_task`).
 
 ## Suggestions
@@ -33,8 +33,9 @@ _**Answer:**_ Writes to `series_list` with a default name, does not deletes valu
 
 ## New Stuff
 
-- Series matching using identifer( `tvdb_id`, `trakt_show_id`, etc.)<BR>
-- Season pack support ~~_I'm not too sure that this should be bundled in with the whole refactor as it is a big deal of its own..._~~ <BR>_Decided to delay this to a later time, too many changes at once._
+- Series matching using identifer( `tvdb_id`, `trakt_show_id`, etc.)
+- Season pack support ~~_I'm not too sure that this should be bundled in with the whole refactor as it is a big deal of its own..._~~\
+  _Decided to delay this to a later time, too many changes at once._
 
 ### Attachments
 

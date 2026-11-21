@@ -135,11 +135,11 @@ in deluge, activate the "execute" plugin. Add a rule to execute this script each
 
 /*--------------------------------------------------------*
 
-	Change these variables to suite your needs
-	$movie_path is the location where you want your movies to be permanently stored
-	$tv_path is the location where you want your tv-series to be permanently stored
-	$list_path is the location of a file with a list of the daily downloads, the content can then be emailed once a day.
-	$logfile is the file where everything is logged to.
+    Change these variables to suite your needs
+    $movie_path is the location where you want your movies to be permanently stored
+    $tv_path is the location where you want your tv-series to be permanently stored
+    $list_path is the location of a file with a list of the daily downloads, the content can then be emailed once a day.
+    $logfile is the file where everything is logged to.
 
 /--------------------------------------------------------*/
 
@@ -150,14 +150,14 @@ $logfile = "/var/log/sort";
 
 /*--------------------------------------------------------*
 
-	Nothing below here should have to be modified.
+    Nothing below here should have to be modified.
 
 /--------------------------------------------------------*/
 
 //log each command run to be able to trace any problems, use grep to grep the PID if multiple executes run at the same time.
 function logger($message) {
-	$date = date('Y-m-d H:i:s');
-	file_put_contents($logfile, $date." ".getmypid()." ".$message."\n", FILE_APPEND | LOCK_EX);
+    $date = date('Y-m-d H:i:s');
+    file_put_contents($logfile, $date." ".getmypid()." ".$message."\n", FILE_APPEND | LOCK_EX);
 }
 
 //log and execute all the commands, escaping the shell commands for anything dangerous.
@@ -195,50 +195,50 @@ $tv_or_movie = preg_match('/^(.*)((\d+)[ex](/ex)(\d+))/i', strtolower($torrent_n
 logger('--- BEGIN --- : '.implode($argv,' '));
 
 if ( empty($matches) ) {
-	// if it's in non-unix format with whitespaces, remove these..
-	$target = $movie_path.str_replace(' ', '_',$torrent_name);
-	logexec("mkdir", $target);
+    // if it's in non-unix format with whitespaces, remove these..
+    $target = $movie_path.str_replace(' ', '_',$torrent_name);
+    logexec("mkdir", $target);
 
-	if ( glob($torrent_path.$torrent_name."/*.mkv") ) {
-		logger("movie is already in mvk format, copying: ".$target);
-		logexec("cp ".escapeshellarg($torrent_path.$torrent_name)."/*.mkv", $target);
-	} else if ( glob($torrent_path.$torrent_name."/*.rar") ) {
-		logger("movie is in rar format, extracting: ".$target);
-		logexec("unrar e -y", $torrent_path.$torrent_name, $target);
-	} else {
-		logger("this is not in mkv or rar format, possibly mp4 so copying everything");
-		logexec("cp ".escapeshellarg($torrent_path.$torrent_name)."/*", $target);
-	}
+    if ( glob($torrent_path.$torrent_name."/*.mkv") ) {
+        logger("movie is already in mvk format, copying: ".$target);
+        logexec("cp ".escapeshellarg($torrent_path.$torrent_name)."/*.mkv", $target);
+    } else if ( glob($torrent_path.$torrent_name."/*.rar") ) {
+        logger("movie is in rar format, extracting: ".$target);
+        logexec("unrar e -y", $torrent_path.$torrent_name, $target);
+    } else {
+        logger("this is not in mkv or rar format, possibly mp4 so copying everything");
+        logexec("cp ".escapeshellarg($torrent_path.$torrent_name)."/*", $target);
+    }
 
-	$esc_source = escapeshellarg($torrent_path.$torrent_name);
+    $esc_source = escapeshellarg($torrent_path.$torrent_name);
 
-	logexec("cp ".$esc_source."/*.nfo", $target);
-	logexec("cp ".$esc_source."/Subs/*", $target);
-	logexec("cp ".$esc_source."/subs/*", $target);
-	logexec("unrar e -y", $target, $target."/");
-	logexec("unrar e -y", $target, $target."/");
+    logexec("cp ".$esc_source."/*.nfo", $target);
+    logexec("cp ".$esc_source."/Subs/*", $target);
+    logexec("cp ".$esc_source."/subs/*", $target);
+    logexec("unrar e -y", $target, $target."/");
+    logexec("unrar e -y", $target, $target."/");
 
-	logger("cleaning up...");
-	logexec("rm -rf ".escapeshellarg($target)."/*.rar");
-	logexec("rm -rf ".escapeshellarg($target)."/*.sfv");
+    logger("cleaning up...");
+    logexec("rm -rf ".escapeshellarg($target)."/*.rar");
+    logexec("rm -rf ".escapeshellarg($target)."/*.sfv");
 
 } else {
 
-	if ( preg_match('/^(.*)s(\d+)[e](/e)(\d+)/i', strtolower($torrent_name), $res) ) {
-		$name = trim($res[1](/1), ".");
-		$season = str_pad($res[2](/2), 2, "0", STR_PAD_LEFT);
-		$episode = str_pad($res[3](/3), 2, "0", STR_PAD_LEFT);
-	}
+    if ( preg_match('/^(.*)s(\d+)[e](/e)(\d+)/i', strtolower($torrent_name), $res) ) {
+        $name = trim($res[1](/1), ".");
+        $season = str_pad($res[2](/2), 2, "0", STR_PAD_LEFT);
+        $episode = str_pad($res[3](/3), 2, "0", STR_PAD_LEFT);
+    }
 
-	if ( preg_match('/^(.*)(\d+)[x](/x)(\d+)/i', strtolower($torrent_name), $res) ) {
-		$name = trim($res[1](/1), ".");
-		$season = str_pad($res[2](/2), 2, "0", STR_PAD_LEFT);
-		$episode = str_pad($res[3](/3), 2, "0", STR_PAD_LEFT);
-	}
+    if ( preg_match('/^(.*)(\d+)[x](/x)(\d+)/i', strtolower($torrent_name), $res) ) {
+        $name = trim($res[1](/1), ".");
+        $season = str_pad($res[2](/2), 2, "0", STR_PAD_LEFT);
+        $episode = str_pad($res[3](/3), 2, "0", STR_PAD_LEFT);
+    }
 
-	logexec( "mkdir -p", $tv_path.$name."/season.".$season."/".$torrent_name );
-	logexec( "unrar e -y", $torrent_path.$torrent_name, $tv_path.$name."/season.".$season."/".$torrent_name);
-	logexec( "cp ".escapeshellarg($torrent_path.$torrent_name)."/*.nfo", $tv_path.$name."/season.".$season."/".$torrent_name);
+    logexec( "mkdir -p", $tv_path.$name."/season.".$season."/".$torrent_name );
+    logexec( "unrar e -y", $torrent_path.$torrent_name, $tv_path.$name."/season.".$season."/".$torrent_name);
+    logexec( "cp ".escapeshellarg($torrent_path.$torrent_name)."/*.nfo", $tv_path.$name."/season.".$season."/".$torrent_name);
 }
 
 logger('--- END ---');

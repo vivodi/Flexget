@@ -2,15 +2,13 @@
 
 Write RSS containing succeeded (downloaded) entries.
 
-## Example
+## Basic example
 
 ```yaml
 make_rss: ~/public_html/flexget.rss
 ```
 
-You may write into same file in multiple tasks.
-
-## Example
+## Example: writing to the same file across multiple tasks
 
 ```yaml
 my-task-A:
@@ -31,7 +29,7 @@ entries from both tasks.
 By default output contains items from last 7 days. You can specify
 different perioid, number of items or both. Value -1 means unlimited.
 
-### Example
+### Example 1
 
 ```yaml
 make_rss:
@@ -42,7 +40,7 @@ make_rss:
 
 Generate RSS that will containg last two days and no more than 10 items.
 
-### Example
+### Example 2
 
 ```yaml
 make_rss:
@@ -88,7 +86,9 @@ make_rss:
 
 RSS plugin now supports templating the content and title. These can be achieved via following configuration.
 
-_TODO: improve this section_
+:::{todo}
+improve this section
+:::
 
 ```yaml
 make_rss:

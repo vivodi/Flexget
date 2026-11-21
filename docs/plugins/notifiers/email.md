@@ -12,12 +12,12 @@ The `default` template will notify you of all downloaded entries, and of any fai
 
 | Options       | Type    | Description                                                               | Default                       |
 | ------------- | ------- | ------------------------------------------------------------------------- | ----------------------------- |
-| to            | email   | The email address(es) of the recipient(s). **Required.**                  |
+| to            | email   | The email address(es) of the recipient(s). **Required.**                  |                               |
 | from          | email   | The email address from which the email will be sent.                      | `flexget_notifer@flexget.com` |
 | smtp_host     | text    | The host of the smtp server.                                              | `localhost`                   |
 | smtp_port     | numeric | The port of the smtp server.                                              | `25`                          |
-| smtp_username | text    | The username to use to connect to the smtp server                         |
-| smtp_password | text    | The password to use to connect to the smtp server                         |
+| smtp_username | text    | The username to use to connect to the smtp server                         |                               |
+| smtp_password | text    | The password to use to connect to the smtp server                         |                               |
 | smtp_tls      | yes/no  | Should TLS be used to connect                                             | no                            |
 | smtp_ssl      | yes/no  | Should SSL be used to connect                                             | no                            |
 | html          | yes/no  | Should parse message as HTML                                              | no                            |
@@ -29,7 +29,9 @@ The `default` template will notify you of all downloaded entries, and of any fai
 - `html`: This attempts to make html formatted emails with images for series and movies.
 - `rss`
 
-<b>Note: When using html template, use `tvdb_lookup: yes` in your task, to make sure metainfo is filled in.</b>
+:::{Note}
+When using html template, use `tvdb_lookup: yes` in your task, to make sure metainfo is filled in.
+:::
 
 ### Custom Templates
 

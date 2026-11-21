@@ -33,7 +33,7 @@ $ flexget --test execute --tasks "remove stale torrents" --dump
 
 The `--test` will ensure nothing is actually removed while you are testing, and the `--dump` means that all the available entry fields will be printed out. You can then determine which entry fields you would like to filter on.
 
-## Plugins used:
+## Plugins used
 
 - <plugin:from_transmission> This creates an entry for each torrent currently loaded in transmission. It provides entry fields prefixed with `transmission_` with information about the loaded torrent.
 - <plugin:disable> We disable seen plugins in this task since we want to consider every torrent loaded in transmission every time, no matter what has happened in other tasks or this task in the past.

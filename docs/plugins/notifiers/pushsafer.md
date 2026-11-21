@@ -10,7 +10,7 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 | Option          | Type    | Description                                                                                                          | Default    |
 | --------------- | ------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
-| **private_key** | text    | Pushsafer's private or alias key. **Required.**                                                                      |
+| **private_key** | text    | Pushsafer's private or alias key. **Required.**                                                                      |            |
 | device          | text    | Target a specific device or device group id.                                                                         | blank      |
 | url             | URL     | Notification URL                                                                                                     | blank      |
 | url_title       | text    | Text to be displayed as URL title                                                                                    | blank      |

@@ -11,7 +11,7 @@ are archives that are uploaded to the Python Package Index and can be installed 
 Steps to generate distribution packages
 =======================================
 
-#. To bundle the web UI, set the `BUNDLE_WEBUI_MODE` environment variable to `download` or `local`:
+#. To bundle the web UI, set the ``BUNDLE_WEBUI_MODE`` environment variable to ``download`` or ``local``:
 
    .. tab-set::
       :sync-group: os

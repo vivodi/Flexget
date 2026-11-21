@@ -13,7 +13,7 @@ Upgrade plugin will continue getting better qualities of an entry (tracked by a 
 | timeframe     | Allow upgrades for the given peroid of time                                                                                          |
 | propers       | Allow upgrade of same quality if proper is released                                                                                  |
 
-## Syntax:
+## Syntax
 
 ```yaml
 upgrade:

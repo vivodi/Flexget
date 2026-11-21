@@ -6,16 +6,20 @@ This plugin is part of [search](/plugins/index.md#search) plugin system
 
 This search plugin will get results from [FileList](https://filelist.io).
 
-**Key improvments over the old version**
+:::{admonition} Key improvments over the old version
+:class: tip
 
 - Search with imdb_id if available
 - Posibility to search in multiple categories
 - No more scraping, API returns JSON data
+  :::
 
-**Known limitations**
+:::{admonition} Known limitations
+:class: warning
 
 - Currently API doesn't provide a way to sort result. <plugin:sort_by> plugin can be used for this, see example.
 - Acording to API documentation, rate limit is set to 150 request per hour, during developent I have discovered that the rate limit is actually 150 requests per 15min, so there is no rate limit implemented, should we need one we will revisit the topic.
+  :::
 
 ## Configuration
 

@@ -4,18 +4,18 @@
 This plugin has been deprecated. Use <plugin:pending_list> instead.
 :::
 
-A manual operation filter plugin. Stores entries in local cache until their status is set to approved via CLI or API. All approved entries will be accepted in filter phase.  
+A manual operation filter plugin. Stores entries in local cache until their status is set to approved via CLI or API. All approved entries will be accepted in filter phase.\
 Used to cherrypick entries from a source.
 
 Accepted pending entries (those that were approved) will be deleted from the cache.
 
-## Schema:
+## Schema
 
 ```yaml
 pending_approval: yes
 ```
 
-## Usage example:
+## Usage example
 
 ```yaml
 tasks:
@@ -27,11 +27,11 @@ tasks:
 
 In this example all the entries that the RSS feed outputs will be sent to the `pending_approval` plugin. Once approved, they will be accepted (the next time the task runs) and passed to `download` plugin.
 
-## Approving entries:
+## Approving entries
 
 There are currently two ways of approving entries: CLI and API.
 
-### CLI:
+### CLI
 
 - View all pending entries: `flexget pending list`
 - Approve a pending entry: `flexget pending approve <ENTRY_ID>`
@@ -44,7 +44,7 @@ _****Note:****_ Approved entries will be accepted in the task regardless of any 
 
 View swagger documentation for endpoint details.
 
-## Advanced usage example using entry list:
+## Advanced usage example using entry list
 
 ```yaml
 tasks:

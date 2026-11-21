@@ -2,7 +2,7 @@
 
 Reject entries if same filename or directory already exists in given path (recursively).
 
-## Example:
+## Example
 
 ```yaml
 exists: /some/storage/path/

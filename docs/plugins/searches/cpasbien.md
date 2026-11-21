@@ -1,3 +1,5 @@
+# CPASBIEN Search plugin
+
 :::{tip}
 This plugin is part of [search](/plugins/index.md#search) plugin system
 :::
@@ -7,8 +9,6 @@ As cpasbien switched to cloudflare, some tweaks are required
 You have to have https://github.com/Anorov/cloudflare-scrape and all it's dependency to make it work.
 Additionally, the file cfscrape.py must be put in the folder : /var/lib/flexget
 :::
-
-# CPASBIEN Search plugin
 
 This search plugin will get results from [http://www.cpasbien.pw/](http://www.cpasbien.pw/)
 

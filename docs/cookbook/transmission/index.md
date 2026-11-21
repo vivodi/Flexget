@@ -2,7 +2,7 @@
 
 **`ATTENTION:`** This recipe is for an older version of FlexGet and may not be valid anymore. An updated guide with similar features has been posted for deluge [here](/cookbook/deluge).
 
-this is a user contributed recipe. it is the setup i have on my ubuntu VPS that acts as a seedbox but you can adapt it to suit your needs easily.  
+this is a user contributed recipe. it is the setup i have on my ubuntu VPS that acts as a seedbox but you can adapt it to suit your needs easily.\
 it is a complete A-Z recipe for setting up flexget with transmission with a whole bunch of features that makes torrenting a lot less tedious.
 
 ---
@@ -169,7 +169,7 @@ $ sudo nano /etc/transmission-daemon/settings.json
 
 then copy and paste the following text into nano:
 
-**note:** replace "djnitehawk" with your username.  
+**note:** replace "djnitehawk" with your username.\
 **note:** replace "YOUR_PASSWORD_GOES_HERE" with a password of your choice.
 
 ```json
@@ -346,19 +346,19 @@ if [ -d "$SRC_DIR" ]; then
     for RAR_FILE in "${RAR_FILES[@](/@)}"; do
       unrar x "$RAR_FILE" "$TMP_DIR"
       if [ $? -gt 0 ]; then
-		rm -f -R "$TMP_DIR"
-		echo " " >> "$LOG_FILE"
-		echo "Error : $TR_TORRENT_NAME. Will verify and restart torrent..." >> "$LOG_FILE"
-		BOXCAR="http://boxcar.io/devices/providers/$BOX_KEY/notifications"
-		curl -d "email=$EMAIL" -d "&notification[from_screen_name](/from_screen_name)=TEX" -d "&notification[message](/message)=Unrar Failed: $TR_TORRENT_NAME" "$BOXCAR"
-		transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --stop
-		sleep 10s
-		transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --verify
-		sleep 10s
-		transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --start
-		IFS="$OLD_IFS"
-		rm -f -R "$DST_DIR"
-		exit 0
+        rm -f -R "$TMP_DIR"
+        echo " " >> "$LOG_FILE"
+        echo "Error : $TR_TORRENT_NAME. Will verify and restart torrent..." >> "$LOG_FILE"
+        BOXCAR="http://boxcar.io/devices/providers/$BOX_KEY/notifications"
+        curl -d "email=$EMAIL" -d "&notification[from_screen_name](/from_screen_name)=TEX" -d "&notification[message](/message)=Unrar Failed: $TR_TORRENT_NAME" "$BOXCAR"
+        transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --stop
+        sleep 10s
+        transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --verify
+        sleep 10s
+        transmission-remote $TR_SERVER --auth $TR_USERNAME:$TR_PASSWORD -t$TR_TORRENT_ID --start
+        IFS="$OLD_IFS"
+        rm -f -R "$DST_DIR"
+        exit 0
       fi
     done
     sleep 10s
@@ -528,7 +528,7 @@ $ nano cron.sh
 
 then copy and paste the following text into nano:
 
-**note:** replace "djnitehawk", "MY_EMAIL@EMAIL_DOMAIN.COM", "MY_BOXCAR_API_KEY" with your information.  
+**note:** replace "djnitehawk", "MY_EMAIL@EMAIL_DOMAIN.COM", "MY_BOXCAR_API_KEY" with your information.\
 **note:** also check if the path of the flexget binary (/usr/local/bin/flexget) is the same as the output from the "which flexget" command you ran earlier. if not, change it in the script below after pasting it into nano.
 
 ```bash
@@ -542,24 +542,24 @@ F=$(pidof -s -x flexget)
 T=$(pidof -s -x transmission-daemon)
 
 if [ $F ]; then
-	kill $F
-	echo "flexget was still running... so killed it..." >> $LOG
+    kill $F
+    echo "flexget was still running... so killed it..." >> $LOG
 fi
 
 if [ -f $FILE ]; then
-	echo "lock file was there. so deleting lock file..." >> $LOG
-	rm -f $FILE
+    echo "lock file was there. so deleting lock file..." >> $LOG
+    rm -f $FILE
 fi
 
 if [ -z $T ]; then
-	echo "transmission is not running... calling dj nitehawk now..." >> $LOG
-	BOXCAR="http://boxcar.io/devices/providers/$BOX_KEY/notifications"
-	curl -d "email=$EMAIL" -d "&notification[from_screen_name](/from_screen_name)=FLEX-CRON" -d "&notification[message](/message)=Transmission isn't running. Please restart VPS." $BOXCAR
+    echo "transmission is not running... calling dj nitehawk now..." >> $LOG
+    BOXCAR="http://boxcar.io/devices/providers/$BOX_KEY/notifications"
+    curl -d "email=$EMAIL" -d "&notification[from_screen_name](/from_screen_name)=FLEX-CRON" -d "&notification[message](/message)=Transmission isn't running. Please restart VPS." $BOXCAR
 else
-	D=$(date)
-	echo "$D - running flexget cron now..." >> $LOG
-	echo " "
-	/usr/local/bin/flexget --cron
+    D=$(date)
+    echo "$D - running flexget cron now..." >> $LOG
+    echo " "
+    /usr/local/bin/flexget --cron
 fi
 
 exit 0

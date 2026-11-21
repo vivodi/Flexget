@@ -22,7 +22,7 @@ Please see [Trakt Authentication](/guide/trakt.md/#trakt-authentication) for how
 - Adding this plugin to your movie tasks or preset will **not** cause movies or series in the trakt list to be accepted since this is an input, not an filter.
 - If your trakt lists are not publicly available, you will need to authorize your account via the `flexget trakt auth` CLI command, then specify the **account** in your trakt configuration.
 - **If you wish to modify a trakt list from FlexGet eg. adding to/removing from a list, you must specify `account`**
-- If you want HTML-formatted lists, ex: "<b>TV Shows:</b> Get", to use that list, enter the list on trakt.tv and copy the part of the url that mentions it (ex: "b-tv-shows-b-get"). Basically, the displayed list name is **not** the same as the URL-friendly name, and trakt_list wants the URL-friendly name!
+- If you want HTML-formatted lists, ex: "**TV Shows:** Get", to use that list, enter the list on trakt.tv and copy the part of the url that mentions it (ex: "b-tv-shows-b-get"). Basically, the displayed list name is **not** the same as the URL-friendly name, and trakt_list wants the URL-friendly name!
 
 ## Plugin Settings
 

@@ -1,4 +1,4 @@
-## Verify
+# Verify
 
 Check if your configuration file is still valid, there may have been some changes to the configuration format.
 

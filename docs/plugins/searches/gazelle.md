@@ -60,7 +60,7 @@ Inherits all options from `gazelle`
 | `format`       | File format. Options: `MP3`, `FLAC`, `Ogg Vorbis`, `AAC`, `AC3`, `DTS`                                                                                            |
 | `media`        | The physical media of the release. Options: `CD`, `DVD`, `Vinyl`, `Soundboard`, `SACD`, `DAT`, `Cassette`, `WEB`                                                  |
 | `release_type` | The release type. Options: `album`, `soundtrack`, `EP`, `anthology`, `compilation`, `single`, `live album`, `remix`, `bootleg`, `interview`, `mixtape`, `unknown` |
-|                |
+|                |                                                                                                                                                                   |
 | `leech_type`   | Torrent leech type. Options: `freeleech`, `neutral`, `either`, `normal`                                                                                           |
 | `tags`         | comma-separated music tags                                                                                                                                        |
 | `tag_type`     | `any` or `all`                                                                                                                                                    |

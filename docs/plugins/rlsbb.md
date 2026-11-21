@@ -69,7 +69,7 @@ rlsbb:
     - RAPiDGATOR
 ```
 
-## Note:
+## Note
 
 Particularly in case the files are split into multiple parts, it is recommended that you configure your output to use the `urls` field of the entry.
 

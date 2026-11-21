@@ -11,7 +11,7 @@ Check the latest release you have by getting new tags with `git fetch --tags` th
 Write this version number down somewhere.
 
 ```{include} _includes/backup.md
-
+:heading-offset: 1
 ```
 
 ## Upgrade GIT checkout

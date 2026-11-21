@@ -27,20 +27,20 @@ Create /Users/USERNAME/Library/LaunchAgents/com.flexget.plist with:
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>Label</key>
-	<string>com.flexget</string>
-	<key>ProgramArguments</key>
-	<array>
-		<string>/usr/local/bin/flexget</string>
-		<string>--cron</string>
-		<string>execute</string>
-	</array>
-	<key>Nice</key>
-	<integer>1</integer>
-	<key>StartInterval</key>
-	<integer>900</integer>
-	<key>RunAtLoad</key>
-	<true/>
+    <key>Label</key>
+    <string>com.flexget</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/flexget</string>
+        <string>--cron</string>
+        <string>execute</string>
+    </array>
+    <key>Nice</key>
+    <integer>1</integer>
+    <key>StartInterval</key>
+    <integer>900</integer>
+    <key>RunAtLoad</key>
+    <true/>
 </dict>
 </plist>
 ```

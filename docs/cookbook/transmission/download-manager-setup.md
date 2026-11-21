@@ -1,10 +1,11 @@
 # Download Manager Setup
 
-this is a continuation of the [recipe for setting up flexget with transmission client. ](/cookbook/transmission/index)  
+this is a continuation of the [recipe for setting up flexget with transmission client.](/cookbook/transmission/index)\
 please refer to that recipe if you are interested in how to setup flexget & transmission for automating your torrenting.
 
-this page alone will not be of much use to you unless you are an advanced user.
-----
+:::{note}
+This page alone will not be of much use to you unless you are an advanced user.
+:::
 
 **PREPARE THE WEB SERVER**
 
@@ -23,12 +24,12 @@ then copy and paste the following text into nano:
 
 ```ini
 server.modules = (
-	"mod_access",
-	"mod_alias",
-	"mod_compress",
- 	"mod_redirect",
-	"mod_auth",
-	"mod_fastcgi",
+    "mod_access",
+    "mod_alias",
+    "mod_compress",
+     "mod_redirect",
+    "mod_auth",
+    "mod_fastcgi",
 #       "mod_rewrite",
 )
 
@@ -71,9 +72,9 @@ auth.require = ( "/" =>
 )
 
 fastcgi.server = ( ".php" => ((
-				"bin-path" => "/usr/bin/php5-cgi",
-				"socket" => "/tmp/php.socket"
-				)))
+                "bin-path" => "/usr/bin/php5-cgi",
+                "socket" => "/tmp/php.socket"
+                )))
 
 ```
 
@@ -126,18 +127,18 @@ $del = $_GET[delete](/delete);
 $clean = $_GET[clean](/clean);
 
 if (!empty($del)){
-	$file = "$src$del";
-	unlink($file);
-	echo "File Deleted: $file";
-	exit;
+    $file = "$src$del";
+    unlink($file);
+    echo "File Deleted: $file";
+    exit;
 }
 
 if (!empty($clean)){
-	if ($clean == 'yes') {
-		RemoveEmptySubFolders($src);
-		echo "Empty folders have been cleaned...";
-	}
-	exit;
+    if ($clean == 'yes') {
+        RemoveEmptySubFolders($src);
+        echo "Empty folders have been cleaned...";
+    }
+    exit;
 }
 
 $res = ListIn($src, "$src/");
@@ -231,16 +232,16 @@ USR="djnitehawk"
 PASS="A_STRONG_PASSWORD_FOR_YOUR_WEB_SERVER"
 
 if [ -z $1 ]; then
-	BW="0"
-	LIST="no"
+    BW="0"
+    LIST="no"
 else
-	if [ $1 == "list" ]; then
-		BW="0"
-		LIST="yes"
-	else
-		BW="${1}K"
-		LIST="no"
-	fi
+    if [ $1 == "list" ]; then
+        BW="0"
+        LIST="yes"
+    else
+        BW="${1}K"
+        LIST="no"
+    fi
 fi
 
 trap 'chmod 777 -R $DST_DIR;echo "Exiting...";exit;' SIGTERM SIGINT
@@ -252,110 +253,110 @@ echo " "
 RES=$(wget --timeout=60 --waitretry=10 --tries=10 --no-check-certificate --user=$USR --password=$PASS -q -O - $HTTP)
 
 OLDIFS="$IFS"
-	IFS='|' read -a LST <<< "$RES"
+    IFS='|' read -a LST <<< "$RES"
 IFS="$OLDIFS"
 
 unset i
 for F in "${LST[@](/@)}";do
-	F=${F/$SRC_DIR/$HTTP}
-	LST[i++](/i++)="$F"
+    F=${F/$SRC_DIR/$HTTP}
+    LST[i++](/i++)="$F"
 done
 
 if [ ${#LST[@](/@)} -eq 0 ]; then
 
-	echo " "
-	echo " "
-	echo " "
-	echo "No files received from server... So exiting..."
-	exit 0
+    echo " "
+    echo " "
+    echo " "
+    echo "No files received from server... So exiting..."
+    exit 0
 
 fi
 
 if [ $LIST == "yes" ]; then
-	clear
-	echo " "
-	echo "The list of files to be downloaded from the server:"
-	echo "==================================================="
+    clear
+    echo " "
+    echo "The list of files to be downloaded from the server:"
+    echo "==================================================="
 
-	unset i
-	for FL in "${LST[@](/@)}";do
-		FL=${FL/$HTTP/}
-		MD="/MEDIA/"
-		FL=${FL/$MD/}
-		FL=$(dirname "$FL")
-		GET_LST[i++](/i++)="$FL"
-	done
+    unset i
+    for FL in "${LST[@](/@)}";do
+        FL=${FL/$HTTP/}
+        MD="/MEDIA/"
+        FL=${FL/$MD/}
+        FL=$(dirname "$FL")
+        GET_LST[i++](/i++)="$FL"
+    done
 
-	printf '\v\t%s\n' "${GET_LST[@](/@)}" | sort -u
-	echo " "
+    printf '\v\t%s\n' "${GET_LST[@](/@)}" | sort -u
+    echo " "
 
-	exit 0
+    exit 0
 fi
 
 false
 
 while [ $? -ne 0 ]; do
 
-	ALL_OK=false
-	c=1
+    ALL_OK=false
+    c=1
 
-	for FILE in "${LST[@](/@)}";do
+    for FILE in "${LST[@](/@)}";do
 
-		DEST=${FILE/$HTTP/$DST_DIR}
-		DEST=$(dirname "$DEST")
+        DEST=${FILE/$HTTP/$DST_DIR}
+        DEST=$(dirname "$DEST")
 
-		echo " "
-		echo " "
-		echo "Downloading file $c of ${#LST[@](/@)}..."
-		echo " "
-		echo "File: $FILE"
-		echo " "
-		echo " "
-		echo " "
-		aria2c -d "$DEST" -c -k 1M -s 10 -x 10 -m 60 --retry-wait=60 --max-overall-download-limit=$BW --summary-interval=0 --check-certificate=false --http-user=$USR --http-passwd=$PASS "$FILE"
-		if [ $? -ne 0 ]; then
-			echo " "
-			echo " "
-			echo "Error: Something went wrong. Gonna retry..."
-			echo " "
-			TIME=$(date +%R)
-			echo " " >> downer.log
-			echo "$TIME - Failed: $FILE" >> downer.log
-			break
-		else
-			ALL_OK=true
-			echo " "
-			echo " "
-			echo "File downloaded fine. Deleting from server now..."
-			echo " "
-			DEL=${FILE/$HTTP\//}
-			DEL_URL="$HTTP/?delete=/$DEL"
-			echo " "
-			wget --timeout=60 --waitretry=10 --tries=10 --no-check-certificate --user=$USR --password=$PASS -q -O - "$DEL_URL"
-			echo " "
-			echo " "
-		fi
+        echo " "
+        echo " "
+        echo "Downloading file $c of ${#LST[@](/@)}..."
+        echo " "
+        echo "File: $FILE"
+        echo " "
+        echo " "
+        echo " "
+        aria2c -d "$DEST" -c -k 1M -s 10 -x 10 -m 60 --retry-wait=60 --max-overall-download-limit=$BW --summary-interval=0 --check-certificate=false --http-user=$USR --http-passwd=$PASS "$FILE"
+        if [ $? -ne 0 ]; then
+            echo " "
+            echo " "
+            echo "Error: Something went wrong. Gonna retry..."
+            echo " "
+            TIME=$(date +%R)
+            echo " " >> downer.log
+            echo "$TIME - Failed: $FILE" >> downer.log
+            break
+        else
+            ALL_OK=true
+            echo " "
+            echo " "
+            echo "File downloaded fine. Deleting from server now..."
+            echo " "
+            DEL=${FILE/$HTTP\//}
+            DEL_URL="$HTTP/?delete=/$DEL"
+            echo " "
+            wget --timeout=60 --waitretry=10 --tries=10 --no-check-certificate --user=$USR --password=$PASS -q -O - "$DEL_URL"
+            echo " "
+            echo " "
+        fi
 
-		c=$(($c+1))
-	done
+        c=$(($c+1))
+    done
 
-	if $ALL_OK ; then
-		echo " "
-		echo "Cleaning up empty folders from server. Please wait..."
-		echo " "
-		CLEAN="$HTTP/?clean=yes"
-		wget --timeout=60 --waitretry=10 --tries=10 --no-check-certificate --user=$USR --password=$PASS -q -O - $CLEAN
-		echo " "
-		echo " "
-		echo " "
-		echo "All files have been downloaded and empty folders cleaned from server."
-		echo " "
-		echo "Run this script again to make sure no new files have been added to the server..."
-		chmod 777 -R $DST_DIR
-		true
-	else
-		false
-	fi
+    if $ALL_OK ; then
+        echo " "
+        echo "Cleaning up empty folders from server. Please wait..."
+        echo " "
+        CLEAN="$HTTP/?clean=yes"
+        wget --timeout=60 --waitretry=10 --tries=10 --no-check-certificate --user=$USR --password=$PASS -q -O - $CLEAN
+        echo " "
+        echo " "
+        echo " "
+        echo "All files have been downloaded and empty folders cleaned from server."
+        echo " "
+        echo "Run this script again to make sure no new files have been added to the server..."
+        chmod 777 -R $DST_DIR
+        true
+    else
+        false
+    fi
 
 done
 
@@ -371,7 +372,8 @@ $ chmod +x downer
 ```
 
 that's it. the setup is now complete...
-----
+
+---
 
 to test the download manager, first make sure that your VPS/seedbox has some files in the "~/Ready" folder.
 
@@ -402,7 +404,8 @@ $ ./downer 1024
 ```
 
 that's all there is to it... enjoy!!!
-----
+
+---
 
 **TIPS & TRICKS**
 

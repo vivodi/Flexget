@@ -95,7 +95,7 @@ iptorrents:
 
 `rss_key` can be found under "Passkey" in the IPTorrents account page:
 
-<img src="http://i.imgur.com/XinVDly.jpg">
+![IPTorrents account page](http://i.imgur.com/XinVDly.jpg)
 
 ### `uid` and `password`
 
@@ -105,15 +105,15 @@ To view this in the Chrome browser, first navigate to [http://iptorrents.com](ht
 
 Open Chrome options -> `More tools` -> `Developer tools` (Or press Ctrl+Shift+I):
 
-<img src="http://i.imgur.com/qzlrjA9.jpg">
+![How to open Chrome's developer tools](http://i.imgur.com/qzlrjA9.jpg)
 
 Choose `Applications` (n.b. not `Resources`) in the newly-opened tab:
 
-<img src="http://i.imgur.com/jNFu4Cq.jpg">
+![Application tab of Chrome's developer tools](http://i.imgur.com/jNFu4Cq.jpg)
 
 Navigate to `IPTorrents` under `Cookies`. `uid` and `password` are listed there:
 
-<img src="http://i.imgur.com/45WW0Ok.jpg">
+![Resources tab of Chrome's developer tools](http://i.imgur.com/45WW0Ok.jpg)
 
 ## A Note on Rate Limiting
 

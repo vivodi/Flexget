@@ -13,13 +13,13 @@ exists_movie:
   [recursive]: {yes|no}
 ```
 
-### Example
+### Example: single directory
 
 ```yaml
 exists_movie: /storage/movies/
 ```
 
-### Example
+### Example: multiple directories
 
 ```yaml
 exists_movie:

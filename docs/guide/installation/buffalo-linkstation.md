@@ -57,7 +57,7 @@ Sometimes upgrading doesn't work, especially when you have multiple version of P
 $ /opt/local/bin/pip uninstall flexget
 ```
 
-After that make sure that the /opt/local/lib/python<version>/site-packages does not contain references to flexget anymore. Also make sure that your $TEMP folder doesn't contain any flexget references (delete them).
+After that make sure that the `/opt/local/lib/python<version>/site-packages` does not contain references to flexget anymore. Also make sure that your $TEMP folder doesn't contain any flexget references (delete them).
 
 After deleting everything, just reinstall.
 

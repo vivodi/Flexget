@@ -2,7 +2,7 @@
 
 This task will enable you to monitor and get notification for aired episodes that were not download using series plugin.
 
-## Important notes:
+## Important notes
 
 The following example uses `series` plugin for simplicity's sake, but its most likely that this will be used with either an existing `template` calling `configure_series`. It is very important to add the `parse_only` attribute to the configuration, or FlexGet will assume that episodes were accepted.
 

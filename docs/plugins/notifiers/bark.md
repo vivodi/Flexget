@@ -10,17 +10,17 @@ This plugin allows Flexget to send notifications to a [Bark](https://github.com/
 
 | Option             | Type    | Description                                                                                                                                                 | Default |
 | ------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| **server**         | string  | URL of the Bark server. **Required**                                                                                                                        |
-| **device_key**     | string  | Key of the device. **Required**                                                                                                                             |
-| level              | string  | `'active'`, `'timeSensitive'`, or `'passive'`.                                                                                                              |
-| badge              | integer | The number displayed next to App icon. ([Apple Developer](https://developer.apple.com/documentation/usernotifications/unnotificationcontent/1649864-badge)) |
-| automatically_copy | boolean | Automatically copy to the clipboard.                                                                                                                        |
-| copy               | string  | The value to be copied.                                                                                                                                     |
-| sound              | string  | Value from [here](https://github.com/Finb/Bark/tree/master/Sounds).                                                                                         |
-| icon               | string  | An url to the icon, available only on iOS 15 or later.                                                                                                      |
-| group              | string  | The group of the notification.                                                                                                                              |
-| is_archive         | boolean | Whether or not should be archived by the app.                                                                                                               |
-| url                | string  | Url that will jump when click notification.                                                                                                                 |
+| **server**         | string  | URL of the Bark server. **Required**                                                                                                                        |         |
+| **device_key**     | string  | Key of the device. **Required**                                                                                                                             |         |
+| level              | string  | `'active'`, `'timeSensitive'`, or `'passive'`.                                                                                                              |         |
+| badge              | integer | The number displayed next to App icon. ([Apple Developer](https://developer.apple.com/documentation/usernotifications/unnotificationcontent/1649864-badge)) |         |
+| automatically_copy | boolean | Automatically copy to the clipboard.                                                                                                                        |         |
+| copy               | string  | The value to be copied.                                                                                                                                     |         |
+| sound              | string  | Value from [here](https://github.com/Finb/Bark/tree/master/Sounds).                                                                                         |         |
+| icon               | string  | An url to the icon, available only on iOS 15 or later.                                                                                                      |         |
+| group              | string  | The group of the notification.                                                                                                                              |         |
+| is_archive         | boolean | Whether or not should be archived by the app.                                                                                                               |         |
+| url                | string  | Url that will jump when click notification.                                                                                                                 |         |
 
 ## Examples
 

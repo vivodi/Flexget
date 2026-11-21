@@ -13,7 +13,7 @@ Some options can have dynamically formatted values based on other [entry fields]
 - You can use [jinja filters](http://jinja.pocoo.org/docs/templates/#builtin-filters) to do formatting on fields from the entry.
 - If a referenced field is not available, the target field will be set to an empty string. If you would like to change this, you can use the jinja 'default' filter.
 
-## Example:
+## Example
 
 This example sets the `content_filename` using the information parsed by the <plugin:series> plugin. The <plugin:deluge> plugin uses the `content_filename` field to rename a file inside the torrent.
 
@@ -55,7 +55,7 @@ When using Jinja2 templates, you can use the following custom filters in additio
 | `strip_year`                       | Removes year from end of string (for example: remove year from the end of movie name)                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | `to_date`                          | Formats date                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-### Example:
+### Example
 
 ```yaml
 set:
@@ -75,7 +75,7 @@ When using Jinja2 tests, you can use the following custom tests in addition to t
 | `is fs_dir`  | Check whether object is existing directory (or symlink) in filesystem. |
 | `is fs_link` | Check whether object is existing symlink in filesystem.                |
 
-### Example:
+### Example
 
 ```yaml
 if:

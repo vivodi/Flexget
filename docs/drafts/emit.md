@@ -1,6 +1,6 @@
 # Emit cleanup
 
-### Problem description
+## Problem description
 
 We currently have multiple plugins with various different naming and configuration convention. These should be unified.
 
@@ -29,8 +29,8 @@ Badly named
 
 this is basically emit from imdb with configuration
 
-### Thoughts
+## Thoughts
 
 - emit is a bit weird term and "from_deluge" etc seem to make more sense than "emit_deluge"
 - emit_series and trakt_emit are a bit different as they are automatically generated sequences based on current status .. they should be called "next_series" and "next_trakt" ?
-- rename everything to "from_<thing>" / "next_<thing>"
+- rename everything to `from_<thing>` / `next_<thing>`

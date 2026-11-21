@@ -1,6 +1,7 @@
 # Content Filter
 
 This allows filtering based on the filenames inside of torrents.
+
 :::{note}
 This plugin does not accept entries on its own, only rejects already accepted entries that do not pass your requirements. You'll need another [filter plugin](/plugins/index.md#filter) in the task to accept the entries you want.
 :::

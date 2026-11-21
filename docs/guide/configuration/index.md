@@ -101,7 +101,7 @@ tasks:
 
 Now we must consult the <plugin:series> wiki page to determine how to configure the series plugin. There are two formats the series plugin configuration can take; we will stick with the simple one in this tutorial. (Eventually, you may want to switch to the [grouped format](plugin:series/per-group-settings).)
 
-In the simple format, the series plugin just takes a list of the series you want. Since our last line ended with a colon, we go to the next line with two more spaces. Each item in our list will be at this same indentation level, and start with `- ` (dash followed by a space), as such:
+In the simple format, the series plugin just takes a list of the series you want. Since our last line ended with a colon, we go to the next line with two more spaces. Each item in our list will be at this same indentation level, and start with `- ` (dash followed by a space), as such: <!-- rumdl-disable-line MD038 -->
 
 ```yaml
 tasks:

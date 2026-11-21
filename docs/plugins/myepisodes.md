@@ -47,6 +47,6 @@ myepisodes:
   password: <password>
 ```
 
-### Example of how to find the MyEpisodes id of a series for use with the MyEpisodes plugin.
+### Example of how to find the MyEpisodes id of a series for use with the MyEpisodes plugin
 
 ![Example of how to find the MyEpisodes id of a series for use with the MyEpisodes plugin.](images/myepisodes/myepexamp.png)

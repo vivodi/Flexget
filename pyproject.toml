@@ -312,3 +312,27 @@ report.exclude_also = [
 [tool.doc8]
 ignore = [ "D001", "D004" ]
 max_line_length = 99
+
+[tool.rumdl]
+global.flavor = "myst"
+global.exclude = [ ".github" ]
+global.enable = [ "ALL" ]
+global.disable = [
+  "MD013",
+  "MD014", # sphinx-copybutton ensures that the $ cannot be selected or copied, though it's worth considering from a noise-reduction perspective.
+  "MD034", # linkify automatically links URLs.
+  "MD036", # May be good to have, but I'd rather not impose this limitation for now.
+  "MD051", # There are false positives for MyST Markdown.
+  "MD059", # Good to have, but it's a lot of work.
+  "MD063",
+  "MD080",
+  "MD082",
+  "MD083",
+  "MD084",
+  "MD088",
+  "MD089",
+  "MD093",
+]
+global.unfixable = [ "MD009", "MD038" ]
+MD033.table-allowed-elements = [ "br" ]
+MD009.br-spaces = 0  # Enforce '\' for hard line breaks. Trailing spaces are prohibited because they are invisible and prone to causing unintended line breaks.

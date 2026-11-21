@@ -36,8 +36,6 @@ series:
         season: 1
 ```
 
-<br >
-
 ## `ValueError: unsupported format character '"' (0x22) at ....`
 
 In case you are using an RSS input, try forcing it into ASCII.
@@ -48,15 +46,11 @@ rss:
   ascii: yes
 ```
 
-<br>
-
 ## `RSS Feed ... is not valid XML`
 
 **Possible cause**: You're not receiving an RSS feed for some reason (i.e. you must be logged in, missing cookies, etc.).
 
 **Possible cause**: The feed server sends is made by monkeys and isn't outputting well-formed XML. You can use [this service](http://validator.w3.org/feed/) to check if the feed is broken.
-
-<br>
 
 ## `cron job did not run`
 
@@ -66,8 +60,6 @@ rss:
   - `MAILTO="youremail@address.com"`
 
 **Possible cause**: Ensure the configuration file is within `~/.flexget/` and that the directory and `config.yml` is owned by, or at least readable by, the user under which cron is operating.
-
-<br>
 
 ## `cookielib bug`
 
@@ -88,8 +80,6 @@ And you know your Netscape cookie file is properly formatted, but you just can't
 ```console
 $ curl -b oldcookiefile.txt --cookie-jar newcookiefile.txt http://url
 ```
-
-<br>
 
 ## `Distribution Not Found`
 

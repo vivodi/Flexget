@@ -10,15 +10,15 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 | Option      | Type    | Description                                                                                                | Default                                  |
 | ----------- | ------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| **api_key** | text    | User's API key. Can also be a list. **Required**                                                           |
-| device      | text    | Target a specific device. Can also be a list                                                               |
+| **api_key** | text    | User's API key. Can also be a list. **Required**                                                           |                                          |
+| device      | text    | Target a specific device. Can also be a list                                                               |                                          |
 | url         | URL     | Notification URL                                                                                           | Gets default from <plugin:notify> plugin |
-| url_title   | text    | Text to be displayed as URL title                                                                          |
+| url_title   | text    | Text to be displayed as URL title                                                                          |                                          |
 | important   | yes/no  | Indicator whether the message should be visually marked as important within client app                     | `no`                                     |
 | silent      | yes/no  | If set to True will prevent sending toast notifications to connected devices, resulting in silent delivery | `no`                                     |
-| image       | URL     | Image thumbnail URL link                                                                                   |
+| image       | URL     | Image thumbnail URL link                                                                                   |                                          |
 | source      | text    | Notification source name that will be displayed instead of authorization token's app name.                 | `FlexGet`                                |
-| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maxiumum is `43200`.        |
+| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maxiumum is `43200`.        |                                          |
 
 ### Examples
 

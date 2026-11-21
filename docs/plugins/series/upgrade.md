@@ -4,7 +4,7 @@ Upgrade mode causes the series plugin to continue accepting the better quality o
 
 It can optionally be used alongside the [qualities](qualities.md) option or [quality](quality.md) options to restrict which qualities will be upgraded to. Please refer to previously mentioned options for additional information.
 
-## Example
+## Example 1
 
 ```yaml
 series:
@@ -16,7 +16,7 @@ series:
         - bluray 1080p
 ```
 
-## Example
+## Example 2
 
 ```yaml
 series:

@@ -1,6 +1,6 @@
 # Plugins
 
-Plugins provide most of the functionality in FlexGet. Plugins usually create, manipulate or download **[entries](/guide/entry)** but they can also change how FlexGet operates. Many plugins can use the **[Jinja2 ](/guide/jinja)** template system.
+Plugins provide most of the functionality in FlexGet. Plugins usually create, manipulate or download **[entries](/guide/entry)** but they can also change how FlexGet operates. Many plugins can use the **[Jinja2](/guide/jinja)** template system.
 
 Most plugins are enabled by placing a keyword and required settings in a configuration file. All plugins listed below are included in the FlexGet package (with the exception of the third-party plugins section).
 
@@ -44,7 +44,7 @@ For further help with YAML and indenting, see [configuration](/guide/configurati
 
 ## Input
 
-Produce **[entries](/guide/entry)** from external source.  
+Produce **[entries](/guide/entry)** from external source.\
 Most requests are cached so there is no penalty for using the same RSS URL multiple times in the configuration, for example.
 
 **Note:** If you are looking for torrent search plugins, refer to [Search Plugins](/plugins/index.md#search).
@@ -139,7 +139,7 @@ lists/pending_list: Manually approve entries. [Managed list](/plugins/index.md#m
 
 ## Filter
 
-Reject or Accept **[entries](/guide/entry)** based on given rules. A single task may have any number of filters.  
+Reject or Accept **[entries](/guide/entry)** based on given rules. A single task may have any number of filters.\
 If you plan to use multiple filters per task, you should look at **[filtering operations](/guide/filtering)** to understand how they work.
 
 ### Content based filters

@@ -3,6 +3,7 @@
 ## Prerequisites
 
 - The `subliminal` extra provided by FlexGet is installed.
+
   ```console
   $ pip install flexget[subliminal]
   ```

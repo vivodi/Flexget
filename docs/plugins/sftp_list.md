@@ -5,6 +5,7 @@ Generate entries from SFTP to download with <plugin:sftp_download>. This plugin 
 ## Prerequisites
 
 - The `sftp` extra provided by FlexGet is installed.
+
   ```console
   $ pip install flexget[sftp]
   ```

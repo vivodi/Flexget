@@ -25,7 +25,7 @@ Available configuration parameters:
 | original_filename                                                                                                                              | No        | No        | Use filename stored in PMS instead of transformed name. lowercase_title and strip_year will be ignored.                                                              |
 | unwatched_only                                                                                                                                 | No        | No        | Only request unwatched media from PMS.                                                                                                                               |
 | fetch                                                                                                                                          | file      | No        | Run "flexget doc plex" for options.                                                                                                                                  |
-| Using selection 'all' or 'recentlyViewedShows' will only produce a list of show names while the others will produce filename and download url. |
+| Using selection 'all' or 'recentlyViewedShows' will only produce a list of show names while the others will produce filename and download url. |           |           |                                                                                                                                                                      |
 
 `selection` Can be set to different keys:
 

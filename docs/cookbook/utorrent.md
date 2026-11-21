@@ -1,10 +1,8 @@
 # Brief working example for uTorrent
 
-<h1 style="color: red">
- Notice
-</h1>
-
+:::{note}
 This recipe should not be needed now that there is a native <plugin:utorrent> plugin.
+:::
 
 This is an example how to use uTorrent with flexget and take advantage of dynamic folders at Windows 7. This is not necessary the right and definitive way to configure uTorrent, but it's a working example. Guide assumes torrents are fetched via RSS and user wants to do RSS fetching periodically without need for manual downloading.
 
@@ -101,4 +99,4 @@ tasks:
 
 ## Attachments
 
-- [keep-active-session-user-logged-on.png](images/uTorrent/keep-active-session-user-logged-on.png)
+- [keep-active-session-user-logged-on.png](images/utorrent/keep-active-session-user-logged-on.png)

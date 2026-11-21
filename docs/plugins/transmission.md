@@ -176,8 +176,8 @@ The result of the above settings depend if the main file is found.
 
 If the main file is NOT found it will exclude any file matching the patterns listed in exclude_files.
 
-If a main file IS found any *.txt file will be downloaded.
-Because include_subs is set any *.srt, *.sub, *.idx, *.ass, *.ssa will also be downloaded.
+If a main file IS found any `*.txt` file will be downloaded.
+Because include_subs is set any `*.srt`, `*.sub`, `*.idx`, `*.ass`, `*.ssa` will also be downloaded.
 
 Setting include_subs to yes is the same as:
 

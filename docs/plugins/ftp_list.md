@@ -5,6 +5,7 @@ Generate entries from a remote FTP server. Entries can be downloaded via <plugin
 ## Prerequisites
 
 - The `ftp` extra provided by FlexGet is installed.
+
   ```console
   $ pip install flexget[ftp]
   ```
@@ -30,7 +31,7 @@ The following settings are optional:
 | **recursion**       | boolean      | Choose if to recursively retrieve object from selected dirs. Default is false                  |
 | **recursion_depth** | boolean      | Relative level to retrieve, relevant only if `recursion` is true, set to infinity by default.  |
 
-### Examples:
+### Examples
 
 This is a complete task
 

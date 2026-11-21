@@ -32,7 +32,7 @@ In the background this works by setting [entries](/guide/entry) matching pattern
 
 For even more customization you can use <plugin:set> plugin to manually construct path to whatever you like.
 
-**Example**
+### Example
 
 ```yaml
 series:

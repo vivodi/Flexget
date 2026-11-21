@@ -1,5 +1,7 @@
 # `--try-regexp`
 
-_TODO: document better_
+:::{todo}
+document better
+:::
 
 You can test regular expressions interactively by running FlexGet with `--try-regexp`

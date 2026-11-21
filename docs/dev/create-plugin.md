@@ -36,8 +36,6 @@ def register_plugin():
     plugin.register(MyPlugin, 'my_plugin', api_ver=2)
 ```
 
----
-
 ## Core Components
 
 ### 1. Configuration Schema
@@ -90,8 +88,6 @@ def register_plugin():
 ```{note}
 Always specify `api_ver=2`. By default, `interfaces=['task']` is assumed, allowing the plugin to be used directly at the task level in `config.yml`.
 ```
-
----
 
 ## Error Handling
 

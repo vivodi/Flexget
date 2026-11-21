@@ -58,7 +58,7 @@ $ flexget pending-list list <list_name>
 $ flexget pending-list show <list_name> <entry>
 ```
 
-### Add or update an entry on an pending list and mark it as approved.
+### Add or update an entry on an pending list and mark it as approved
 
 Using a title and original URL is require. You can also add additional identifiers in the following format:
 

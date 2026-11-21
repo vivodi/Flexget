@@ -23,7 +23,7 @@ Advanced usage:
 | sort_reverse              | `yes` or `no`.                                                                                                                                                                              |
 | remove_potentially_unsafe | `yes` or `no`. Remove potentially unsafe torrents from result. Default is yes.                                                                                                              |
 | url                       | URL (including the protocol) used to access solidtorrents, i.e. to use a reverse proxy if the original domain is blocked. If not specified, the default used is `https://solidtorrents.net` |
-| **Example:**              |
+| **Example:**              |                                                                                                                                                                                             |
 
 ```yaml
 solidtorrents:

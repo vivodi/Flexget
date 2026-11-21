@@ -10,13 +10,13 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 | Option    | Type    | Description                                       | Default   |
 | --------- | ------- | ------------------------------------------------- | --------- |
-| **topic** | text    | Specify the topic to publish to. **Required**     |
+| **topic** | text    | Specify the topic to publish to. **Required**     |           |
 | url       | URL     | ntfy.sh server. Can be set for selfhosted server. | `ntfy.sh` |
 | priority  | integer | Set priority of notification.                     | `3`       |
-| delay     | text    | Delay in seconds before sending notification      |
-| tags      | text    | Comma separated list of tags to add to message    |
-| username  | text    | Username if authentication is required            |
-| password  | text    | Password if authentication is required            |
+| delay     | text    | Delay in seconds before sending notification      |           |
+| tags      | text    | Comma separated list of tags to add to message    |           |
+| username  | text    | Username if authentication is required            |           |
+| password  | text    | Password if authentication is required            |           |
 
 ### Examples
 

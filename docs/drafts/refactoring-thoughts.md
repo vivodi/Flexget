@@ -1,3 +1,5 @@
+# Refactoring thoughts
+
 Just brainstorming on things that can be looked at if we attempt a major refactor.
 
 Things to handle better:

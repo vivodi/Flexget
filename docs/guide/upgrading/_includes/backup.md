@@ -1,4 +1,4 @@
-## Backup database(s) (optional)
+# Backup database(s) (optional)
 
 In case you wish to roll back to previous version you will need to make backup of your database since running new version will upgrade it and downgrade is not supported.
 

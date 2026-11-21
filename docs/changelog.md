@@ -1299,7 +1299,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Changed
 
-- - best_quality: can now return multiple best entries
+- best_quality: can now return multiple best entries
 - Update best_quality.py ([#3959](https://github.com/Flexget/Flexget/issues/3959))
 
 ## 3.11.27 (2024-03-26)
@@ -1625,13 +1625,13 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Changed
 
-- - Remove tracking from series plugin
+- Remove tracking from series plugin
 - Remove tracking from series plugin ([#3679](https://github.com/Flexget/Flexget/issues/3679))
 - seen CLI: Improved --task parameter behavior
 
 ### Added
 
-- - imdb_watchlist ratings includes imdb_user_score field
+- imdb_watchlist ratings includes imdb_user_score field
 
 ## 3.8.7 (2023-08-15)
 
@@ -1754,32 +1754,32 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Fixed
 
-- - download: Fix streaming downloads to disk instead of loading entirely in memory. fix [#3762](https://github.com/Flexget/Flexget/issues/3762) ([#3764](https://github.com/Flexget/Flexget/issues/3764))
-- - from_transmission: Don't crash when generating done_date. fix [#3745](https://github.com/Flexget/Flexget/issues/3745)
-- - transmission: transmission-rpc deprecated base64 torrent content ([#3715](https://github.com/Flexget/Flexget/issues/3715))
-- - Memory leak when there is no sys.stderr ([#3701](https://github.com/Flexget/Flexget/issues/3701))
-- - memusage plugin crashes with windows
-- - memusage debugging module updated for python 3
-- - sftp_list host_key accessing exception ([#3694](https://github.com/Flexget/Flexget/issues/3694))
-- - pyload ng ([#3684](https://github.com/Flexget/Flexget/issues/3684))
+- download: Fix streaming downloads to disk instead of loading entirely in memory. fix [#3762](https://github.com/Flexget/Flexget/issues/3762) ([#3764](https://github.com/Flexget/Flexget/issues/3764))
+- from_transmission: Don't crash when generating done_date. fix [#3745](https://github.com/Flexget/Flexget/issues/3745)
+- transmission: transmission-rpc deprecated base64 torrent content ([#3715](https://github.com/Flexget/Flexget/issues/3715))
+- Memory leak when there is no sys.stderr ([#3701](https://github.com/Flexget/Flexget/issues/3701))
+- memusage plugin crashes with windows
+- memusage debugging module updated for python 3
+- sftp_list host_key accessing exception ([#3694](https://github.com/Flexget/Flexget/issues/3694))
+- pyload ng ([#3684](https://github.com/Flexget/Flexget/issues/3684))
 - irc: Update irc to download tracker config correctly
-- - imdb_lookup: updated the scraper for the newish html structure
+- imdb_lookup: updated the scraper for the newish html structure
 - emby: solve reconnect error ([#3772](https://github.com/Flexget/Flexget/issues/3772))
 
 ### Added
 
-- - template filter to parse human-readable file size to bytes ([#3750](https://github.com/Flexget/Flexget/issues/3750))
-- - sftp plugin supports additional SSH key types ([#3714](https://github.com/Flexget/Flexget/issues/3714))
-- - Torznab: Add timeout parameter ([#2738](https://github.com/Flexget/Flexget/issues/2738))
-- - from_qbittorrent plugin ([#3692](https://github.com/Flexget/Flexget/issues/3692))
+- template filter to parse human-readable file size to bytes ([#3750](https://github.com/Flexget/Flexget/issues/3750))
+- sftp plugin supports additional SSH key types ([#3714](https://github.com/Flexget/Flexget/issues/3714))
+- Torznab: Add timeout parameter ([#2738](https://github.com/Flexget/Flexget/issues/2738))
+- from_qbittorrent plugin ([#3692](https://github.com/Flexget/Flexget/issues/3692))
 
 ### Changed
 
-- - morethantv: Update categories to match website
-- - Update dockerfile for faster builds and smaller updates
-- - rarbg: allow using domain_delay and increase default delay. fix [#3705](https://github.com/Flexget/Flexget/issues/3705)
+- morethantv: Update categories to match website
+- Update dockerfile for faster builds and smaller updates
+- rarbg: allow using domain_delay and increase default delay. fix [#3705](https://github.com/Flexget/Flexget/issues/3705)
 - pushsafer: Adds more options to customize notification
-- - Add support for 'labels' in Transmission. ([#3693](https://github.com/Flexget/Flexget/issues/3693))
+- Add support for 'labels' in Transmission. ([#3693](https://github.com/Flexget/Flexget/issues/3693))
 
 ## 3.7.0 (2023-05-11)
 
@@ -2437,7 +2437,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Added
 
-- - magnetdl input / search plugin
+- magnetdl input / search plugin
 - magnetdl input ([#3357](https://github.com/Flexget/Flexget/issues/3357))
 
 ## 3.3.2 (2022-02-28)
@@ -2541,7 +2541,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Added
 
-- - free_space: Allow reversing logic to abort task when there is above a threshold of free space.
+- free_space: Allow reversing logic to abort task when there is above a threshold of free space.
 - free_space: abort_if: above/below ([#3293](https://github.com/Flexget/Flexget/issues/3293))
 
 ## 3.2.10 (2022-01-19)
@@ -3539,7 +3539,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Added
 
-- - ETTV rewriter plugin
+- ETTV rewriter plugin
 - ETTV rewriter ([#2645](https://github.com/Flexget/Flexget/issues/2645))
 
 ## 3.1.46 (2020-03-27)
@@ -4241,7 +4241,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Added
 
-- - added ability to updated variables via patch. closes [#2464](https://github.com/Flexget/Flexget/issues/2464)
+- added ability to updated variables via patch. closes [#2464](https://github.com/Flexget/Flexget/issues/2464)
 - added ability to updated variables via patch. closes [#2464](https://github.com/Flexget/Flexget/issues/2464) ([#2470](https://github.com/Flexget/Flexget/issues/2470))
 
 ## 2.21.31 (2019-10-25)
@@ -4250,7 +4250,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Fixed
 
-- - exists_movie support movie same name different year
+- exists_movie support movie same name different year
 - exists_movie support movie same name different year ([#2455](https://github.com/Flexget/Flexget/issues/2455))
 - horriblesubs: remove dependence on cfscrape library (cfscraper plugin can be used if needed)
 - remove horriblesubs scraper in favour of cfscraper plugin
@@ -5168,7 +5168,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Fixed
 
 - parsing: a movie is only properly parsed if it has a name, fixes [#2214](https://github.com/Flexget/Flexget/issues/2214)
-- - series: save entry state before metainfo phase to avoid lazy lookups during backlog (timeframe), fixes [#1000](https://github.com/Flexget/Flexget/issues/1000)
+- series: save entry state before metainfo phase to avoid lazy lookups during backlog (timeframe), fixes [#1000](https://github.com/Flexget/Flexget/issues/1000)
 
 ### Changed
 
@@ -5185,8 +5185,8 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - scheduler: the scheduler now uses a separate DB-file to avoid DB locks, fixes [#2205](https://github.com/Flexget/Flexget/issues/2205), fixes [#2025](https://github.com/Flexget/Flexget/issues/2025), maybe related [#2198](https://github.com/Flexget/Flexget/issues/2198), fixes [#1371](https://github.com/Flexget/Flexget/issues/1371)
-- - simple_persistence: Any value that cannot be decoded will simply be removed, fixes [#2154](https://github.com/Flexget/Flexget/issues/2154), fixes [#2101](https://github.com/Flexget/Flexget/issues/2101), fixes [#2031](https://github.com/Flexget/Flexget/issues/2031), fixes [#1176](https://github.com/Flexget/Flexget/issues/1176), fixes [#1788](https://github.com/Flexget/Flexget/issues/1788)
+- scheduler: the scheduler now uses a separate DB-file to avoid DB locks, fixes [#2205](https://github.com/Flexget/Flexget/issues/2205), fixes [#2025](https://github.com/Flexget/Flexget/issues/2025), maybe related [#2198](https://github.com/Flexget/Flexget/issues/2198), fixes [#1371](https://github.com/Flexget/Flexget/issues/1371)
+- simple_persistence: Any value that cannot be decoded will simply be removed, fixes [#2154](https://github.com/Flexget/Flexget/issues/2154), fixes [#2101](https://github.com/Flexget/Flexget/issues/2101), fixes [#2031](https://github.com/Flexget/Flexget/issues/2031), fixes [#1176](https://github.com/Flexget/Flexget/issues/1176), fixes [#1788](https://github.com/Flexget/Flexget/issues/1788)
 
 ## 2.14.25 (2018-10-02)
 
@@ -5254,7 +5254,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - imdb_lookup: updated the scraper for the newish html structure
+- imdb_lookup: updated the scraper for the newish html structure
 
 ## 2.14.16 (2018-08-15)
 
@@ -5516,7 +5516,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Fixed
 
 - rss plugin all_entries option broken on python 3.3+
-- - imdb_list: adding/removal broke due to ajax url having changed. Plugin now uses same endpoints as the site
+- imdb_list: adding/removal broke due to ajax url having changed. Plugin now uses same endpoints as the site
 - imdb_list: some fields are optional and would therefore cause a crash if not present
 
 ## 2.13.9 (2018-04-10)
@@ -5610,7 +5610,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Fixed
 
 - aria2: fixed crash when connection fails due to socket error
-- - Update cache control in API to better handle dynamic content in the browser. Cache-control: 0 means the brwoser will check if the etag is different, if so, download new copy else use browser cache.
+- Update cache control in API to better handle dynamic content in the browser. Cache-control: 0 means the brwoser will check if the etag is different, if so, download new copy else use browser cache.
 
 ### Changed
 
@@ -5650,12 +5650,12 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- - Support for Jinja2 Templating in ftp_tmp_path.
+- Support for Jinja2 Templating in ftp_tmp_path.
 - Add jinja2 templates to ftp_download and fix infinite loop bug. ([#2078](https://github.com/Flexget/Flexget/issues/2078))
 
 ### Fixed
 
-- - Prevent download loop to last indefinitely.
+- Prevent download loop to last indefinitely.
 
 ## 2.12.6 (2018-02-08)
 
@@ -5774,7 +5774,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - More web changes Newpct1
+- More web changes Newpct1
 - More web changes Newpct1 ([#2054](https://github.com/Flexget/Flexget/issues/2054))
 
 ## 2.11.19 (2018-01-03)
@@ -5815,7 +5815,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - sonarr_list - Sonarr list now correctly load all entries, ignoring filters, when relevant. Also refactor. Closes [#2041](https://github.com/Flexget/Flexget/issues/2041)
+- sonarr_list - Sonarr list now correctly load all entries, ignoring filters, when relevant. Also refactor. Closes [#2041](https://github.com/Flexget/Flexget/issues/2041)
 
 ## 2.11.14 (2017-12-20)
 
@@ -5928,7 +5928,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - db vacuum - Moved vacuum to its own hook. Fixes [#1596](https://github.com/Flexget/Flexget/issues/1596)
+- db vacuum - Moved vacuum to its own hook. Fixes [#1596](https://github.com/Flexget/Flexget/issues/1596)
 
 ## 2.10.111 (2017-11-16)
 
@@ -6275,7 +6275,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Changed
 
-- - api - /logout, /server/reload, /server/shutdown, /database/vacuum, /database/cleanup, and /database/reset_plugin use POST instead of GET
+- api - /logout, /server/reload, /server/shutdown, /database/vacuum, /database/cleanup, and /database/reset_plugin use POST instead of GET
 - api - Updated unsafe requests to use POST instead of GET ([#1861](https://github.com/Flexget/Flexget/issues/1861))
 
 ### Fixed
@@ -6857,7 +6857,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- - jinja2 filters CLI
+- jinja2 filters CLI
 - jinja2 filters CLI ([#1702](https://github.com/Flexget/Flexget/issues/1702))
 - NewPCT added search feature ([#1680](https://github.com/Flexget/Flexget/issues/1680))
 
@@ -6909,28 +6909,28 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Added
 
 - Added ability to always send task scoped notifications ([#1662](https://github.com/Flexget/Flexget/issues/1662))
-- - My Anime List input plugin
-- - My Anime List input plugin ([#1629](https://github.com/Flexget/Flexget/issues/1629))
-- - [UI] Config section allows editing of variables
+- My Anime List input plugin
+- My Anime List input plugin ([#1629](https://github.com/Flexget/Flexget/issues/1629))
+- [UI] Config section allows editing of variables
 - quality: added support for 2160p
-- - convert_magnet: new config option to fail entries if conversion fails, closes [#1619](https://github.com/Flexget/Flexget/issues/1619)
-- - subliminal: added support for .rar files
+- convert_magnet: new config option to fail entries if conversion fails, closes [#1619](https://github.com/Flexget/Flexget/issues/1619)
+- subliminal: added support for .rar files
 - slack - Added ability to override icon via image url
 
 ### Changed
 
 - series parser: added support for Exx identifier
-- - [UI] Username is autofilled on login page
+- [UI] Username is autofilled on login page
 - npo_watchlist: updated to only grab broadcasts; previously it also grabbed trailers
 - piratebay: replacing single quotes with spaces as their search engine doesn't like them
 
 ### Fixed
 
-- - added ability to always send task scoped notification if when there's no accepted/failed entries. Closes [#1657](https://github.com/Flexget/Flexget/issues/1657)
-- - [UI] Removing a show when in search mode, keeps the UI in search page [#1559](https://github.com/Flexget/Flexget/issues/1559)
-- - [UI] improves version checking, fixes [#1617](https://github.com/Flexget/Flexget/issues/1617)
-- - sickbeard: fixed a typo that caused a crash when 'include_data: yes', fixes [#1623](https://github.com/Flexget/Flexget/issues/1623)
-- - est_released_movies: Fixed crash with movie_year of None ([#1602](https://github.com/Flexget/Flexget/issues/1602))
+- added ability to always send task scoped notification if when there's no accepted/failed entries. Closes [#1657](https://github.com/Flexget/Flexget/issues/1657)
+- [UI] Removing a show when in search mode, keeps the UI in search page [#1559](https://github.com/Flexget/Flexget/issues/1559)
+- [UI] improves version checking, fixes [#1617](https://github.com/Flexget/Flexget/issues/1617)
+- sickbeard: fixed a typo that caused a crash when 'include_data: yes', fixes [#1623](https://github.com/Flexget/Flexget/issues/1623)
+- est_released_movies: Fixed crash with movie_year of None ([#1602](https://github.com/Flexget/Flexget/issues/1602))
 
 ## 2.9.23 (2017-02-16)
 
@@ -7074,7 +7074,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 - Add url rewrite support for bt.hliang.com ([#1630](https://github.com/Flexget/Flexget/issues/1630))
 - imdb_watchlist: added support for choosing types ([#1645](https://github.com/Flexget/Flexget/issues/1645))
-- - toast - Added mac support
+- toast - Added mac support
 
 ### Fixed
 
@@ -7100,7 +7100,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- - My Anime List input plugin
+- My Anime List input plugin
 - My Anime List input plugin ([#1629](https://github.com/Flexget/Flexget/issues/1629))
 
 ## 2.9.4 (2017-01-14)
@@ -7175,7 +7175,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- - new search plugin for torrentday
+- new search plugin for torrentday
 - new search plugin for private tracker torrentday ([#1597](https://github.com/Flexget/Flexget/issues/1597))
 
 ## 2.8.20 (2017-01-06)
@@ -8875,9 +8875,9 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - sceper - Wrong string format. Fixes [#1210](https://github.com/Flexget/Flexget/issues/1210)
+- sceper - Wrong string format. Fixes [#1210](https://github.com/Flexget/Flexget/issues/1210)
 - flask - Updated calling flask.ext to new method due to flask upgrade to 0.11 to get rid of deprecation warning.
-- - imdb_list - Enabled imdb_list to cache credentials per login name ([#1209](https://github.com/Flexget/Flexget/issues/1209)). Fixes [#1109](https://github.com/Flexget/Flexget/issues/1109)
+- imdb_list - Enabled imdb_list to cache credentials per login name ([#1209](https://github.com/Flexget/Flexget/issues/1209)). Fixes [#1109](https://github.com/Flexget/Flexget/issues/1109)
 
 ## 2.0.36 (2016-05-30)
 
@@ -8901,7 +8901,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - movie_list - Added ability to strip_year. Closes [#1128](https://github.com/Flexget/Flexget/issues/1128)
+- movie_list - Added ability to strip_year. Closes [#1128](https://github.com/Flexget/Flexget/issues/1128)
 
 ## 2.0.32 (2016-05-25)
 
@@ -8937,7 +8937,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - exec - Now function was needlessly added to global jinja2 env. Fixes [#878](https://github.com/Flexget/Flexget/issues/878)
+- exec - Now function was needlessly added to global jinja2 env. Fixes [#878](https://github.com/Flexget/Flexget/issues/878)
 
 ## 2.0.26 (2016-05-18)
 
@@ -8961,7 +8961,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- - trakt lookup API - Added ability to return translations
+- trakt lookup API - Added ability to return translations
 
 ### Changed
 
@@ -8975,7 +8975,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 - save search results in lowercase, fixes [#1186](https://github.com/Flexget/Flexget/issues/1186)
 - simple_persistence upgrade, fixes [#1133](https://github.com/Flexget/Flexget/issues/1133)
-- - cron_env - Lower case string comparison. Fixes [#1185](https://github.com/Flexget/Flexget/issues/1185)
+- cron_env - Lower case string comparison. Fixes [#1185](https://github.com/Flexget/Flexget/issues/1185)
 - ftp_list - No longer iterating over all dirs, added options for recursion and recursion depth. Closed [#1162](https://github.com/Flexget/Flexget/issues/1162)
 - Only send savepath and label to QBittorrent if available, fixes [#1166](https://github.com/Flexget/Flexget/issues/1166)
 
@@ -9066,7 +9066,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- - execute/inject API - Actually pass the options for execution now. Fixed [#1125](https://github.com/Flexget/Flexget/issues/1125), Fixed [#1132](https://github.com/Flexget/Flexget/issues/1132)
+- execute/inject API - Actually pass the options for execution now. Fixed [#1125](https://github.com/Flexget/Flexget/issues/1125), Fixed [#1132](https://github.com/Flexget/Flexget/issues/1132)
 - tvmaze API - Remove usage of actors property
 - movie list - Fix crash due to incorrect movie name setting and fixed matching via entry IDs
 

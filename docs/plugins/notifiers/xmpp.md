@@ -14,9 +14,9 @@ The `sleekxmpp` library is required to be installed. Install it with: `pip insta
 
 | Option         | Type  | Description                                      | Default |
 | -------------- | ----- | ------------------------------------------------ | ------- |
-| **sender**     | email | Sender's JID. **Required**                       |
-| **password**   | text  | Sender's password. **Required**                  |
-| **recipients** | email | Recipients JID. Can also be a list. **Required** |
+| **sender**     | email | Sender's JID. **Required**                       |         |
+| **password**   | text  | Sender's password. **Required**                  |         |
+| **recipients** | email | Recipients JID. Can also be a list. **Required** |         |
 
 :::{warning}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.

@@ -49,7 +49,7 @@ However there are much better options avaialble in the plugin. For example speci
 
 The series plugin supports a number of settings to customize it's behavior. Though the examples show the settings being applied to a single series, they can all be applied to a group of series as well.
 
-[How to configure settings per series](per-series-settings)  
+[How to configure settings per series](per-series-settings)\
 [How to configure settings with groups](per-group-settings)
 
 | Option                                             | Description                                                                                                        |

@@ -23,7 +23,7 @@ This plugin is useful for example when used in a task with the <plugin:movie_lis
 | type     | enum    | false    | Type of entries, 'movies' or 'shows'                             |
 | min_star | integer | false    | Minimum stars for the 'movie' or 'show' to be taken into account |
 
-## Example:
+## Example
 
 ```yaml
 tasks:

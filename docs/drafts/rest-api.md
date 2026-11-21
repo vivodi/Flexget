@@ -1,4 +1,4 @@
-# **REST API **
+# REST API
 
 Anyone interested in developing the webui should feel free to input here.
 
@@ -28,9 +28,9 @@ When returning an object it should be formatted as
 }
 ```
 
-# Core Endpoints
+## Core Endpoints
 
-## Execution
+### Execution
 
 #### /execution
 
@@ -53,12 +53,12 @@ Adds an execution to the queue. Accepts options as JSON (maybe also url paramete
 
 Returns a stream of the log
 
-### /execution/<id>
+### `/execution/<id>`
 
 **GET**
 Get status of execution with given id.
 
-### /execution/<id>/log
+### `/execution/<id>/log`
 
 **GET** Streams the log for execution with given id.
 
@@ -70,7 +70,7 @@ Get status of execution with given id.
 
 **POST** Add a new task
 
-### /tasks/<taskname>
+### `/tasks/<taskname>`
 
 **GET** get config for task (other info too? e.g. last run time?)
 
@@ -92,7 +92,7 @@ This would likely be redundant, and mostly useful if plugins didn't provide bett
 
 **POST** Add config for new root level config section
 
-### /config/<section>
+### `/config/<section>`
 
 **GET** Get config under root level config section
 
@@ -100,17 +100,17 @@ This would likely be redundant, and mostly useful if plugins didn't provide bett
 
 **POST** Replace root level config section
 
-# Plugin Endpoints
+## Plugin Endpoints
 
-## scheduler
+### scheduler
 
-### /schedules
+#### /schedules
 
 **GET** List configured schedules
 
 **POST** Add a schedule
 
-### /schedules/<id>
+#### `/schedules/<id>`
 
 **GET** Details of schedule (tasks to run, last run, next run)
 
@@ -118,18 +118,18 @@ This would likely be redundant, and mostly useful if plugins didn't provide bett
 
 **DELETE** Remove schedule
 
-## movie_queue
+### movie_queue
 
 id for movie will be primary key from our database, not online provider id.
 Currently movie_queue keeps downloaded movies in its database. Either we'll have to change that, or change this api a bit to have 2 endpoints for pending and grabbed lists. I think I prefer the former.
 
-### /movie_queue
+#### /movie_queue
 
 **GET** Return list of movies in the queue
 
 **POST** Add a movie to the queue.
 
-### /movie_queue/<id>
+#### `/movie_queue/<id>`
 
 **GET** Return details for movie in queue (not metainfo from imdb etc.)
 
@@ -137,10 +137,10 @@ Currently movie_queue keeps downloaded movies in its database. Either we'll have
 
 **PUT** Change details for movie in queue
 
-## series
+### series
 
-## history
+### history
 
-### /history
+#### /history
 
 **GET** Get list of items in history

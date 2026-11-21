@@ -1,4 +1,4 @@
-### New movies plugin
+# New movies plugin
 
 ```yaml
 movies:

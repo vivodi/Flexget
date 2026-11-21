@@ -1,3 +1,5 @@
+# Standardized metainfo lookups
+
 ## Goals
 
 - Have a standardized framework for metainfo providers, so that plugins which require metainfo aren't coupled so tightly to one specific metainfo provider.

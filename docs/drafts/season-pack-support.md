@@ -1,6 +1,4 @@
-# [Done!](plugin:series/season_packs)
-
-# Season Packs
+# [Done!](plugin:series/season_packs) Season Packs
 
 ## Reasoning
 
@@ -25,7 +23,7 @@ The implementation will be divided into several phases where each one should ide
 - If a season pack was accepted, the `begin` value will be set to the 1st episode of the next season.
 - Needless to say, this should **NOT** affect any tracking for users that did not define `season_packs` in config.
 
-### Phase 1: Accept a season pack:
+### Phase 1: Accept a season pack
 
 Configure `series` plugin to accept a season pack if comnfigured to do so:
 
@@ -75,17 +73,14 @@ In tvmaze, tvdb and trakt.
 
 ### Phase 4: Support partial season packs
 
-Some series seasons are released in more than 1 part:  
+Some series seasons are released in more than 1 part:\
 `Some.Show.S03.PART.1.720p` and `Some.Show.S03.PART.2.720p`
-
----
 
 ## Pitfalls
 
 - Verify series parser will be able to identify a wide variety of season pack format (`SXX, Season XX, EXX-EXX, etc.)
-
-* If a season pack is accepted, all other episodes for the same season should npt be accepted in the same task (search for/sort season packs first)
-* `guessit` does not support season packs, make sure it doesn't crash
+- If a season pack is accepted, all other episodes for the same season should npt be accepted in the same task (search for/sort season packs first)
+- `guessit` does not support season packs, make sure it doesn't crash
 
 ## Open questions
 

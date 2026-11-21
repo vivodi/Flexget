@@ -15,7 +15,7 @@ $ flexget -V
 Write your current version down somewhere.
 
 ```{include} _includes/backup.md
-
+:heading-offset: 1
 ```
 
 ## Upgrade
@@ -58,11 +58,11 @@ CONFIG_PATH=/home/flexget/
 
 FUPDATE=$(/usr/local/bin/flexget -V)
 if (echo $FUPDATE | grep "You are on the") > /dev/null; then
-        echo "Already on the latest version"
-	exit
+    echo "Already on the latest version"
+    exit
 else
-	echo Flexget Upgrade Available
-	echo $FUPDATE
+    echo Flexget Upgrade Available
+    echo $FUPDATE
 fi
 
 CURVER=$(/usr/local/bin/flexget -V | sed -n '1p')
@@ -76,8 +76,8 @@ sleep 10
 
 PSCOUNT=$(ps -f -u $FLEXGET_USER --no-headers | grep -c flexget)
 if [ $PSCOUNT -ne 0 ]; then
-	sleep 10
-	PSCOUNT=$(ps -f -u $FLEXGET_USER --no-headers | grep -c flexget)
+    sleep 10
+    PSCOUNT=$(ps -f -u $FLEXGET_USER --no-headers | grep -c flexget)
 fi
 if [ $PSCOUNT -ne 0 ]; then
         sleep 10
@@ -85,7 +85,7 @@ if [ $PSCOUNT -ne 0 ]; then
 fi
 if [ $PSCOUNT -ne 0 ]; then
         sleep 10
-	echo Sending PKill
+    echo Sending PKill
         pkill -u $FLEXGET_USER
 fi
 
@@ -106,16 +106,16 @@ do
 done
 
 if [ $FAILED -ne 0 ]; then
-	echo Flexget Check Failed on $FAILED Config Files
-	echo Removing Flexget
-	yes | /usr/local/bin/pip uninstall -q flexget
-	sleep 5
-	printf "\n"
-	echo Installing Flexget Version $CURVER
-	/usr/local/bin/pip install -q flexget==$CURVER
-	sleep 5
+    echo Flexget Check Failed on $FAILED Config Files
+    echo Removing Flexget
+    yes | /usr/local/bin/pip uninstall -q flexget
+    sleep 5
+    printf "\n"
+    echo Installing Flexget Version $CURVER
+    /usr/local/bin/pip install -q flexget==$CURVER
+    sleep 5
 else
-	echo All Flexget Checks Passed
+    echo All Flexget Checks Passed
 fi
 
 echo Restore Cron Jobs

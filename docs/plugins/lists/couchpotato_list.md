@@ -22,7 +22,7 @@ The following setting are optional:
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **port** | This is the port used by your couchpotato installation (usually 5050). Use this if your CP installation is at a different port than 80 (which it probably is). |
 
-### Example:
+### Example
 
 Add movies to the movie list from couchpotato
 

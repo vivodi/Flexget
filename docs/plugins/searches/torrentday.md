@@ -37,7 +37,7 @@ You can also specify the category number directly from Torrentday if it is not l
 - For each of the 3 cookies, right click on the value (redacted from the screenshot), copy
 - Paste into your flexget config
 
-<img src=http://i68.tinypic.com/2qvqb1g.png>
+![How to get Chrome cookies](http://i68.tinypic.com/2qvqb1g.png)
 
 ### FireFox
 
@@ -48,7 +48,7 @@ You can also specify the category number directly from Torrentday if it is not l
 - copy the _Content_ for each of the 3 cookies (redacted from the screenshot)
 - Paste into your flexget config
 
-<img src=http://i63.tinypic.com/2e6cufr.png>
+![How to get FireFox cookies](http://i63.tinypic.com/2e6cufr.png)
 
 ### Reference
 

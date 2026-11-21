@@ -11,7 +11,7 @@ The best_qality plugin will sort entries, grouped by an identifier, and allow ac
 | on_lower      | reject     | The action to preform on entries which are lower then the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allows it to by handled by other plugins. |
 | single_best   | yes        | Consider only the first one as the best entry.                                                                                                                                                  |
 
-## Syntax:
+## Syntax
 
 ```yaml
 best_quality:

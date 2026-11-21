@@ -44,7 +44,7 @@ These two examples are equal. The only important part is to give the full IMDB I
 | **max_entries**   | The maximum number of entries that can return. This value's purpose is basically flood protection against unruly configurations that will return too many results. Default is `200`.                                                                                                                                                                                              |
 | **match_type**    | Can be either `loose` or `strict`. Determines whether to check each item for its type before matching against content types. Default is `strict`. ****WARNING**** Switching to `loose` will dramatically improve performance but can result in undesired output. Best when used when `actor` or `actress` are **NOT** used. Recommended to run in test mode first to verify data. |
 
-### Example:
+### Example
 
 ```yaml
 tasks:

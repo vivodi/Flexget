@@ -15,8 +15,8 @@ All plugins may do following actions (sometimes referred as operation) to [entry
 
 ## Represented as a schematic
 
-![](images/filter-operations-1.png)
-![](images/filter-operations-2.png)
+![Entry flowchart](images/filter-operations-1.png)
+![Entry flowchart](images/filter-operations-2.png)
 
 ## Scenario
 
@@ -30,11 +30,11 @@ regexp:
     - CAM
 ```
 
-Q: What would happen to file **Something.CAM.XviD**  
+Q: What would happen to file **Something.CAM.XviD**\
 A: It would be rejected, since reject operation is stronger than accept.
 
-Q: What would happen to file **Something.XviD**  
+Q: What would happen to file **Something.XviD**\
 A: It would be accepted
 
-Q: What would happen to file **Example.XviD**  
+Q: What would happen to file **Example.XviD**\
 A: It wouldn't be intervened any way, neither accepted nor rejected. Note that output plugins are interested only in accepted entries.

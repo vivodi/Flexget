@@ -10,17 +10,17 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 | Option       | Type    | Description                                                                                                                       | Default                |
 | ------------ | ------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| **user_key** | text    | Pushover's user key. **Required.** Can also be a list.                                                                            |
+| **user_key** | text    | Pushover's user key. **Required.** Can also be a list.                                                                            |                        |
 | api_key      | text    | Application's API key                                                                                                             | Flexget's official key |
-| device       | text    | Target a specific device. Can also be a list                                                                                      |
-| url          | URL     | Notification URL                                                                                                                  |
+| device       | text    | Target a specific device. Can also be a list                                                                                      |                        |
+| url          | URL     | Notification URL                                                                                                                  |                        |
 | priority     | numeric | Set message priority. Values between -2 and 2 are accepted.                                                                       | `0`                    |
-| url_title    | text    | Text to be displayed as URL title                                                                                                 |
-| sound        | text    | Override default notifcation sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)                    |
-| retry        | numeric | Number of seconds between notifications retries. Relevant only if priority is set to 2. Minimum is 30.                            |
-| expire       | numeirc | Number of seconds to keep notification alive. Relevant only if priority is set to 2. Minimum value is 30. Maximum value is 86400. |
-| callback     | URL     | A callback URL to receive acknowledgement from notifications. Relevant only if priority is set to 2                               |
-| html         | yes/no  | Formats the messages with HTML tags. Requires Pushover device version to be 2.3 or higher                                         |
+| url_title    | text    | Text to be displayed as URL title                                                                                                 |                        |
+| sound        | text    | Override default notifcation sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)                    |                        |
+| retry        | numeric | Number of seconds between notifications retries. Relevant only if priority is set to 2. Minimum is 30.                            |                        |
+| expire       | numeirc | Number of seconds to keep notification alive. Relevant only if priority is set to 2. Minimum value is 30. Maximum value is 86400. |                        |
+| callback     | URL     | A callback URL to receive acknowledgement from notifications. Relevant only if priority is set to 2                               |                        |
+| html         | yes/no  | Formats the messages with HTML tags. Requires Pushover device version to be 2.3 or higher                                         |                        |
 
 ### Examples
 

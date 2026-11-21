@@ -2,13 +2,13 @@
 
 This plugin will reject all entries that represent an episode of a series that is already on disk.
 
-## Example
+## Example: single directory
 
 ```yaml
 exists_series: /storage/series/
 ```
 
-## Example
+## Example: multiple directories
 
 ```yaml
 exists_series:

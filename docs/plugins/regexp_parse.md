@@ -24,9 +24,11 @@ This plugin is designed to take input from a web resource or a file and parse th
 
 - **encoding**: If the encoding of the source is not detected properly, this can be specified manually.
 
-#TODO: consider adding a set field that will set the field to a supplied value if no matches are found
+:::{todo}
+Consider adding a set field that will set the field to a supplied value if no matches are found
 
-#TODO: consider a mode field that allows a growing list for a field instead of just setting to first match
+Consider a mode field that allows a growing list for a field instead of just setting to first match
+:::
 
 ## Example
 

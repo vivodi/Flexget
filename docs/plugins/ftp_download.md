@@ -16,6 +16,7 @@ ftp_download:
 ## Prerequisites
 
 - The `ftp` extra provided by FlexGet is installed.
+
   ```console
   $ pip install flexget[ftp]
   ```

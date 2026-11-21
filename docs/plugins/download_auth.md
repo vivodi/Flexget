@@ -2,7 +2,7 @@
 
 In case accepted files that are passed to download plugin require basic or digest authentication, you can set it using this plugin.
 
-## Configuration:
+## Configuration
 
 ```yaml
 download_auth:
@@ -12,7 +12,7 @@ download_auth:
       type: basic|digest (default is basic)
 ```
 
-## Example:
+## Example
 
 ```yaml
 tasks:

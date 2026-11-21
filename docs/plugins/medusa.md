@@ -12,7 +12,7 @@ Currently the following settings are required:
 | **base_url**                         | This is the URL of your sickbeard installation (usually http://localhost) |
 | **username**                         | This is the username that you user for login                              |
 | **password**                         | This is the password of your user                                         |
-| The following settings are optional: |
+| The following settings are optional: |                                                                           |
 
 | Option             | Description                                                                         |
 | ------------------ | ----------------------------------------------------------------------------------- |

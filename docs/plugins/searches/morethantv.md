@@ -52,7 +52,7 @@ discover:
         all_tags: yes
 ```
 
-## Misc.
+## Miscellaneous
 
 Morethantv plugin includes extra information about torrents in the search result, letting you access them in your config.
 

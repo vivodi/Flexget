@@ -1,4 +1,4 @@
-# Idea: add a new list interface plugins can follow.
+# Idea: add a new list interface plugins can follow
 
 Used at task level, it would be an input plugin, and emit all items in its list. Same as something like trakt_list already does
 In addition it would have methods to add and remove from the list. These could be called by another plugin, which allowed a list plugin to be nested inside.
@@ -24,37 +24,37 @@ movie_queue:
     -  # Plugin implementing the list interface here
 ```
 
-#e.g.
+e.g.
 
-# db backed. Would be equivalent to current movie_queue
+1. db backed. Would be equivalent to current movie_queue
 
-```yaml
-movie_queue:
-  list:
-    - movie_list: myopts
-```
+   ```yaml
+   movie_queue:
+     list:
+       - movie_list: myopts
+   ```
 
-# online service backed
+2. online service backed
 
-```yaml
-movie_queue:
-  list:
-    - trakt_list: myopts
-```
+   ```yaml
+   movie_queue:
+   list:
+     - trakt_list: myopts
+   ```
 
-# This would be almost equivalent to this (already possible) config
+   This would be almost equivalent to this (already possible) config
 
-```yaml
-crossmatch:
-  from:
-    - trakt_list: myopts
-  fields:
-    - imdb_id
-    - tmdb_id
-    - trakt_id
-  action: accept
-trakt_remove: myopts
-```
+   ```yaml
+   crossmatch:
+   from:
+     - trakt_list: myopts
+   fields:
+     - imdb_id
+     - tmdb_id
+     - trakt_id
+   action: accept
+   trakt_remove: myopts
+   ```
 
 ### alternate movie queue reimplementation
 

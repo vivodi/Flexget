@@ -1,6 +1,6 @@
 # Trakt Lookup
 
-This plugin returns series information from Trakt.tv. The name of the series usually has to be VERY close to what's shown on Trakt.  
+This plugin returns series information from Trakt.tv. The name of the series usually has to be VERY close to what's shown on Trakt.\
 If you are having problems returning the correct information for a show, please add the `tvdb_id` to the series using the [set](plugin:series/set) plugin.
 
 :::{note}
@@ -60,8 +60,6 @@ trakt_lookup:
 | trakt_translations  | List of dictionaries all translations from languages |
 | trakt_homepage      | Network's page for linking                           |
 | trakt_trailer       | Trailer if available                                 |
-
----
 
 ## Episode Metainfo
 
@@ -139,7 +137,7 @@ trakt_lookup:
 | trakt_translations.tagline       | Translated tagline       |
 | trakt_translations.title         | Translated title         |
 
-## Notes:
+## Notes
 
 - [Trakt on Images](http://docs.trakt.apiary.io/#introduction/images)
 - [More information](http://docs.trakt.apiary.io/#introduction/standard-media-objects)

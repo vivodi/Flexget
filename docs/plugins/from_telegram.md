@@ -13,10 +13,10 @@ Parse and filter any message that arrives to a telegram bot!
 
 | Option    | Type    | Description                                                                                                                              | Default |
 | --------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| token     | text    | Bot token. **Required**                                                                                                                  |
-| only_new  | boolean | Only new messages are returned (Default: `yes`)                                                                                          |
-| whitelist | text    | List of allowed type. Can be `username`, `group` or `fullname`. See config example for details. **Note:** Values here are case-sensitive |
-| entry     | text    | List of entry fields to be captured                                                                                                      |
+| token     | text    | Bot token. **Required**                                                                                                                  |         |
+| only_new  | boolean | Only new messages are returned (Default: `yes`)                                                                                          |         |
+| whitelist | text    | List of allowed type. Can be `username`, `group` or `fullname`. See config example for details. **Note:** Values here are case-sensitive |         |
+| entry     | text    | List of entry fields to be captured                                                                                                      |         |
 
 ## Config
 

@@ -2,7 +2,7 @@
 
 ## Configuration for downloading MMA events
 
-### Below is a sample config.yml file which does the following:
+Below is a sample config.yml file which does the following:
 
 - downloads MMA events from Demonoid RSS feed.
   - Bellator MMA
@@ -18,7 +18,7 @@
 - uses deluge as the client to download torrents.
 - only downloads files in 720p resolution.
 
-### The following changes can be made:
+The following changes can be made:
 
 - replace everything below beginning with `QQQ` with your relevant information.
 - if using a different download client, replace all lines indented under `deluge` with corresponding lines for a different [supported download client](/plugins/index.md#output).

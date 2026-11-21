@@ -25,11 +25,4 @@ btn:
 
 ### Origins
 
-Plugin can be configured to filter the search based on "origin":
-
-    'None'
-    'Scene'
-    'P2P'
-    'User'
-    'Mixed'
-    'Internal'
+This plugin can be configured to filter the search based on "origin": `None`, `Scene`, `P2P`, `User`, `Mixed` and `Internal`.

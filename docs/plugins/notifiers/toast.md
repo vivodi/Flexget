@@ -17,6 +17,7 @@ Either:
 | timeout | numeric | Number of seconds to display notification | `4`     |
 
 **Examples:**
+
 :::{warning}
 Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::

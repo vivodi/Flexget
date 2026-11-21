@@ -4,7 +4,7 @@ This is my current flexget configuration. I think mine is a little different tha
 
 Also, I haven't seen anyone else use both torrent files and magnet links. Below is a technique that will download the torrent file if available or create a file containing the magnet link for future parsing.
 
-*** Update ***
+_**Update**_
 
 Added section to download comic book series. Still torn between using series or just downloading everything or using a regexp to match titles. The series plugin works pretty good so far for this purpose.
 

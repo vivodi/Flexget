@@ -1,4 +1,4 @@
-## Step by Step Configuration Tutorial
+# Step by Step Configuration Tutorial
 
 The configuration is a hierarchy constructed of various components. The main component of any config are the feeds, so we will start there. (Do not confuse this with an RSS feed. A 'feed' in FlexGet is more akin to a 'task', and may be renamed as such in the future.)
 
@@ -99,4 +99,4 @@ feeds:
 
 Congratulations, we now have a fully functioning config file. You can continue to add more feeds to your config file to complete different tasks, or customize this one further. Remember to consult the [plugins](/plugins/index) wiki page to choose your plugins, and read the individual page for each plugin to figure out how to configure that specific plugin.
 
-**Now just sit back, and let FlexGet do the work for you! **
+**Now just sit back, and let FlexGet do the work for you!**

@@ -54,7 +54,7 @@ Authorization: Token <TOKEN>
 
 You can view the API token using the following CLI commands
 
-View existing token: `flexget web showtoken`  
+View existing token: `flexget web showtoken`\
 Regenerate token: `flexget web gentoken`
 
 To use the API, the user must be authenticated via a site cookie or attach the Token to each request.
@@ -70,7 +70,7 @@ curl -X POST --header "Content-Type: application/json" --header "Accept: applica
 
 ## API Versions
 
-The API version is returned via the `API-Version` header in all request.  
+The API version is returned via the `API-Version` header in all request.\
 At this time there is only 1 API version provided, but that is subject to change it the future
 
 ## ETags

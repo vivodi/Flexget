@@ -1,6 +1,6 @@
 # Quickstart
 
-The idea is to enable a quicker way for new users to create a rudimentry config via an interactive prompt.  
+The idea is to enable a quicker way for new users to create a rudimentry config via an interactive prompt.\
 By asking the user for a few basic questions, we can build a task (or maybe more?) that will suffice as an entry level to flexget.
 
 ## Design

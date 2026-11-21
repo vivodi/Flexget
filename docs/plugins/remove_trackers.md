@@ -9,5 +9,5 @@ remove_trackers:
   - moviex
 ```
 
-This will remove all trackers that contain text moviex in their url.  
+This will remove all trackers that contain text moviex in their url.\
 TIP: You can use global <plugin:template> in configuration to make this enabled on all tasks.

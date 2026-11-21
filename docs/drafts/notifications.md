@@ -1,10 +1,10 @@
 # Notification plugins group/Notify plugin
 
-### Problem description
+## Problem description
 
 We currently have notifications plugins but they are limited to being a part of the `output` phase, which only outputs accepted entries. Having a way to get notified about other events, such as crashes, failed entries, errors and such would be highly beneficial.
 
-### Proposed solution
+## Proposed solution
 
 - ~~Create a `notification` phase~~. No need for that on second though, `exit` phase should be enough.
 - Modify current notifications plugins (like `telegram`, `pushbullet`, `email` and etc.) to support ~~that phase~~ a standard method signature. They will need the ability to be able to receive relevant event rather than just iterating over `task.accepted` as the currently do.
@@ -31,6 +31,6 @@ tasks:
         - internal # A new internal plugin that would be accessible via API/CLI/output to log (???)
 ```
 
-### Potential issues
+## Potential issues
 
 - Many hooked events can cause notification flooding, we need an internal way to take care of that and make it configurable

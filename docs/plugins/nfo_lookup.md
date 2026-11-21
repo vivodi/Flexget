@@ -18,8 +18,7 @@ Config:
 nfo_lookup: yes
 ```
 
-Example of a full task
-----------------------
+## Example of a full task
 
 Given a folder where each movie is in a subfolder, the task bellow will read all movies and generate an HTML file.
 

@@ -324,21 +324,25 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 ## **2.9.0** -- 2017.01.10
 
-### Notifications:
+### Notifications
 
 - [Notification system](/plugins/index.md#notifier-services-output) has been changed once more. Hopefully we worked most of the kinks out of the new system with this one.
 
-* Backwards compatibility with old system has been taken out; it wasn't working quite properly anyway. You cannot use the individual notifiers at task level anymore. You must use the <plugin:notify> plugin, which is also where message content is now configured.
-* `notify_task`, `notify_entries`, `notify_abort`:
+- Backwards compatibility with old system has been taken out; it wasn't working quite properly anyway. You cannot use the individual notifiers at task level anymore. You must use the <plugin:notify> plugin, which is also where message content is now configured.
+
+- `notify_task`, `notify_entries`, `notify_abort`:
   - plugins removed and combined back into <plugin:notify> plugin, with subkeys `task`, `entries`, and `abort` subkeys
-* `to` option:
+
+- `to` option:
   - previously when specifying how a notification should be sent it went under the `to` key. This has been renamed to `via`.
-* `file_template`:
+
+- `file_template`:
   - option has been renamed to `template`
-* `notify_osd`:
+
+- `notify_osd`:
   - notifier renamed to <plugin:toast> (and preliminary Windows support added)
 
-* If you use any of the following plugins, you will most likely have to update your config. See their individual wiki pages for the new config format, as well as the <plugin:notify> plugin.
+- If you use any of the following plugins, you will most likely have to update your config. See their individual wiki pages for the new config format, as well as the <plugin:notify> plugin.
 
   - <plugin:email>
   - <plugin:join>
@@ -354,7 +358,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
   - <plugin:telegram>
   - <plugin:xmpp>
 
-* Examples of new notifier config:
+- Examples of new notifier config:
 
   ```yaml
   # Similar to old email config, one message per task run (when there are results)
@@ -376,10 +380,12 @@ In addition, single mode will now ignore existing subtitles if the languages do 
             opts: here
   ```
 
-### `secrets`:
+### `secrets`
 
 - renamed to <plugin:variables> to reflect the more general usage pattern it has gotten.
+
 - The formatting for replacing variables has also been changed so as to not conflict with other jinja in the config file. Example change needed:
+
   ```yaml
   # Before
   secrets: mysecrets.yml
@@ -392,13 +398,15 @@ In addition, single mode will now ignore existing subtitles if the languages do 
     a:
       rss: '{? myrss ?}'
   ```
+
   If you use notepad++ or another editor capable of doing search and replace with regular expressions, the following may be sufficient (note: only tested in notepad++):
+
   ```text
   find: \{\{\s?secrets\.(.*?)\s?\}\}
   replace: \{\? \1 \?\}
   ```
 
-### <plugin:if>:
+### <plugin:if>
 
 - changed to use [jinja expressions](http://jinja.pocoo.org/docs/2.9/templates/#expressions) rather than raw python ones. As the syntax is very similar, most if statements should continue to work correctly.
 - If notable changes end up being needed, feel free to come discuss in [chat](/guide/support) and/or update this space with instructions for others.
@@ -449,6 +457,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
   - field changed to a Date instead of DateTime ([#1260](https://github.com/Flexget/Flexget/issues/1260))
 - Web-UI/API:
   - Major API refactor. Enabling Web-UI/API config changed:
+
     ```yaml
     web_server:
       bind: 0.0.0.0 # IP V4
@@ -457,16 +466,21 @@ In addition, single mode will now ignore existing subtitles if the languages do 
       ssl_private_key: '/etc/ssl/private/myKey.key' # Path to private key file
       web_ui: yes # Web-UI can optionally be disabeled, only API will run
     ```
+
     Or:
+
     ```yaml
     web_server: yes
     ```
+
     That will enable the API and Web-UI on 0.0.0.0 with the port 5050 by default.
     You can also set a different port using:
+
     ```yaml
     web_server: 8080
     ```
-    API is now always enabled when running the web server, UI is optional (enabled by default).  
+
+    API is now always enabled when running the web server, UI is optional (enabled by default).
     See [Web-UI](/guide/web-ui/index) and [API](/guide/api) pages for more detail.
 
 ## **2.3.0** -- 2016.08.17

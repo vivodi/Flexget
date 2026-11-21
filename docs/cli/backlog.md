@@ -7,9 +7,9 @@ View or clear entries from the <plugin:backlog> plugin.
 | Argument | Option                                                                          | Description                                                          |
 | -------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | `list`   |                                                                                 | Show items in backlog                                                |
-|          | _positional:_                                                                   |
+|          | _positional:_                                                                   |                                                                      |
 |          | `<task_name>`                                                                   | Limit to items from specified `<task_name>`                          |
-|          | _optional:_                                                                     |
+|          | _optional:_                                                                     |                                                                      |
 |          | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                            |
 |          | [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
 | `clear`  |                                                                                 | Clear all items in backlog                                           |

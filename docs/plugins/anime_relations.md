@@ -42,7 +42,7 @@ mock:
 accept_all: true
 ```
 
-### Result:
+### Result
 
 ```text
 ─── Accepted ───────────────────────────────────────────────────────────────────────
@@ -66,7 +66,7 @@ tvdb_offset                : None
 tvdb_season                : 2
 ```
 
-#### Additional Information:
+#### Additional Information
 
 - The relations are based on AniDB
 - The plugin gets the information from [Fribb/anime-lists](https://github.com/Fribb/anime-lists) and [Anime-Lists/anime-lists](https://github.com/Anime-Lists/anime-lists)

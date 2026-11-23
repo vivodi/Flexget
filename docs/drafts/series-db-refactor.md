@@ -4,7 +4,7 @@ The idea is to adapt series plugin so that followed series (and all settings for
 
 ## Stuff
 
-- Replace (upgrade) internal series plugin [Series model](https://github.com/Flexget/Flexget/blob/develop/flexget/plugins/filter/series.py#L262) to include all the settings fields, similar to model in PR:1228, also have a default list, and named lists of series.
+- Replace (upgrade) internal series plugin [Series model](https://github.com/Flexget/Flexget/blob/9beccc2fc78e66e82c298c4ef3fc92890554e689/flexget/plugins/filter/series.py#L262) to include all the settings fields, similar to model in PR:1228, also have a default list, and named lists of series.
 
 - Have a new configuration for the series filter plugin, which allows specifying one of the db series lists, rather than listing series directly in the config file.
 

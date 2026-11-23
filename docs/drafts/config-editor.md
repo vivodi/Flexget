@@ -2,7 +2,7 @@
 
 We are hoping to get a web developer to help out with a new config editor for the webui, thought I'd sketch out some ideas on how I think it could work.
 
-The general idea is that we now have [JSON schemas](http://json-schema.org/) describing the whole config, including which options each plugin takes. ([example plugin schema](https://github.com/Flexget/Flexget/blob/master/flexget/plugins/filter/regexp.py#L41)) We can use [jsonary](http://jsonary.com/) to render the config (in json format) with custom html/css based on these schemas. Jsonary already does much of what is described below, we just need to configure it for a couple different views. I have a really rudimentary integration with jsonary to view the config started [here](https://github.com/Flexget/Flexget/blob/master/flexget/ui/plugins/configure/templates/edit_jsonary.html).
+The general idea is that we now have [JSON schemas](http://json-schema.org/) describing the whole config, including which options each plugin takes. ([example plugin schema](https://github.com/Flexget/Flexget/blob/9e9fb9648ea775b174af3525e4e1344aa7c38d2f/flexget/plugins/filter/regexp.py#L41)) We can use [jsonary](http://jsonary.com/) to render the config (in json format) with custom html/css based on these schemas. Jsonary already does much of what is described below, we just need to configure it for a couple different views. I have a really rudimentary integration with jsonary to view the config started [here](https://github.com/Flexget/Flexget/blob/master/flexget/ui/plugins/configure/templates/edit_jsonary.html).
 
 ## Config Overview
 

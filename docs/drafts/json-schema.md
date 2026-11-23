@@ -67,7 +67,7 @@ Started implementing this [here](https://github.com/Flexget/Flexget/tree/jsonsch
 
 - I removed the {"$ref": "/schema/plugins?context=input"} style refs for the moment in favor calling a function directly to create that schema.
   This is an issue because when plugins are registered, the list of plugins is incomplete, so the generated schema is incomplete.
-  I'm thinking we add that back in by allowing functions to be passed to [register_schema](https://github.com/Flexget/Flexget/blob/jsonschema/flexget/config_schema.py#L13) which will be evaluated by [resolve_local](https://github.com/Flexget/Flexget/blob/jsonschema/flexget/config_schema.py#L17) when accessed. EDIT: Did this [here](https://github.com/Flexget/Flexget/commit/1d764c1d997457a34414871f9a3b8ca53ef29de8)
+  I'm thinking we add that back in by allowing functions to be passed to [register_schema](https://github.com/Flexget/Flexget/blob/af68b5118d0ada2b4bf6cf95571d1ffe4d68686f/flexget/config_schema.py#L13) which will be evaluated by [resolve_local](https://github.com/Flexget/Flexget/blob/af68b5118d0ada2b4bf6cf95571d1ffe4d68686f/flexget/config_schema.py#L17) when accessed. EDIT: Did this [here](https://github.com/Flexget/Flexget/commit/1d764c1d997457a34414871f9a3b8ca53ef29de8)
 - Validating dict keys.
   There are a couple spots where we validate dict keys. (regexp plugin allows only valid regexps as keys, if plugin makes sure keys don't contain some words)
   Json schema only has methods to do this with regex. This will work for some of our current uses (if plugin) but not others (regexp). There are a few options:

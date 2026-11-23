@@ -238,6 +238,39 @@ def merge_and_sort_plugintables(app, doctree):
             node.parent.remove(node)
 
 
+def clean_plugin_refs_in_titles(app, doctree):
+    """
+    Runs at priority 100 (before Sphinx's TocTreeCollector at priority 500).
+    Strips the `plugin:` prefix from `<plugin:xxx>` and `[](plugin:xxx)` inside
+    section titles so that local/global TOC entries display `xxx` instead of `plugin:xxx`.
+    """
+    for title in doctree.findall(nodes.title):
+        for node in title.findall(nodes.reference):
+            refuri = node.get('refuri', '')
+            if not refuri.lower().startswith(REF_PREFIX):
+                continue
+
+            raw_spec = refuri[len(REF_PREFIX):].strip()
+            display_text = raw_spec.split('#', 1)[0].strip() or raw_spec
+            current_text = node.astext().strip()
+
+            if not current_text or current_text.lower() == refuri.lower():
+                node.clear()
+                node += nodes.literal(display_text, display_text)
+                node['plugintable_auto_title'] = True
+
+        for node in title.findall(addnodes.pending_xref):
+            target = node.get('reftarget', '')
+            if not target.lower().startswith(REF_PREFIX):
+                continue
+
+            if not node.get('refexplicit'):
+                raw_spec = target[len(REF_PREFIX):].strip()
+                display_text = raw_spec.split('#', 1)[0].strip() or raw_spec
+                node.clear()
+                node += nodes.literal(display_text, display_text)
+
+
 def merge_plugintable_plugin_refs(app, env, docnames, other):
     if hasattr(other, 'plugintable_plugin_refs'):
         if not hasattr(env, 'plugintable_plugin_refs'):
@@ -401,7 +434,11 @@ class PluginReferenceTransform(SphinxPostTransform):
             node['internal'] = True
 
             current_text = node.astext().strip()
-            if not current_text or current_text.lower() == refuri.lower():
+            if (
+                not current_text
+                or current_text.lower() == refuri.lower()
+                or node.get('plugintable_auto_title')
+            ):
                 node.clear()
                 node += nodes.literal(default_title, default_title)
 
@@ -433,6 +470,7 @@ TocTree.resolve = _patched_toctree_resolve
 def setup(app):
     app.add_directive('plugintable', PluginTableDirective)
     app.connect('doctree-read', merge_and_sort_plugintables, priority=100)
+    app.connect('doctree-read', clean_plugin_refs_in_titles, priority=100)
     app.connect('env-merge-info', merge_plugintable_plugin_refs)
     app.add_post_transform(PluginReferenceTransform)
-    return {'version': '3.7', 'parallel_read_safe': True}
+    return {'version': '3.8', 'parallel_read_safe': True}

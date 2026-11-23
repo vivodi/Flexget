@@ -180,7 +180,7 @@ Check out [this page](still-confused-yaml) if you are still confused about YAML 
 
 - Plugin order doesn't matter. You can list them in any order you like. The most logical order would be `inputs` > `filters` > `outputs`.
 - Task order doesn't matter. Tasks are executed in a seemingly random order. Use the <plugin:priority> plugin to prioritize tasks when necessary.
-- With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as <plugin:sequence> plugin and <plugin:inputs> plugin can be used to overcome this when neccessary.
+- With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as <plugin:sequence> plugin and <plugin:inputs> plugin can be used to overcome this when necessary.
 
 ## Tips
 

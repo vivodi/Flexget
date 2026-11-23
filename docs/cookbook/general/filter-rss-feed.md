@@ -22,7 +22,7 @@ templates:
 tasks:
   book-tv:
     priority: 1
-    # Set your download location and label acording to downloader plugin
+    # Set your download location and label according to downloader plugin
     set:
       movedone: 'D:\TV\{{ series_name }}'
       label: 'TV'
@@ -35,7 +35,7 @@ tasks:
 
   book-movie:
     priority: 2
-    # Set your download location and label acording to downloader plugin
+    # Set your download location and label according to downloader plugin
     set:
       main_file_only: yes
       keep_subs: yes
@@ -46,7 +46,7 @@ tasks:
     imdb_lookup: yes
     require_field:
       - imdb_name
-    # For IMDB lookup issues failuers
+    # For IMDB lookup issues failures
     if:
       - imdb_name == None: reject
     template: book
@@ -58,11 +58,11 @@ tasks:
     tvmaze_lookup: yes
     if:
       - has_field('imdb_name'):
-          # For IMDB lookup issues failuers
+          # For IMDB lookup issues failures
           if:
             - imdb_name != None: reject
       - has_field('tvmaze_series_name'): reject
-    # Set your download location and label acording to downloader plugin
+    # Set your download location and label according to downloader plugin
     set:
       movedone: 'D:\Other'
       label: 'Bookmarks'

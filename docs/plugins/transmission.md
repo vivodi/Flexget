@@ -132,9 +132,9 @@ templates:
     exists_series:
       - /mnt/storage/Series/{{ tvdb_series_name }}
     series:
-      - serie 1
-      - serie 2
-      - serie 3
+      - series 1
+      - series 2
+      - series 3
     set:
       path: /mnt/storage/Series/{{ tvdb_series_name }}
       main_file_only: yes

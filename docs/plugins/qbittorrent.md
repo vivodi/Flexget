@@ -29,7 +29,7 @@ qbittorrent: yes
 | username                    | qBittorrent username that was set in the WebUI options. Can be omitted if _Bypass authentication for localhost_ is checked                         |
 | password                    | qBittorrent password that was set in the WebUI options. Can be omitted if _Bypass authentication for localhost_ is checked                         |
 | use_ssl                     | Connect to the provided hostname using https (default _False_)                                                                                     |
-| verify_cert                 | Enable or disable SSL certficate verification (default _True_)                                                                                     |
+| verify_cert                 | Enable or disable SSL certificate verification (default _True_)                                                                                     |
 | path                        | The download location                                                                                                                              |
 | incomplete_path             | The temporary download location for incomplete downloads                                                                                           |
 | label                       | Assigns corresponding qBittorrent label/category                                                                                                   |
@@ -40,7 +40,7 @@ qbittorrent: yes
 | skip_check                  | Skip initial hash check (default: _False_)                                                                                                         |
 | ratio_limit                 | Set torrent ratio limit. Unit is a float. Default is -2 if unspecified (server-side). -2 means the global limit should be used, -1 means no limit. |
 | seeding_time_limit          | Set torrent seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side).                                         |
-| inactive_seeding_time_limit | Set innactive seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side).                                       |
+| inactive_seeding_time_limit | Set inactive seeding time limit. Specify as a time delta (see examples). Default is no limit (server-side).                                       |
 
 ### Examples
 

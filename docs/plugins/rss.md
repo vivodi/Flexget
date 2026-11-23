@@ -151,7 +151,7 @@ rss:
 
 ### Fix bad-formed XML
 
-Sometimes feeds have non-escaped `&` in them. In correct XML every `&` whould be written as `&amp;` or inside `<![CDATA[]]>` block. If this problem is your case and maintainer of feed can't or don't want to fix it you can use `escape` option, that will try hard to fix unescaped `&`s in XML.
+Sometimes feeds have non-escaped `&` in them. In correct XML every `&` should be written as `&amp;` or inside `<![CDATA[]]>` block. If this problem is your case and maintainer of feed can't or don't want to fix it you can use `escape` option, that will try hard to fix unescaped `&`s in XML.
 
 This option is turned off by default because it's potentially CPU and memory intensive, also it makes process a bit slower.
 

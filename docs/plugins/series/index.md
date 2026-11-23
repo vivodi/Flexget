@@ -35,7 +35,7 @@ So if we get same episode twice:
 - Some.Series.S2E10.720p.x264-FlexGet
 - Some.Series.S2E10.HR.x264-FooBar
 
-Only one of them is downloaded, with default configuration the first entry matching quality requirements is chosen. In this example we have no spesific requirements. To get the best quality within current execution you can sort qualities with <plugin:sort_by> plugin.
+Only one of them is downloaded, with default configuration the first entry matching quality requirements is chosen. In this example we have no specific requirements. To get the best quality within current execution you can sort qualities with <plugin:sort_by> plugin.
 
 ```yaml
 sort_by:
@@ -43,7 +43,7 @@ sort_by:
   reverse: yes
 ```
 
-However there are much better options avaialble in the plugin. For example specifying desired [quality](quality.md) or [timeframe](timeframe.md) to wait for one.
+However there are much better options available in the plugin. For example specifying desired [quality](quality.md) or [timeframe](timeframe.md) to wait for one.
 
 ## Settings
 

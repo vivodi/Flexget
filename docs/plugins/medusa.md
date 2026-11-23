@@ -16,7 +16,7 @@ Currently the following settings are required:
 
 | Option             | Description                                                                         |
 | ------------------ | ----------------------------------------------------------------------------------- |
-| **port**           | This is the port used by your medusa installation (8081 by deafult)                 |
+| **port**           | This is the port used by your medusa installation (8081 by default)                 |
 | **include_ended**  | Decides whether to retrieve ended shows. Default is `yes`.                          |
 | **only_monitored** | Retrieves only shows that are not marked as 'Paused' in sickbeard. Default is `no`. |
 

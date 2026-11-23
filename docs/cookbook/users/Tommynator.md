@@ -4,7 +4,7 @@ This is my complete config.yml file. I will try to keep this up to date as much 
 My flexget version is 1.2.351
 
 This config downloads all movies from my trakt watchlist, all new episodes from my trakt Following list, and sorts the series (movie sorting to be done) in the correct folder by season.
-As soon as a movie or serie starts downloading I get a pushbullet notification, once a serie has been moved to the correct place, I also get a notification.
+As soon as a movie or series starts downloading I get a pushbullet notification, once a series has been moved to the correct place, I also get a notification.
 
 The RemoveEndedShows task is broken since end of June, since trakt_lookup uses old trakt api v1, which was closed on June 30th.
 
@@ -200,8 +200,8 @@ tasks:
       list: EndedShows
     pushbullet:
       apikey: '{{ secrets.pushbullet.APIkey }}'
-      title: "Serie moved"
-      body: "Serie {{ trakt_series_name }} was moved to EndedShows list because show status was {{ trakt_series_status }}"
+      title: "Series moved"
+      body: "Series {{ trakt_series_name }} was moved to EndedShows list because show status was {{ trakt_series_status }}"
     trakt_remove:
       username: '{{ secrets.trakt.username }}'
       password: '{{ secrets.trakt.password }}'
@@ -228,7 +228,7 @@ tasks:
       clean_source: 50
     pushbullet:
       apikey: '{{ secrets.pushbullet.APIkey }}'
-      title: "Serie Sorted"
+      title: "Series Sorted"
       body: "{{ tvdb_series_name }} - S{{ series_season|pad(2)}}E{{ series_episode|pad(2) }} was completed and moved into the correct folder."
 schedules:
   - tasks: [MovieQueue, MoviesSearch1080pandhdtv, MoviesSearch720pandhdtv, MoviesSearch720p, MoviesSearchhdtv, MoviesSearchOther]

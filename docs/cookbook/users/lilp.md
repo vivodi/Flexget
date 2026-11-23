@@ -6,7 +6,7 @@ Exemple de fichier de configuration pour le téléchargement des séries en VOST
 -Une partie Série Animation qui récupère les séries en VOSTFR à partir du dernier épisode en date.
 -Une partie Films qui récupère la liste de notre Watchlist depuis IMDB puis fait une recherche en VOSTFR, 1080 ou 720.
 
-Chaque partie à son renommage de fichiers de la forme (NomSerie - SXXEXX - Qualité).
+Chaque partie a son renommage de fichiers de la forme (NomSerie - SXXEXX - Qualité).
 Chaque partie déplace les fichiers terminés dans un dossier de la forme (VotreChemin/NomSerie/SXX/).
 La partie film, déplace le fichiers téléchargé dans un dossier personnalisé.
 
@@ -110,7 +110,7 @@ templates:
         - x265
         - h265
 
-  # DL des serie animes en VF et en HD
+  # DL des series animes en VF et en HD
 
   tv-my_shows_fr_anime:
     template:

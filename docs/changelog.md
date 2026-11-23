@@ -2304,7 +2304,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 - skip all test_decompress tests if rarfile module missing
 - Telegram notify - fix distutils deprecation warning
-- replace use of distutils with pacakge to remove deprecation warning
+- replace use of distutils with package to remove deprecation warning
 - medusa - use correct header for bearer token
 - medusa - use correct header for bearer token
 
@@ -2454,8 +2454,8 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Fixed
 
-- anilist: fix crash when yuna.moe is unreacheable
-- anilist: fix crash when yuna.moe is unreacheable
+- anilist: fix crash when yuna.moe is unreachable
+- anilist: fix crash when yuna.moe is unreachable
 - scheduler: Ensure schedules running '*' tasks actually work. fix [#3369](https://github.com/Flexget/Flexget/issues/3369)
 
 ### Changed
@@ -4079,7 +4079,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Fixed
 
-- qBittorrent API adresses
+- qBittorrent API addresses
 
 ## 3.0.15 (2019-12-11)
 
@@ -4732,7 +4732,7 @@ This changelog can be updated manually, but is also automatically updated based 
 ## 2.20.0 (2019-02-11)
 
 [all commits](https://github.com/Flexget/Flexget/compare/2.19.6...2.20.0)
-deluge and transmission plugins have both been given the ability to control (remove/pause/resume) torrents already loaded in the client. clean_transmission is now deperecated in favor of these features. See [this](/cookbook/clean-transmission) recipe.
+deluge and transmission plugins have both been given the ability to control (remove/pause/resume) torrents already loaded in the client. clean_transmission is now deprecated in favor of these features. See [this](/cookbook/clean-transmission) recipe.
 
 Many deluge/transmission option names were also tweaked. See [UpgradeActions](/guide/upgrading/upgrade-actions)
 
@@ -5610,7 +5610,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Fixed
 
 - aria2: fixed crash when connection fails due to socket error
-- Update cache control in API to better handle dynamic content in the browser. Cache-control: 0 means the brwoser will check if the etag is different, if so, download new copy else use browser cache.
+- Update cache control in API to better handle dynamic content in the browser. Cache-control: 0 means the browser will check if the etag is different, if so, download new copy else use browser cache.
 
 ### Changed
 
@@ -6123,7 +6123,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Added
 
 - added passthepopcorn plugin
-- added a search plugin for AHD
+- added a search plugin for AwesomeHD
 
 ### Fixed
 
@@ -6820,7 +6820,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- filelist: now properly attemps to grab the full title of search results
+- filelist: now properly attempts to grab the full title of search results
 - irc: fixed compatibility with py3 (urllib)
 
 ## 2.10.7 (2017-02-25)
@@ -8473,7 +8473,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- Requrie a version of Beautifulsoup4 that can handle different html5lib versions. fix [#1309](https://github.com/Flexget/Flexget/issues/1309)
+- Require a version of Beautifulsoup4 that can handle different html5lib versions. fix [#1309](https://github.com/Flexget/Flexget/issues/1309)
 
 ## 2.2.4 (2016-08-01)
 
@@ -8536,7 +8536,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Fixed
 
-- Make tail plugin work consistenly with unicode on py2/3. fix [#1269](https://github.com/Flexget/Flexget/issues/1269)
+- Make tail plugin work consistently with unicode on py2/3. fix [#1269](https://github.com/Flexget/Flexget/issues/1269)
 - telegram - Changed plugin to be an output plugin and not an exit plugin
 - database API - Fixed return object to be a list
 

@@ -16,7 +16,7 @@ The following settings are optional:
 
 | Option             | Description                                                                                                             |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| **port**           | This is the port used by your sickbeard installation (8081 by deafult). Use if your Sickbeard port is different than 80 |
+| **port**           | This is the port used by your sickbeard installation (8081 by default). Use if your Sickbeard port is different than 80 |
 | **include_ended**  | Decides whether to retrieve ended shows. Default is True                                                                |
 | **only_monitored** | Retrieves only shows that are not marked as 'Paused' in sickbeard. Default is False                                     |
 | **include_data**   | Will return the show quality profile. Default is false                                                                  |

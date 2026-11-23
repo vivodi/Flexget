@@ -38,7 +38,7 @@ make_rss:
   items: 10
 ```
 
-Generate RSS that will containg last two days and no more than 10 items.
+Generate RSS that will contain last two days and no more than 10 items.
 
 ### Example 2
 

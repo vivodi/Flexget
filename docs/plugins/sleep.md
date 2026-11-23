@@ -2,7 +2,7 @@
 
 Sleep during the specified task execution phase.
 
-(Setting limits on how often reqeusts can be sent to a particular domain should be with the <plugin:domain_delay> plugin.)
+(Setting limits on how often requests can be sent to a particular domain should be with the <plugin:domain_delay> plugin.)
 
 ## Phase Order
 

@@ -128,7 +128,7 @@ hdtv
 
 ## Series Plugin Changes
 
-The `min_quality` and `max_qaulity` options have been removed. These are replaced by the normal `quality` option, as it now supports ranges directly. The other major change is to the `timeframe` feature. Instead of defining your desired quality with the `quality` option, you define it in the new option `enough`. Your `quality` setting will continue to be respected, even after the timeframe has expired.
+The `min_quality` and `max_quality` options have been removed. These are replaced by the normal `quality` option, as it now supports ranges directly. The other major change is to the `timeframe` feature. Instead of defining your desired quality with the `quality` option, you define it in the new option `enough`. Your `quality` setting will continue to be respected, even after the timeframe has expired.
 
 Here is an example config change that would be required.
 Old way:

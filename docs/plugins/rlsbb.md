@@ -10,7 +10,7 @@ If more than one valid link is found, the plugin puts them as an array into the 
 
 ### filehosters_re
 
-You can filter links to which filehosters should be grabbed by adding regular expressions to the `filehosters_re` configuration parameter. You can also filter for certain qualities in this configuration paramter.
+You can filter links to which filehosters should be grabbed by adding regular expressions to the `filehosters_re` configuration parameter. You can also filter for certain qualities in this configuration parameter.
 
 **Example:**
 

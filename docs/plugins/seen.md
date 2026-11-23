@@ -24,7 +24,7 @@ seen:
     - any other field name
 ```
 
-You can use any field you want to filter, as long as at least one field is supplied. This feature was built in order to succesfully accept entries that have different urls but share the same `original_url`. Can be used as such:
+You can use any field you want to filter, as long as at least one field is supplied. This feature was built in order to successfully accept entries that have different urls but share the same `original_url`. Can be used as such:
 
 ```yaml
 seen:

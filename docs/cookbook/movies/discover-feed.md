@@ -1,4 +1,4 @@
-# Dowload movies using movie_list and discover
+# Download movies using movie_list and discover
 
 This recipe aims to allow adding of movies as simple as adding a movie to your trakt.tv watchlist.
 

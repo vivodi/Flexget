@@ -52,7 +52,7 @@ Clicking on the commands will take you to a page with more information about it.
 | [`history`](history.md)          | View the history of entries that FlexGet has accepted                                             |
 | [`inject`](inject.md)            | Inject an entry from the CLI into tasks                                                           |
 | [`irc`](irc.md)                  | View and manage <plugin:irc> connections                                                          |
-| [`jinja-filters`](jinja-filters) | View avaialble [Jinja](/guide/jinja) filters                                                      |
+| [`jinja-filters`](jinja-filters) | View available [Jinja](/guide/jinja) filters                                                      |
 | [`movie-list`](movie-list)       | View and manage [movie lists](plugin:movie_list)                                                  |
 | [`pending`](pending)             | View and manage entries [pending approval](plugin:pending_approval)                               |
 | [`pending-list`](pending-list)   | View and manage [pending lists](plugin:pending_list)                                              |
@@ -63,7 +63,7 @@ Clicking on the commands will take you to a page with more information about it.
 | [`series`](series.md)            | View and manipulate the <plugin:series> plugin database                                           |
 | [`service`](service)             | Install a Windows service which runs the FlexGet daemon                                           |
 | [`status`](status.md)            | View task health status                                                                           |
-| [`templates`](templates.md)      | View file templates to be used with [notifer](/plugins/index.md#notifier-services-output) plugins |
+| [`templates`](templates.md)      | View file templates to be used with [notifier](/plugins/index.md#notifier-services-output) plugins |
 | [`trakt`](trakt.md)              | View and manage [Trakt authentication](/guide/trakt.md/#trakt-authentication)                     |
 | [`web`](web.md)                  | Manage [web server](/guide/web-ui/index) settings                                                 |
 

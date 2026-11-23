@@ -17,7 +17,7 @@ Currently the following settings are supported:
 | **types**       | What to return, `movies`, `series`, `season`, `episode`                                                                                                                                                                                                             |
 | **watched**     | Watched status `yes` or `no`                                                                                                                                                                                                                                        |
 | **favorite**    | Favorite status `yes` or `no`                                                                                                                                                                                                                                       |
-| **sort**        | Sort by `comunity_rating`, `critic_rating`, `date_created`, `date_played`, `play_count`, `premiere_date`, `production_year`, `sort_name`, `random`, `revenue`, `runtime`. Can also specify the order type in `field` and the `order` as `ascending` or `descending` |
+| **sort**        | Sort by `community_rating`, `critic_rating`, `date_created`, `date_played`, `play_count`, `premiere_date`, `production_year`, `sort_name`, `random`, `revenue`, `runtime`. Can also specify the order type in `field` and the `order` as `ascending` or `descending` |
 
 ## Config format
 
@@ -33,7 +33,7 @@ emby_list:
     [watched]: <yes|no>
     [favorite] <yes|no>
     [sort]:
-      field: <comunity_rating|comunity_rating|critic_rating|date_created|date_played|play_count|premiere_date|production_year|sort_name|random|revenue>
+      field: <community_rating|community_rating|critic_rating|date_created|date_played|play_count|premiere_date|production_year|sort_name|random|revenue>
       [order]: <ascending|descending>
 ```
 

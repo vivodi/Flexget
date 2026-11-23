@@ -17,7 +17,7 @@ The if plugin allows evaluating [jinja expressions](http://jinja.pocoo.org/docs/
 
 There are several other functions and objects available added by FlexGet. Some of them were used before the switch to jinja and have native jinja equivalents that can be switched to:
 
-| Object                    | Decscription                                                                                                           | Jinja equivalent          |
+| Object                    | Description                                                                                                           | Jinja equivalent          |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------- |
 | has_field(`<field_name>`) | Returns true if the entry has the field field_name.                                                                    | `<field_name> is defined` |
 | len(`<iterable>`)         | Returns the length of the iterable                                                                                     | `<iterable>\|length`      |

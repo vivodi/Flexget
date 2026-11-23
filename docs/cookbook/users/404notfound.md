@@ -184,7 +184,7 @@ tasks:
     pushover:
       userkey:
         - uiwATa3P8esXjPRqf66A45uYmWJWfF
-      apikey: aqg1jyzhxj5dQbP43xdUwpBAXiBhq5
+      apikey: xxxxxxxxxxxxxxxxxxxxxxxxx
       device: lg-ls720
       title: Snatched {{series_name}}
       message: Episode {{series_id}}

@@ -28,5 +28,5 @@ your_task:
     auto_escape: yes
     on_output:
       for_accepted:
-        - download-npo -o "path/to/directory/{{series_name_plain}}" -f "{serie_titel} - {datum} {aflevering_titel} ({episode_id})" -t {{url}}
+        - download-npo -o "path/to/directory/{{series_name_plain}}" -f "{series_title} - {datum} {aflevering_title} ({episode_id})" -t {{url}}
 ```

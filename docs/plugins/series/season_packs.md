@@ -38,7 +38,7 @@ Let's say you have a show name `Foo` which you have downloaded an episode alread
 `Foo.S01.720p.HDTB-Flexget`.
 
 Setting `season_packs: yes` means "accept season packs for this show as long as no more than **0** episodes have been downloaded for this season". The idea is not to accept a season pack for a season which you have already have started to track induvidual episodes for.\
-An alternate way to acheive the **exact** same behaviour as this is to set the config like this:
+An alternate way to achieve the **exact** same behaviour as this is to set the config like this:
 
 ```yaml
 tasks:
@@ -64,7 +64,7 @@ This will allow downloading up to to 10 episodes per season (in any order) and a
 
 ### Ignoring episode threshold
 
-In case you do not care about setting an episode threshold, and would like to always accept a season pack regardless of how many episdoes were already downloaded for that particular series, use the following option:
+In case you do not care about setting an episode threshold, and would like to always accept a season pack regardless of how many episodes were already downloaded for that particular series, use the following option:
 
 ```yaml
 season_packs: always

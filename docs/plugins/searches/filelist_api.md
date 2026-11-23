@@ -6,11 +6,11 @@ This plugin is part of [search](/plugins/index.md#search) plugin system
 
 This search plugin will get results from [FileList](https://filelist.io).
 
-:::{admonition} Key improvments over the old version
+:::{admonition} Key improvements over the old version
 :class: tip
 
 - Search with imdb_id if available
-- Posibility to search in multiple categories
+- Possibility to search in multiple categories
 - No more scraping, API returns JSON data
   :::
 
@@ -18,7 +18,7 @@ This search plugin will get results from [FileList](https://filelist.io).
 :class: warning
 
 - Currently API doesn't provide a way to sort result. <plugin:sort_by> plugin can be used for this, see example.
-- Acording to API documentation, rate limit is set to 150 request per hour, during developent I have discovered that the rate limit is actually 150 requests per 15min, so there is no rate limit implemented, should we need one we will revisit the topic.
+- According to API documentation, rate limit is set to 150 request per hour, during development I have discovered that the rate limit is actually 150 requests per 15min, so there is no rate limit implemented, should we need one we will revisit the topic.
   :::
 
 ## Configuration
@@ -31,7 +31,7 @@ filelist:
   passkey: xxxxxx
   category: one or more #default all categories, see below complete list.
   internal: yes|no #default no, search only internal torrents .
-  moderated: yes|no #default no, search only moderated torrents -- not exacly sure what this does.
+  moderated: yes|no #default no, search only moderated torrents -- not exactly sure what this does.
   freeleech: yes|no #default no.
   doubleup: yes|no #default no.
 ```

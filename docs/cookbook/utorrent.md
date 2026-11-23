@@ -45,7 +45,7 @@ There is one downside in this method. Utorrent will be brought up every time new
 
 ## Service mode
 
-1. Create new task at Scheduled Tasks with option "Run wheter user is logged on or not"
+1. Create new task at Scheduled Tasks with option "Run whether user is logged on or not"
 2. Add trigger e.g. once every hour
 3. Add action: "c:\path\to\flexget\flexget.exe" and with argument "--cron"
 4. Modify Conditions and Settings anyway you like

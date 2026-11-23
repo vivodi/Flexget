@@ -9,7 +9,7 @@ archives.
 
 This plugin can be enabled with a simple boolean. Alternately, if unrar isn't defined by your system's PATH environment variable, you can specify the path manually using _unrar_tool_.
 
-| Option     | Decscription                                                                                                                             |
+| Option     | Description                                                                                                                             |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | unrar_tool | Specifies the path of the unrar tool. Only necessary if its location is not defined in the operating system's PATH environment variable. |
 

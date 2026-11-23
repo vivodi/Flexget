@@ -10,7 +10,7 @@ Many website allow the generation of rss feeds based on a query. This plugin tak
 
 ## Config Format
 
-All valid <plugin:rss> plugin config options are valid here, just place `{{search_term}}` into the url where the search term should go. This will be replaced with a percent encoded version of the serach term when searched. Jinja is used with this replacement, so you can also use [jinja](/guide/jinja) filters to manipulate the term.
+All valid <plugin:rss> plugin config options are valid here, just place `{{search_term}}` into the url where the search term should go. This will be replaced with a percent encoded version of the search term when searched. Jinja is used with this replacement, so you can also use [jinja](/guide/jinja) filters to manipulate the term.
 
 ### Simple configuration
 

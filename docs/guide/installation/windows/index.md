@@ -20,7 +20,7 @@ Otherwise, install a compatible version of 3.x (see supported versions list abov
 
 The Python installer should put the Python interpreter into your [PATH](http://en.wikipedia.org/wiki/Environment_variable#System_path_variables) environment variable. You can easily test this.
 
-Run this program as an adminstrator: `Start Menu` &rarr; `Accessories` &rarr; `Command Prompt`. At the command prompt, copy and paste this command and press Enter:
+Run this program as an administrator: `Start Menu` &rarr; `Accessories` &rarr; `Command Prompt`. At the command prompt, copy and paste this command and press Enter:
 
 ```doscon
 C:\>python -V

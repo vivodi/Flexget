@@ -53,7 +53,7 @@ templates:
           entry:
             title: ^SUMMARY:(.*) - [0-9](/0-9)+x[0-9](/0-9)+.*$
             url: ^SUMMARY:(.*) - [0-9](/0-9)+x[0-9](/0-9)+.*$
-    # a seperate yml to contain the shows next-episode.net doesn't have
+    # a separate yml to contain the shows next-episode.net doesn't have
     include: series.yml
     exists_series:
       - /media/sdb2/TV
@@ -287,7 +287,7 @@ tasks:
     # it's a feed that scan a dir for torrent, it's like the watch thing of deluge
     # but this is better because flexget process the torrent, and then give it to deluge
     # so the files get the template TV and is processed. Of course i only put tv torrent here.
-    # torrents that flexget didn't catch, or new serie i found and have already some ep out.
+    # torrents that flexget didn't catch, or new series i found and have already some ep out.
     listdir: /media/sdb2/Torrents/AddMovieTorrents
     accept_all: yes
     template: movies2

@@ -67,7 +67,7 @@ web_server:
   port: 8290 # Valid port number
   ssl_certificate: 'fullchain.pem'
   ssl_private_key: 'privkey.pem'
-  web_ui: yes # Web-UI can optionally be disabeled, only API will run
+  web_ui: yes # Web-UI can optionally be disabled, only API will run
 
 tasks:
   mis_series:

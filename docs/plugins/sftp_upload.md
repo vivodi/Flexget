@@ -23,7 +23,7 @@ pysftp depends on the Pycrypto library. If you are using Windows,you may have to
 | private_key      | Path    | Path to the private key (if any) to log into the SSH server                                                                                                                              |
 | private_key_pass | Text    | Password for the private key (if needed)                                                                                                                                                 |
 | to               | Text    | Path to upload the file to; supports Jinja2 templating on the input entry. Fields suchas series_name must be populated prior to input into this plugin using metainfo_series or similar. |
-| delete_origin    | Yes/No  | Indicates wheter to delete the original file after a successful upload.                                                                                                                  |
+| delete_origin    | Yes/No  | Indicates whether to delete the original file after a successful upload.                                                                                                                  |
 
 ## Example
 

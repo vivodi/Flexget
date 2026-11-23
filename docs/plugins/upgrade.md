@@ -10,7 +10,7 @@ Upgrade plugin will continue getting better qualities of an entry (tracked by a 
 | tracking      | If enabled by it's self will track entry but not upgrade.                                                                            |
 | target        | The target quality that should be upgraded to. Upgrades will not continue after target is met.                                       |
 | on_lower      | action to preform. `allow` won't act on the entry (undecided) but allow it to by accepted by other plugins                           |
-| timeframe     | Allow upgrades for the given peroid of time                                                                                          |
+| timeframe     | Allow upgrades for the given period of time                                                                                          |
 | propers       | Allow upgrade of same quality if proper is released                                                                                  |
 
 ## Syntax
@@ -50,7 +50,7 @@ tasks:
 
 Series currently has the concept of upgrade. In the future series will be migrated to leverage this upgrade plugin.
 
-In this example the first task will download epsiodes for existing series on the filesystem. The second task will upgrade any downloaded series.
+In this example the first task will download episodes for existing series on the filesystem. The second task will upgrade any downloaded series.
 
 ```yaml
 tasks:
@@ -71,7 +71,7 @@ tasks:
 
 ### Example with <plugin:timeframe>
 
-In this example the first task will download epsiodes for existing series on the filesystem. It will wait for 720p for 6 hours if not accept what ever quality is available.
+In this example the first task will download episodes for existing series on the filesystem. It will wait for 720p for 6 hours if not accept what ever quality is available.
 
 The second task will upgrade any downloaded series.
 

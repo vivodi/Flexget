@@ -4,7 +4,7 @@ This plugin can be used to send messages about different events during task exec
 
 - **Entries**
 
-  Sends a notification for each accepted entry in a task. (It can alternatively be configred to send messages about rejected or failed entries if desired.)
+  Sends a notification for each accepted entry in a task. (It can alternatively be configured to send messages about rejected or failed entries if desired.)
 
 - **Task**
 

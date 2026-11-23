@@ -95,7 +95,7 @@ tasks:
       - trakt_seen_series
     priority: 10
 
-  #gettign the movies rss
+  #getting the movies rss
   filelistMoviesHD:
     priority: 30
     rss: http://movies.private.tracker
@@ -109,7 +109,7 @@ tasks:
     priority: 50
     torrent_alive: 10
     quality: 1080p
-    #need to add movie_queue to hava a plugin accepting stuff
+    #need to add movie_queue to have a plugin accepting stuff
     movie_queue: yes
     discover:
       what:

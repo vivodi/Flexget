@@ -8,7 +8,7 @@ In case accepted files that are passed to download plugin require basic or diges
 download_auth:
   - [STRING_TO_MATCH_IN_URL]:
       username: USERNAME
-      passsword: PASSWORD
+      password: PASSWORD
       type: basic|digest (default is basic)
 ```
 

@@ -107,7 +107,7 @@ The following request paramateres are used for pagination requests:
 
 Some endpoints support sorting. The following parameters are then relevant:
 
-- `sort_by`: Attribute name to sort by. See different endpoint documenation for options and defaults.
+- `sort_by`: Attribute name to sort by. See different endpoint documentation for options and defaults.
 - `order`: Can be `desc` or `asc`. Default is `desc`.
 
 The `rel` relation can be `next`, `prev` or `last` for each of the links, stating their relation the the returned object. There is no `first` relation since that is always `page=1`.

@@ -270,6 +270,9 @@ default.extend-ignore-identifiers-re = [
   "McClory",
   "[Pp]yload",
   "Namee",
+  "SSEE",
+  "MiND",
+  "fo",
 ]
 default.extend-ignore-words-re = [
   "nd",
@@ -278,6 +281,10 @@ default.extend-ignore-words-re = [
 ]
 files.extend-exclude = [
   "**/cassettes/*",
+  "docs/cookbook/users/ghent.md",
+  "docs/cookbook/users/lilp.md",
+  "docs/cookbook/users/malkavi.md",
+  "docs/guide/installation/readynas.md",
   "flexget/utils/waf/webgl.json",
   "tests/couchpotato_movie_list_test_response.json",
   "tests/couchpotato_quality_profile_test_response.json",

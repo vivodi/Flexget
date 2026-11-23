@@ -1,6 +1,6 @@
 # Version Checker
 
-This plugin checks wether the user is running the latest version of flexget. To avoid unnecesary requests, this happens on an interval by default (1 request per day).
+This plugin checks whether the user is running the latest version of flexget. To avoid unnecessary requests, this happens on an interval by default (1 request per day).
 The plugin can be added to any task and output a log warning if it finds an update:
 
 ```text

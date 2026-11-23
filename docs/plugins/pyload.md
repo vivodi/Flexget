@@ -6,7 +6,7 @@ Output plugin for [pyLoad](http://pyload.net/) download manager.
 
 - Scan the accepted feeds for urls
 - Scan the feed's html page for additional urls
-- Check for prefered hoster
+- Check for preferred hoster
 - Add found links as package to pyLoad
 
 ## Configuration
@@ -24,7 +24,7 @@ pyload:
   queue: [yes|no](/yes|no)
   parse_url: [yes|no](/yes|no)
   hoster:
-    - List of prefered hoster
+    - List of preferred hoster
   multiple_hoster: [yes|no](/yes|no)
   enabled: [yes|no](/yes|no)
 ```
@@ -66,7 +66,7 @@ The **queue** parameter specifies whether new packages should be queued immediat
 
 ### Hosters and URL Parsing
 
-By default this plugin will accept all hoster, if you want to filter prefered ones lookup the names at pyloads [plugin overview](https://github.com/pyload/pyload/wiki/Supported-Hoster) first.
+By default this plugin will accept all hoster, if you want to filter preferred ones lookup the names at pyloads [plugin overview](https://github.com/pyload/pyload/wiki/Supported-Hoster) first.
 Then simply create a list like this:
 
 ```yaml
@@ -75,8 +75,8 @@ hoster:
   - MyvideoDe
 ```
 
-When a prefered hoster is found only these links will be added, if not remaining hosters gets added.
-To only add the first found prefered hoster set **multiple_hoster** to off.
+When a preferred hoster is found only these links will be added, if not remaining hosters gets added.
+To only add the first found preferred hoster set **multiple_hoster** to off.
 
 If **queue** is activated downloads will start immediately, otherwise go to collector and wait for user interaction.
 

@@ -169,11 +169,11 @@ quality:
     - 1080p webdl
 ```
 
-Identifers set by meta plugins
+Identifiers set by meta plugins
 
-- Identifer(name='tvdb_id', value='123456')
-- Identifer(name='imdb_id', value='123456')
-- Identifer(name='series_id', value='S01E01', required=True) ... TODO: required?
+- Identifier(name='tvdb_id', value='123456')
+- Identifier(name='imdb_id', value='123456')
+- Identifier(name='series_id', value='S01E01', required=True) ... TODO: required?
 
 First run (Game.Of.Thrones.S01E01.HDTV)
 

@@ -49,7 +49,7 @@ regexp_parse:
       regexps:
         - {
             regexp: 'custom regexps',
-            flags: 'comma seperated list of flags (see python regex docs)',
+            flags: 'comma separated list of flags (see python regex docs)',
           }
       required: False
     custom_field2:

@@ -34,7 +34,7 @@ tasks:
       regexp: '.*\.(avi|mkv|mp4)$' # only include filenames with these extensions
       recursive: yes
     accept_all: yes
-    seen: local # seen shouldn't interfer with anything outside this subtitles task
+    seen: local # seen shouldn't interfere with anything outside this subtitles task
     subliminal:
       languages:
         - ita
@@ -51,7 +51,7 @@ tasks:
           password: my_password
         opensubtitles:
           username: other_user
-          password: other_passsword
+          password: other_password
 ```
 
 ### Notes

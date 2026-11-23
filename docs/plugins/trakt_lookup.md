@@ -128,7 +128,7 @@ trakt_lookup:
 | trakt_actors.death         | Date actor died in python.date format    |
 | trakt_actors.homepage      | Official url for actor                   |
 
-`NOT ALL FIELS AVAILABLE`
+`NOT ALL FIELDS AVAILABLE`
 
 | Trakt_lookup translations fields | Description              |
 | -------------------------------- | ------------------------ |
@@ -146,7 +146,7 @@ trakt_lookup:
 
 ### Set filename
 
-The most common uses we'll see are using it for <plugin:make_rss> and making pretty filenames using <plugin:set> to set `content_filename` in the <plugin:deluge>. The 'default' jinja filter is used to insert 'Unknown' if trakt_lookup failes to get an entry field.
+The most common uses we'll see are using it for <plugin:make_rss> and making pretty filenames using <plugin:set> to set `content_filename` in the <plugin:deluge>. The 'default' jinja filter is used to insert 'Unknown' if trakt_lookup fails to get an entry field.
 
 ```yaml
 trakt_lookup: yes

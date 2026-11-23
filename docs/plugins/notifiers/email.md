@@ -40,7 +40,7 @@ You can create your own custom templates for the email plugin in the jinja2 temp
 ### Examples
 
 :::{warning}
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 **Config basic example**

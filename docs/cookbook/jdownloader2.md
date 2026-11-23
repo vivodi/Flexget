@@ -45,7 +45,7 @@ these are the changeable values:
    addOfflineLink=true
 
 ->NEW ENTRY<-
-#properties that are not required can be ignored. This is absolutly fine:
+#properties that are not required can be ignored. This is absolutely fine:
    text=http://www.hornoxe.com/katze-nimmt-die-post-entgegen/
 
 

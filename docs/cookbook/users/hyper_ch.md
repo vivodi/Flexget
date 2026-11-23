@@ -15,7 +15,7 @@ Some of the thoughts I put into it:
 
 - The global setting for the preset exists to have the cookie file available all the times and also for filtering out some unwanted stuff. This is for me the same among tv shows and movies
 
-- The reason for chosing to put the tv shows into a seperate file was to make the main config smaller and more readable.
+- The reason for choosing to put the tv shows into a separate file was to make the main config smaller and more readable.
 
 - In the both sections I enforce a lq and hq size limit. That's to reflect "low quality" and "high quality". If there's a hq result found and within 2h not a lq result posted, then it'll use the hq result. I do this because I usually watch things once and then just delete stuff. No need to high quality.
 
@@ -25,7 +25,7 @@ Some of the thoughts I put into it:
 
 - only_new makes previous undecided entries to reject. I use this to speed up the lookups.
 
-- the premiers are pretty much like the followed tv shows except I have flexget make a lookup on the genres. It will reject unwanted genres. Unfortunatley TVDB isn't that up-to-date on new shows, I hope TVRage will be added for lookup soon
+- the premiers are pretty much like the followed tv shows except I have flexget make a lookup on the genres. It will reject unwanted genres. Unfortunately TVDB isn't that up-to-date on new shows, I hope TVRage will be added for lookup soon
 
 - the movie_queue makes it use the movie queue
 
@@ -198,7 +198,7 @@ done
 
 
 if [ -z "$1" ]; then
-        echo "Add movies to queueu  ./movies IMDB_URL"
+        echo "Add movies to queue  ./movies IMDB_URL"
         echo "List movies in queue:";
         $FLEXGET --movie-queue list
         exit

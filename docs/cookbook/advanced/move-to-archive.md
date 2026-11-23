@@ -32,7 +32,7 @@ This will find all your tv shows and movies that are no longer listed in the Del
 
 ### Copying takes time
 
-:::{admonition} May cause a loss of files - Be carful!
+:::{admonition} May cause a loss of files - Be careful!
 :class: warning
 
 - Do not run these tasks to often - I run once every 24h

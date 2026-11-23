@@ -39,7 +39,7 @@ The only options that are required are `username`, `password`, and `base_url`. N
 
 ### `gazelle`
 
-| key         | decription                                                                          |
+| key         | description                                                                          |
 | ----------- | ----------------------------------------------------------------------------------- |
 | `username`  | The username to log into the site as                                                |
 | `password`  | The password for the username                                                       |
@@ -51,7 +51,7 @@ The only options that are required are `username`, `password`, and `base_url`. N
 
 Inherits all options from `gazelle`
 
-| key            | decription                                                                                                                                                        |
+| key            | description                                                                                                                                                        |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `artist`       | Artist name                                                                                                                                                       |
 | `album`        | Album name                                                                                                                                                        |
@@ -73,7 +73,7 @@ Inherits all options from `gazelle`
 
 Inherits all options from `gazellemusic`
 
-| key            | decription                                                        |
+| key            | description                                                        |
 | -------------- | ----------------------------------------------------------------- |
 | `encoding`     | Same as `gazellemusic` without `q8.x (VBR)`                       |
 | `format`       | Same as `gazellemusic` without `Ogg Vorbis`                       |
@@ -84,7 +84,7 @@ Inherits all options from `gazellemusic`
 
 Inherits all options from `gazellemusic`
 
-| key            | decription                                                                                                                                                              |
+| key            | description                                                                                                                                                              |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `media`        | Same as `gazellemusic` plus `Blu-ray`, `Unknown`                                                                                                                        |
 | `release_type` | Same as `gazellemusic` plus `demo`, `concert recording`, `dj mix`                                                                                                       |

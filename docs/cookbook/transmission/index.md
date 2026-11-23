@@ -305,7 +305,7 @@ DST_DIR="$ELS_DIR/$TR_TORRENT_NAME"
 
 if [[ "$TR_TORRENT_DIR" == *RATIO* ]] ; then
   echo " " >> "$LOG_FILE"
-  echo "Skiped: $TR_TORRENT_NAME" >> "$LOG_FILE"
+  echo "Skipped: $TR_TORRENT_NAME" >> "$LOG_FILE"
   exit 0
 fi
 

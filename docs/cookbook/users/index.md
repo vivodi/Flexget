@@ -32,7 +32,7 @@ While tested for 2.x, please refer to [Upgrade Actions](/guide/upgrading/upgrade
 - [jawilson](https://github.com/jawilson/dotfiles/tree/master/flexget) (v2.10.108) Trakt-managed movies and TV shows (Flexget + Trakt + Deluge + Pushbullet + PMS)
 - [snickers2k](https://github.com/crack00r/Flexget-Config) (v2.x) Up to date - Trakt-managed - add manual (by Watchlist) or automatic (by Popular and Trending). Download with jDownloader/pyLoad - Specialised for Germany
 - [qvazzler](qvazzler) (v2.10.38) - Multi-config usage with IRC daemon and flexget API, season pack support, trakt and scrobbling examples, cleaning scripts, etc.
-- [Đĵ ΝιΓΞΗΛψΚ](djnitehawk) (v2.1.1) - Simple movie & tv downloading config with trakt and imdb watchlist intergration.
+- [Đĵ ΝιΓΞΗΛψΚ](djnitehawk) (v2.1.1) - Simple movie & tv downloading config with trakt and imdb watchlist integration.
 - [jonybat](https://github.com/Jonybat/flexget_config) (v2.9.0) - Movies and series based on trakt and anime from mal. RSS and discover to transmission, quality priorities and backfill. Moves and renames files to library folders and downloads subtltles.
 - [tarzasai](https://github.com/tarzasai/.flexget) (v2.3.2) - Movies and series, requires [FlexGetExtras](https://github.com/Flexget/extras).
 - [ianstalk](https://github.com/ianstalk/dotfiles/tree/master/flexget) (v2.9.3) YAML anchor examples, use Trakt.tv to manage shows and movies.
@@ -63,7 +63,7 @@ While tested for 2.x, please refer to [Upgrade Actions](/guide/upgrading/upgrade
 - [gray](https://github.com/gray/dotfiles/blob/master/.flexget/config.yml)
 - [foulou](foulou)
 - [hyper_ch](hyper_ch)
-- [minerva](configs/Flexget%20Config.txt) RSS monitoring plus track.tv movie and tv intergration, pushover notfications, and series organization.
+- [minerva](configs/Flexget%20Config.txt) RSS monitoring plus track.tv movie and tv integration, pushover notifications, and series organization.
 
 ### Attachments
 

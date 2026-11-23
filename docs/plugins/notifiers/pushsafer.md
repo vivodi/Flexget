@@ -14,8 +14,8 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 | device          | text    | Target a specific device or device group id.                                                                         | blank      |
 | url             | URL     | Notification URL                                                                                                     | blank      |
 | url_title       | text    | Text to be displayed as URL title                                                                                    | blank      |
-| sound           | numeric | Override default notifcation sound. Must one of [Pushsafer's supported sounds](https://www.pushsafer.com/en/pushapi) | blank      |
-| icon            | numeric | Override default notifcation icon. Must one of [Pushsafer's supported icons](https://www.pushsafer.com/en/pushapi)   | 1 or blank |
+| sound           | numeric | Override default notification sound. Must one of [Pushsafer's supported sounds](https://www.pushsafer.com/en/pushapi) | blank      |
+| icon            | numeric | Override default notification icon. Must one of [Pushsafer's supported icons](https://www.pushsafer.com/en/pushapi)   | 1 or blank |
 | iconcolor       | text    | The icons color. Hexadecimal Colorcode, Example: #FF0000                                                             | blank      |
 | vibration       | numeric | How often the device should vibrate (0-3)                                                                            | 0          |
 | priority        | numeric | Notification priority, -2=lowest, -1=lower, 0=normal, 1=high, 2=highest (Critical Alerts)                            | 0          |
@@ -29,7 +29,7 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ### Examples
 
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 
 #### Simple notification for each accepted entry
 

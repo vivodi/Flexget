@@ -1,27 +1,31 @@
-# Mail errors in logfile
+# Mail errors in log file
 
-This is a simple script that sends all ERRORS, WARNINGS and CRITICALS in FlexGet's log file as an email.
+This is a simple script that emails all `ERROR`, `WARNING`, and `CRITICAL` entries from FlexGet's log file.
 
-Prerequisites:
+## Prerequisites
 
-- logtail for following the flexget logfile
-- bsd-mailx for the -E option to not send mail if there is no content, GNU mailutils doesn't have a comparable option
+- `logtail` — to track new lines added to the FlexGet log file.
+- `bsd-mailx` — provides the `-E` option to skip sending an email when there is no content (GNU `mailutils` does not have an equivalent option).
 
-Save the following as ~/bin/flexget_logwatch:
+## Setup
+
+Save the following script as `~/bin/flexget_logwatch` and make it executable (`chmod +x ~/bin/flexget_logwatch`):
 
 ```bash
-/usr/sbin/logtail -f$HOME/flexget/flexget.log |
-grep -v INFO |
-grep -v VERBOSE |
-mail -E -s "Flexget logwatch" example@example.com
+#!/bin/sh
+/usr/sbin/logtail -f"$HOME/flexget/flexget.log" |
+  grep -v INFO |
+  grep -v VERBOSE |
+  mail -E -s "FlexGet logwatch" example@example.com
+
 ```
 
-Remember to change the example address to your own =) You can use the -t option on logtail to test the script, it won't advance the read pointer in that case.
+Remember to replace `example@example.com` with your own email address. You can pass the `-t` option to `logtail` to test the script without advancing the read pointer.
 
-Then insert the script in your crontab:
+Add the script to your crontab:
 
 ```text
 @hourly ~/bin/flexget_logwatch
 ```
 
-Now you will get an email every hour if there are new errors in FlexGet's logfile.
+You will now receive an email every hour whenever new errors appear in FlexGet's log file.

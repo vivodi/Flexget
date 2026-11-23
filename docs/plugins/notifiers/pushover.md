@@ -16,7 +16,7 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 | url          | URL     | Notification URL                                                                                                                  |                        |
 | priority     | numeric | Set message priority. Values between -2 and 2 are accepted.                                                                       | `0`                    |
 | url_title    | text    | Text to be displayed as URL title                                                                                                 |                        |
-| sound        | text    | Override default notifcation sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)                    |                        |
+| sound        | text    | Override default notification sound. Must one of [Pushover's supported sounds](https://pushover.net/api#sounds)                    |                        |
 | retry        | numeric | Number of seconds between notifications retries. Relevant only if priority is set to 2. Minimum is 30.                            |                        |
 | expire       | numeirc | Number of seconds to keep notification alive. Relevant only if priority is set to 2. Minimum value is 30. Maximum value is 86400. |                        |
 | callback     | URL     | A callback URL to receive acknowledgement from notifications. Relevant only if priority is set to 2                               |                        |
@@ -24,7 +24,7 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ### Examples
 
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 
 #### Simple notification for each accepted entry
 
@@ -81,7 +81,7 @@ notify:
           url: '{{trakt_series_trakt_url|d(imdb_url)}}'
           url_title: Link
           priority: >
-            {% if task == "retreive_from_couchpotato" %}-1
+            {% if task == "retrieve_from_couchpotato" %}-1
             {% else %}0
             {% endif %}
 ```

@@ -19,7 +19,7 @@ The `sleekxmpp` library is required to be installed. Install it with: `pip insta
 | **recipients** | email | Recipients JID. Can also be a list. **Required** |         |
 
 :::{warning}
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

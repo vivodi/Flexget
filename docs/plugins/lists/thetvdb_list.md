@@ -51,7 +51,7 @@ configure_series:
 
 You can add, remove or match according to your favorites list. Note that entries must contain `tvdb_id` to operate on the list, so adding a lookup plugin like <plugin:thetvdb_lookup> to the task may be required.
 
-This would import all series from trakt_list and add them to yout tvdb_list.
+This would import all series from trakt_list and add them to your tvdb_list.
 
 ```yaml
 trakt_list: <opts>

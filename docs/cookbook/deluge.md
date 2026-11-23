@@ -9,7 +9,7 @@ The following is a comprehensive guide on how to setup an ubuntu seedbox/vps wit
 - Receive push notifications via pushbullet for each torrent added to deluge.
 - TV shows are downloaded in `720p x264 hdtv or webdl or webrip` quality.
 - Movies are downloaded in `720p or 1080p x264 bdrip` quality.
-- Movies and tv shows are downloaded into seperate folders.
+- Movies and tv shows are downloaded into separate folders.
 - Torrents that contain rar files will be automatically extracted.
 - Use a custom download manager for downloading completed/extracted files from the seedbox to your local computer. `(requires linux)`
 - Download manager automatically deletes successfully downloaded files/folders from the seedbox.

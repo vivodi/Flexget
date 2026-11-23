@@ -110,7 +110,7 @@ Webui plugins could be made which use these plugins as well, allowing nice inter
 
 ### cli
 
-Ideally every list plugin wouldn't have to write their own cli interface. Not exactly sure how this would be implemented though, as where would you write the config for the different list pluigns.
+Ideally every list plugin wouldn't have to write their own cli interface. Not exactly sure how this would be implemented though, as where would you write the config for the different list plugins.
 
 ## Examples
 

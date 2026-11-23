@@ -55,7 +55,7 @@ series:
   - foo:
       season_packs: only # Will reject any non-season pack (Episodes)
   - bar:
-      season_packs: yes # Will accept season pack if no episodes for this season have been downloaded (equivilant to setting `0`)
+      season_packs: yes # Will accept season pack if no episodes for this season have been downloaded (equivalent to setting `0`)
   - baz:
       season_packs: 1 # Override episode threshold, set any integer as episode threshold
   - bla:

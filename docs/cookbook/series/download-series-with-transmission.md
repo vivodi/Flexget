@@ -42,13 +42,13 @@ templates:
         event: /Users/flexget/.flexget/manage_exists_series.sh
     # configuration of exists_series parameter
     # -> check each accepted entry in the feed against these folders of series
-    # -> if the item exists in one of the folders, it wouldn't be dowloaded again.
+    # -> if the item exists in one of the folders, it wouldn't be downloaded again.
     exists_series:
       - /Users/flexget/.flexget/exists_series/folder0
       - /Users/flexget/.flexget/exists_series/folder1
       - /Users/flexget/.flexget/exists_series/folder2
     # configuration of series parameters
-    # -> this lists represents my series I would automaticly downlaoded via transmission
+    # -> this lists represents my series I would automatically downloaded via transmission
     series:
       - Caprica
       - Chuck

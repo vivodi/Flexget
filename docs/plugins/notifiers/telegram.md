@@ -43,7 +43,7 @@ Not all Telegram users have a username. In such cases you would have to use the 
 ## Configuration examples
 
 :::{note}
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml
@@ -77,7 +77,7 @@ templates:
     notify:
       entries:
         message: |+
-          {%if task in ["retreive_from_couchpotato","dynamic_imdb_actors"]%}*New movie added to queue*
+          {%if task in ["retrieve_from_couchpotato","dynamic_imdb_actors"]%}*New movie added to queue*
           {%else%}*Download Started from task:
           *{{task|replace("_", "-")}}
           {%endif%}

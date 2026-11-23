@@ -20,7 +20,7 @@ The following settings are optional:
 | **port**           | This is the port used by your Sonarr installation (usually 8989). Use if port is different than 80.                                                           |
 | **include_ended**  | Decides whether to retrieve ended shows. Default is `yes`                                                                                                     |
 | **only_monitored** | Retrieves only [monitored](https://github.com/Sonarr/Sonarr/wiki/Monitoring-Series-and-Episodes) shows on Sonarr. Default is `no`                             |
-| **page_size**      | Defines the number of results to be retunred with every page of the API request. Set to 50 by default. Can be changed in order to resolve performance issues. |
+| **page_size**      | Defines the number of results to be returned with every page of the API request. Set to 50 by default. Can be changed in order to resolve performance issues. |
 
 ### Example: set_series_begin plugin
 

@@ -6,8 +6,8 @@ Example:
 
 ```yaml
 series:
-  - My Series:
-      alternate_name: Meiner Serie
+  - The Adventures of Tintin:
+      alternate_name: Les Aventures de Tintin
 ```
 
 If more than one alternate name is needed, the option can be specified as a list:

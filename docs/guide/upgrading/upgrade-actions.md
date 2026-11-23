@@ -31,19 +31,19 @@ Configuration option `website` was renamed to `url` to be inline with other plug
 
 ### [Emby lookup](plugin:emby_lookup)
 
-All series fields have been renamed:
+All series fields have been renamed from the misspelled version of `series` without the trailing 's':
 
-| old name              | new name               |
-| --------------------- | ---------------------- |
-| emby_serie_year       | emby_series_year       |
-| emby_serie_aired_date | emby_series_aired_date |
-| emby_serie_id         | emby_series_id         |
-| emby_serie_name       | emby_series_name       |
-| emby_serie_photo      | emby_series_photo      |
-| emby_serie_imdb_id    | emby_series_imdb_id    |
-| emby_serie_tvdb_id    | emby_series_tvdb_id    |
-| emby_serie_overview   | emby_series_overview   |
-| emby_serie_page       | emby_series_page       |
+| new name               |
+| ---------------------- |
+| emby_series_year       |
+| emby_series_aired_date |
+| emby_series_id         |
+| emby_series_name       |
+| emby_series_photo      |
+| emby_series_imdb_id    |
+| emby_series_tvdb_id    |
+| emby_series_overview   |
+| emby_series_page       |
 
 ### Removed sites no longer available
 
@@ -183,7 +183,7 @@ Transmission plugin now uses transmission-rpc. `pip install transmission-rpc`
 
 ## **3.0.19** -- 2019-12-20
 
-IRC plugin now requires irc-bot 1.0.35 or later. `pip install --ugprade irc-bot`
+IRC plugin now requires irc-bot 1.0.35 or later. `pip install --upgrade irc-bot`
 
 ## **3.0.0** -- 2019.11.08
 
@@ -287,7 +287,7 @@ The `form` plugin has been changed to use mechanicalsoup rather than mechanize. 
 ## **2.14.0** -- 2018.06.24
 
 - Configuration structure for the `irc_daemon` plugins `task_re` option has been modified to treat tasks with more than one pattern defined as an AND condition rather than OR. This requires modification of existing configurations to the new structure. More information with an example is available in the updated [`irc_daemon` plugin documentation](plugin:irc).
-- [`fuzer` search plugin](plugin:fuzer) was changed to accomodate site's usage of recaptcha.
+- [`fuzer` search plugin](plugin:fuzer) was changed to accommodate site's usage of recaptcha.
 
 ## **2.13.0** -- 2018.03.01
 
@@ -464,7 +464,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
       port: 3539 # Valid port number
       ssl_certificate: '/etc/ssl/private/myCert.pem' # Path to certificate file
       ssl_private_key: '/etc/ssl/private/myKey.key' # Path to private key file
-      web_ui: yes # Web-UI can optionally be disabeled, only API will run
+      web_ui: yes # Web-UI can optionally be disabled, only API will run
     ```
 
     Or:
@@ -493,7 +493,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 - `imdb_required`:
   - Removed plugin. Switch to <plugin:imdb_lookup> and <plugin:require_field>.
 - [CLI](/cli/index):
-  - Changed practically all CLI plugins to output using a standardized table [dependency](https://github.com/Robpol86/terminaltables) for a more consistent (and pretty expeirence). Some of the content has been altered in the relevant plugins, and `--porcelain` works slightly different now. See relevant plugin Wiki for details.
+  - Changed practically all CLI plugins to output using a standardized table [dependency](https://github.com/Robpol86/terminaltables) for a more consistent (and pretty experience). Some of the content has been altered in the relevant plugins, and `--porcelain` works slightly different now. See relevant plugin Wiki for details.
 - [CLI `trakt`](/cli/trakt):
   - command `flexget trakt show` has been renamed to `flexget trakt list`
 - `subtitle_queue`, `torrentz`, `rutracker`, `newzleech`, `publichd`, `bt-chat`, `btjunkie`, `isohunt`, `redskunk`, `stmusic`:
@@ -555,7 +555,7 @@ Please log bugs in [GitHub](https://github.com/Flexget/Flexget/issues).
 
 **Series CLI Changes:**
 
-- Series CLI - `series forget` now also fires a `forget` event which for now removes all the relevant downloaded release from `seen` plugin as well. This is relevant both for entire series and when using identifer.
+- Series CLI - `series forget` now also fires a `forget` event which for now removes all the relevant downloaded release from `seen` plugin as well. This is relevant both for entire series and when using identifier.
 - Series CLI - `series remove` was added which does what `series forget` used to do, I.E. remove show/episode only from series DB
 - Series API - `remove_seen` parameter name was changed to `forget` in all the DELETE endpoints.
 - Changed `series_forget` plugin name to `series_remove`
@@ -615,7 +615,7 @@ The markdown option in the <plugin:telegram> plugin was changed from `use_markdo
 
 **t411 replace torrent411 for discovering**
 
-The search plugin is called henceforth `t411` instead of `torrent411`. Credentials are no longer setted into config file ; remove `username` and `password` and setting up definetively your credentials via CLI `flexget t411 add-auth <username> <password>`. Category and terms names are now the same as on the website. For example, `HDrip-720p` becomes `HDrip 720`.
+The search plugin is called henceforth `t411` instead of `torrent411`. Credentials are no longer set into config file ; remove `username` and `password` and setting up definitively your credentials via CLI `flexget t411 add-auth <username> <password>`. Category and terms names are now the same as on the website. For example, `HDrip-720p` becomes `HDrip 720`.
 
 **t411 replace torrent411 urlrewritter for as input plugin**
 

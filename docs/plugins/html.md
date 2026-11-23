@@ -148,7 +148,7 @@ www.somesite.com/search/?category=10&from=400&to=449
 www.somesite.com/search/?category=10&from=450&to=499
 ```
 
-#### Additionnal increment Options
+#### Additional increment Options
 
 | Option          | Description                                                                        | type    | default |
 | --------------- | ---------------------------------------------------------------------------------- | ------- | ------- |

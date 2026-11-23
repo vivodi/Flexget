@@ -11,7 +11,7 @@ For this to work you have to setup a few things.
 
 The watchlist you specify in this configuration have to be public for FlexGet to read it.
 
-I had to make a small change to the file search_kat.py for the plugin to work as it pointed to the old adress kickass.to
+I had to make a small change to the file search_kat.py for the plugin to work as it pointed to the old address kickass.to
 
 All thanks to user UnNefer for his e-mail-template from his own guide: [here](/cookbook/users/UnNefer)
 
@@ -34,7 +34,7 @@ Below is my configuration as of 2015.06.01. Template is located at the bottom of
 #------------------------------------------------
 # First we give a global-template that will be owned by all tasks that will be run.
 # Remember to change your username, password and your host for transmission.
-# For e-mail to work, change sending/recieving e-mail and passord. This uses gMail.
+# For e-mail to work, change sending/recieving e-mail and password. This uses gMail.
 #
 #####################################################################################
 
@@ -84,8 +84,8 @@ templates:
 #####################################################################################
 #
 # We now give more direct templates for manipulating and assigning how torrents
-# will be handled and where to put them. We also seperate series and movies with
-# seperate templates for each. This for easy manipulation and adding in new series.
+# will be handled and where to put them. We also separate series and movies with
+# separate templates for each. This for easy manipulation and adding in new series.
 #
 #####################################################################################
 
@@ -151,7 +151,7 @@ templates:
         - emit_movie_queue: yes
       # WHERE TO SEARCH FOR MOVIES. I USE HIGHRES MOVIES
       # AND QUALITY IS SET IN MOVIE-TEMPLATE. KAT-PLUGIN
-      # IS MODYFIED TO WORK WITH NEW KICKASS.TO ADDRESS
+      # IS MODIFIED TO WORK WITH NEW KICKASS.TO ADDRESS
       # WITH IS https://kat.cr. CHANGE FILE search_kat.py
       # RSS-FEED IS ONLY HERE TO SHOW IT CAN BE USED.
       from:

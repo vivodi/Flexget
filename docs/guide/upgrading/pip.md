@@ -47,9 +47,9 @@ $ pip install --upgrade flexget
 
 This bash script is for safely automating upgrading of flexget. It checks the config after upgrade and reverts to the previous version if the config check fails, this way flexget continues to run until the user can update the config and upgrade flexget manually
 
-The below script is intended as an example, it is designed to be run on linux as root with cron daily or weekly. Customization for your own environment is recommened, please make sure to at least set the variables for FLEXGET_USER and CONFIG_PATH
+The below script is intended as an example, it is designed to be run on linux as root with cron daily or weekly. Customization for your own environment is recommended, please make sure to at least set the variables for FLEXGET_USER and CONFIG_PATH
 
-Details: The script first checks if a new version of Flexget is avalaible. If there is, the flexget service is stopped and the cron jobs for the flexget user are temporarliy disabled, the script waits for all instances of flexget to exit and kill the processes if they do not. It then automatically upgrades flexget with using pip. Once the upgrade is complete, the script finds all files named “config.yml” and runs “flexget check” for each file. If the check should fail for any of the files due to changes in the flexget code, flexget is uninstalled by pip and the version of flexget that was previously installed is installed again. Finally, the cron jobs are restored and the flexget service is started.
+Details: The script first checks if a new version of Flexget is available. If there is, the flexget service is stopped and the cron jobs for the flexget user are temporarliy disabled, the script waits for all instances of flexget to exit and kill the processes if they do not. It then automatically upgrades flexget with using pip. Once the upgrade is complete, the script finds all files named “config.yml” and runs “flexget check” for each file. If the check should fail for any of the files due to changes in the flexget code, flexget is uninstalled by pip and the version of flexget that was previously installed is installed again. Finally, the cron jobs are restored and the flexget service is started.
 
 ```bash
 #!/bin/bash
@@ -70,7 +70,7 @@ FAILED=0
 echo Disabling Cron Jobs
 sudo -u $FLEXGET_USER crontab -l > $CONFIG_PATH/cron_backup.txt
 sudo -u $FLEXGET_USER crontab -r
-echo Stoping Services
+echo Stopping Services
 /usr/sbin/service flexget stop
 sleep 10
 

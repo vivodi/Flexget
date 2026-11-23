@@ -69,7 +69,7 @@ download:
 | Option    | Description                                                                                                                                         |
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | overwrite | If a non-identical file already exists with the given name, it will be overwritten. (defaults to false)                                             |
-| fail_html | If html content is recieved (usually a login page), fail the entry. (defaults to true)                                                              |
+| fail_html | If html content is received (usually a login page), fail the entry. (defaults to true)                                                              |
 | temp      | Downloads are saved in a temporary location before being moved to their final path. You can override the default temporary folder with this option. |
 | filename  | Overrides the original filename. Supports jinja replacement.                                                                                        |
 

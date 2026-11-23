@@ -24,7 +24,7 @@ Note that the path in this example needs to be adapted to your environment. Ther
 
 ### Using Cronjobs
 
-#### Detemine full path to executable
+#### Determine full path to executable
 
 To determine where FlexGet command resides run:
 

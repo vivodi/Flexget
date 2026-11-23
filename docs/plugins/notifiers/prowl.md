@@ -21,7 +21,7 @@ Send messages to your iPhone using [Prowl](http://prowlapp.com).
 Get your unique API key [here](https://prowlapp.com/api_settings.php)
 
 :::{warning}
-Examples show a specifc scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

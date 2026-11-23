@@ -4,7 +4,7 @@ This plugin produces an [entry](/guide/entry) for each film in any public [Lette
 
 ## Configuration
 
-| Paramaters      | An asterisk (*) indicates that the parameter is required                                                                |
+| Parameters      | An asterisk (*) indicates that the parameter is required                                                                |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | **username***   | Your or another user's Letterboxd username.                                                                             |
 | **list***       | The name of a custom list, or one of the following built in lists: `watchlist`, `diary`, `likes`, `rated` or `watched`. |

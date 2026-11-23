@@ -9,8 +9,8 @@ View and manage entries [pending approval](plugin:pending_approval).
 | `list`      | List pending entries                                                            |                                                                      |
 |             | _optional:_                                                                     |                                                                      |
 |             | `--task-name <task_name>`                                                       | Filter by `<task_name>`                                              |
-|             | `--approved`                                                                    | Show only approved entires                                           |
-|             | `--pending`                                                                     | Show only pending entires                                            |
+|             | `--approved`                                                                    | Show only approved entries                                           |
+|             | `--pending`                                                                     | Show only pending entries                                            |
 |             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                            |
 |             | [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
 | `approve`   |                                                                                 | Approve pending entries                                              |

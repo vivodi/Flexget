@@ -100,7 +100,7 @@ pip install $PKG2
 flexget daemon start --autoreload-config
 ```
 
-Make sure it's executeable: `chmod +x entrypoint.sh`
+Make sure it's executable: `chmod +x entrypoint.sh`
 
 ##### Entrypoint usage
 

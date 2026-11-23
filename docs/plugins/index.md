@@ -457,7 +457,7 @@ priority: Change task execution order.
 plugin_priority: Change plugin priorities.
 reorder_quality: Reorder [qualities](/guide/qualities) to make one quality better or worse than another.
 retry_failed: Save failed entries so they can be retried. [Builtin](/guide/index)
-run_task: Trigger exectution of another task.
+run_task: Trigger execution of another task.
 variables: Replace specific jinja2 values in config before executing tasks.
 sequence: Allows the same plugin to be configured multiple times in a task.
 sleep: Causes a pause to occur at a specified point during task execution.

@@ -1,6 +1,6 @@
 # Find duplicates and nuked series on filesystem
 
-This recepie scans filesystem for duplicates, nuked releases and lesser quality outputting a list of directories that can be deleted to a file.
+This recipe scans filesystem for duplicates, nuked releases and lesser quality outputting a list of directories that can be deleted to a file.
 
 ```yaml
 tasks:

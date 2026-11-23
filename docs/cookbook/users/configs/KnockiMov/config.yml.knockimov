@@ -13,7 +13,7 @@
 # First we give a global-template that will be owned by all tasks that will be run.
 # Remember to change your username, password and your host for transmission.
 # For e-mail to work, change sending/recieving e-mail and passord. This uses gMail.
-# 
+#
 #####################################################################################
 
 templates:
@@ -76,7 +76,7 @@ templates:
     # WHERE TO PUT THE TORRENTS FOR TRANSMISSION TO FIND
     download: /c/transmission/watch-dir/
     # WE DON'T WANT EXISTING EPISODES TO BE DOWNLOADED
-    # EMIT YOUR SERIES-DIR/S BELOW 
+    # EMIT YOUR SERIES-DIR/S BELOW
     exists_series: /media/Series/
     # ADD/REMOVE SERIES BELOW TO FIT YOUR NEEDS
     series:

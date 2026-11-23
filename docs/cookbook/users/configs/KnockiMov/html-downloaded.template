@@ -177,7 +177,7 @@ div.clear {
     <div id="main">
 
     {% for entry in task.accepted %}
-	
+
         <!-- HANDLE SERIES -->
         {% if entry.series_name is defined %}
             <div class="series">
@@ -190,7 +190,7 @@ div.clear {
                 {% else %}
 					<h1>File has been set to download</h1>
                     <h2>{{ entry.title }}</h2>
-					
+
                 {% endif %}
 
                 <div class="basic">
@@ -282,7 +282,7 @@ div.clear {
                         {% else %}
 							<h1>File has been set to download</h1>
                             <h2>{{ entry.title }}</h2>
-							
+
                         {% endif %}
                     </div>
 

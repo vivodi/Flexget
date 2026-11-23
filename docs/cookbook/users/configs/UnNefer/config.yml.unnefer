@@ -72,7 +72,7 @@ templates:
         - WEB
         - WEB-DL
     series:
-      group 1:      
+      group 1:
         - TVSERIESNAME1
         - TVSERIESNAME2
         - TVSERIESNAME3
@@ -81,7 +81,7 @@ tasks:
   Drarbg task:
     rss: http://rss.thepiratebay.se/user/a73c56ac59c186a918b8c882ace545b4
     priority: 1
-    template: 
+    template:
       - tv
       - transmissionrpc
     set:
@@ -100,7 +100,7 @@ tasks:
   EZTV task:
     rss: http://ezrss.it/feed/
     priority: 2
-    template: 
+    template:
       - tv
       - transmissionrpc
     set:
@@ -119,14 +119,14 @@ tasks:
   YIFY task:
     rss: http://yify-torrents.com/rss/0/All/All/0
     priority: 3
-    content_size: 
+    content_size:
       max: 2500
       min: 1000
     regexp:
-      reject_excluding: 
+      reject_excluding:
         - YIFY
     queue_movies: yes
-    template: 
+    template:
       - movies
       - transmissionrpc
     imdb:
@@ -158,7 +158,7 @@ tasks:
         group 1:
           parse_only: yes
     regexp:
-      reject: 
+      reject:
         - sample
     require_field: series_name
     accept_all: yes
@@ -175,10 +175,10 @@ tasks:
       smtp_password: GMAILPASSWORD
       smtp_tls: yes
       template: html-moved.template
-    exec: 
+    exec:
       allow_background: yes
       auto_escape: yes
-      on_exit: 
+      on_exit:
         phase: "/bin/rm -rf /TVDOWNLOADLOCATION/*"
 
   sort-movies:

@@ -187,5 +187,3 @@ tasks:
           content_filename: "{{series_name}} - {{series_id}} - {{quality}}"
           path: /media/sf_Media_1/tv/ 
           movedone: /media/sf_Media_1/tv/{{series_name}}/Season {{series_season}}/
-
-

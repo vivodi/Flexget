@@ -1,5 +1,6 @@
 import os
 import re
+import textwrap
 from docutils import nodes
 from docutils.parsers.rst import Directive, directives
 from docutils.statemachine import StringList
@@ -31,17 +32,30 @@ def _get_default_display_name(docname):
 
 class PluginTableDirective(Directive):
     """
-    Usage example:
+    Basic usage:
 
         ```{plugintable}
         :caption: Quick Navigation
         :maxdepth: 1
 
-        list/imdb_list : Use movies in your IMDb list...
-        daemon/index : Daemon mode documentation (displays as "daemon")
+        list/imdb_list : Use movies in your IMDb list.
+        daemon/index : Daemon mode documentation (displays as "daemon").
         rss : Parse RSS-feed.
         ```
-    """
+
+    Multiline descriptions (using indentation):
+
+        ```{plugintable}
+        list/imdb_list : Use movies in your IMDb list.\
+            Supports both public and private lists.
+        daemon/index : Daemon mode documentation (displays as "daemon").
+
+            Runs FlexGet in the background.
+        rss : Parse RSS-feed.
+            - Supports RSS 2.0
+            - Supports Atom
+        ```
+        """
     has_content = True
     required_arguments = 0
     optional_arguments = 0
@@ -79,20 +93,75 @@ class PluginTableDirective(Directive):
 
         return doc_path, desc
 
-    def _parse_desc_into_entry(self, entry_node, desc, line_lineno, source_path):
-        parts = re.split(r'<br\s*/?>', desc, flags=re.IGNORECASE)
+    def _parse_desc_into_entry(self, entry_node, desc_lines, start_lineno, source_path):
+        # Keep backward compatibility with legacy <br> tags; otherwise pass multiline content to nested_parse
+        full_text = '\n'.join(desc_lines)
+        if re.search(r'<br\s*/?>', full_text, flags=re.IGNORECASE):
+            parts = re.split(r'<br\s*/?>', full_text, flags=re.IGNORECASE)
+            for part in parts:
+                part = part.strip()
+                if not part:
+                    continue
+                temp_container = nodes.Element()
+                rst_lines = StringList([part], items=[(source_path, start_lineno)])
+                self.state.nested_parse(rst_lines, self.content_offset, temp_container)
+                for child in temp_container.children:
+                    entry_node += child
+            return
 
-        for part in parts:
-            part = part.strip()
-            if not part:
+        # Dedent lines after the first while preserving relative indentation (for lists and code blocks)
+        first_line = desc_lines[0]
+        if len(desc_lines) > 1:
+            rest = textwrap.dedent('\n'.join(desc_lines[1:])).splitlines()
+            normalized_lines = [first_line] + rest
+        else:
+            normalized_lines = [first_line]
+
+        items = [(source_path, start_lineno + i) for i in range(len(normalized_lines))]
+        rst_lines = StringList(normalized_lines, items=items)
+        self.state.nested_parse(rst_lines, self.content_offset, entry_node)
+
+    def _collect_entries(self):
+        """
+        Split directive content into entries by unindented lines, attaching indented
+        continuation lines and intermediate blank lines to the preceding description.
+        Returns: [(doc_path, desc_lines, start_lineno), ...]
+        """
+        entries = []
+        current = None  # [doc_path, [desc_line, ...], start_lineno]
+
+        for idx, raw_line in enumerate(self.content):
+            line_lineno = self.content_offset + idx + 1
+
+            # Blank line: keep when inside an entry to support multiple paragraphs
+            if not raw_line.strip():
+                if current is not None:
+                    current[1].append('')
                 continue
 
-            temp_container = nodes.Element()
-            rst_lines = StringList([part], items=[(source_path, line_lineno)])
-            self.state.nested_parse(rst_lines, self.content_offset, temp_container)
+            # Indented line: continuation of the current entry's description
+            if raw_line[0].isspace():
+                if current is None:
+                    raise self.error(
+                        f'[plugintable] Unexpected indented line without a preceding entry '
+                        f'(at line {line_lineno}): "{raw_line}"'
+                    )
+                current[1].append(raw_line)
+                continue
 
-            for child in temp_container.children:
-                entry_node += child
+            # Unindented line: start a new entry
+            doc_path, desc = self._parse_line(raw_line.strip(), line_lineno)
+            current = [doc_path, [desc], line_lineno]
+            entries.append(current)
+
+        # Strip trailing blank lines from each entry's description
+        cleaned = []
+        for doc_path, desc_lines, start_lineno in entries:
+            while desc_lines and not desc_lines[-1].strip():
+                desc_lines.pop()
+            cleaned.append((doc_path, desc_lines, start_lineno))
+
+        return cleaned
 
     def _register_plugin_ref(self, env, display_name, target_docname, line_lineno):
         """
@@ -122,14 +191,7 @@ class PluginTableDirective(Directive):
         seen = set()
         unique_items = []  # Format: [(display_name, docname, desc, line_lineno), ...]
 
-        for idx, line in enumerate(self.content):
-            line_str = line.strip()
-            if not line_str:
-                continue
-
-            line_lineno = self.content_offset + idx + 1
-            doc_path, desc = self._parse_line(line_str, line_lineno)
-
+        for doc_path, desc_lines, line_lineno in self._collect_entries():
             docname, _ = env.relfn2path(doc_path, base_doc)
 
             if docname not in env.found_docs:
@@ -139,11 +201,10 @@ class PluginTableDirective(Directive):
                 )
                 continue
 
-            # Deduplicate by docname within the directive
             if docname not in seen:
                 seen.add(docname)
                 display_name = _get_default_display_name(docname)
-                unique_items.append((display_name, docname, desc, line_lineno))
+                unique_items.append((display_name, docname, desc_lines, line_lineno))
                 self._register_plugin_ref(env, display_name, docname, line_lineno)
 
         unique_items.sort(key=lambda x: x[0].lower())

@@ -9,7 +9,7 @@ Upgrade plugin will continue getting better qualities of an entry (tracked by a 
 | identified_by | Define how entries are identified, default `auto` which uses entry id [field](/guide/entry). Supports [Jinja Template](/guide/jinja) |
 | tracking      | If enabled by it's self will track entry but not upgrade.                                                                            |
 | target        | The target quality that should be upgraded to. Upgrades will not continue after target is met.                                       |
-| on_lower      | action to preform. `allow` won't act on the entry (undecided) but allow it to by accepted by other plugins                           |
+| on_lower      | action to perform. `allow` won't act on the entry (undecided) but allow it to by accepted by other plugins                           |
 | timeframe     | Allow upgrades for the given period of time                                                                                          |
 | propers       | Allow upgrade of same quality if proper is released                                                                                  |
 

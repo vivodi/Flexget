@@ -43,7 +43,7 @@ $ cd ..
 
 ## Fix missing local library
 
-When python is installed, I assume it is running the ldconfig command which will break most programs that reside in /usr/local/bin which is dependant from /usr/local/lib. It is because the readynas environment does not ship with a ld.so.conf file which tells the system where to look for libraries. This will take care of this.
+When python is installed, I assume it is running the ldconfig command which will break most programs that reside in /usr/local/bin which is dependent from /usr/local/lib. It is because the readynas environment does not ship with a ld.so.conf file which tells the system where to look for libraries. This will take care of this.
 
 ```console
 $ echo /usr/local/lib >> /etc/ld.so.conf

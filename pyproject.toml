@@ -239,8 +239,18 @@ lint.future-annotations = true  # Remove when Python 3.13 support is dropped
 per-file-target-version."scripts/cleanup_cassettes.py" = "py312"  # Remove when Python 3.11 support is dropped
 
 [tool.codespell]
+ignore-words-list = [
+  "SSEE",
+  "ListIn",
+]
 skip = [
   "**/cassettes/*",
+  "docs/cookbook/users/buthidae.md",
+  "docs/cookbook/users/jordan0321.md",
+  "docs/cookbook/users/lilp.md",
+  "docs/cookbook/users/malkavi.md",
+  "docs/plugins/from_telegram.md",
+  "docs/plugins/subliminal.md",
   "flexget/api/templates/api_response.html",
   "flexget/api/templates/swagger-ui.html",
   "flexget/utils/bittorrent.py",

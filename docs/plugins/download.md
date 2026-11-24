@@ -38,7 +38,7 @@ For even more customization you can use <plugin:set> plugin to manually construc
 series:
   - pioneer one
 set:
-  path: '/home/usera/TV/{{series_name}}/Season {{series_season}}/'
+  path: '/home/users/TV/{{series_name}}/Season {{series_season}}/'
 download: yes
 ```
 

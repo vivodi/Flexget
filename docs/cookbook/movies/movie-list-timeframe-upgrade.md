@@ -29,7 +29,7 @@ templates:
             verified: yes
 
   # Put filters in this template that reject movies you never want, under any circumstances
-  never get movies i wont abide:
+  "never get movies i won't abide":
     quality: 720p+ !cam
     regexp:
       reject:
@@ -51,7 +51,7 @@ tasks:
       - movies to consider
       # Screw these movies, maybe your little cousin finds the quality to be okay, but not you. You'd rather eat dirt.
       # Coincidentally, something that Will (that's the cousin's name, isn't it?) also likes doing.
-      - never get movies i wont abide
+      - never get movies i won't abide
       - this is how i download things
 
     # If you want to wait a bit after seeing releases in this category before accepting them
@@ -75,7 +75,7 @@ tasks:
     # Good thing we made concise templates with good names, so we don't have to type a lot of the same stuff in multiple tasks.
     template:
       - movies to consider
-      - never get movies i wont abide
+      - never get movies i won't abide
       - this is how i download things
     # We ain't accepting nothing but the best in this task, let's add some filters to keep out the undesirables.
     # That snob Katie won't have anything snarky to say next time.

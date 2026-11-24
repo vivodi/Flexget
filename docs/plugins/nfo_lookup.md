@@ -20,7 +20,7 @@ nfo_lookup: yes
 
 ## Example of a full task
 
-Given a folder where each movie is in a subfolder, the task bellow will read all movies and generate an HTML file.
+Given a folder where each movie is in a subfolder, the task below will read all movies and generate an HTML file.
 
 ```yaml
 filesystem:

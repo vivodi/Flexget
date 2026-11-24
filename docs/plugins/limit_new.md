@@ -8,7 +8,7 @@ Example:
 limit_new: 1
 ```
 
-This would allow only one new item to pass trough per execution.
+This would allow only one new item to pass through per execution.
 Useful for passing torrents slowly into download, especially when adding new sources which would result massive concurrent downloads.
 
 Note that since this is per execution, actual "flow rate" depends how often

@@ -5898,7 +5898,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 - crossmatch: no longer crashes when exact: no for int fields (and other non-iterable types)
 - decompress - correctly pass exception to logger. Closes [#1953](https://github.com/Flexget/Flexget/issues/1953)
-- status CLI - fix weird issue that task didnt have execution time. Closes [#2022](https://github.com/Flexget/Flexget/issues/2022)
+- status CLI - fix weird issue that task didn't have execution time. Closes [#2022](https://github.com/Flexget/Flexget/issues/2022)
 
 ### Changed
 
@@ -7510,7 +7510,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- imdb_watchlist - Readded new/old `imdb_watchlist`
+- imdb_watchlist - Re-added new/old `imdb_watchlist`
 
 ### Changed
 
@@ -7718,7 +7718,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 ### Fixed
 
 - tmdb_lookup: no longer crashes when release date is empty, fixes [#1456](https://github.com/Flexget/Flexget/issues/1456)
-- seen CLI - Readded seen add method. Closes [#1463](https://github.com/Flexget/Flexget/issues/1463)
+- seen CLI - Re-added seen add method. Closes [#1463](https://github.com/Flexget/Flexget/issues/1463)
 
 ## 2.5.2 (2016-10-25)
 

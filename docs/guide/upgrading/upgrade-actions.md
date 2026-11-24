@@ -19,7 +19,7 @@ Added support for Python 3.15.
 
 ### <plugin:subliminal>
 
-The `hearing_impaired` option has been replaced by `subtitle_categories`. `subtitle_categories` accepts strings as a comma-separated list of subtitle categories, from the three existing categories: `hi`, hearing impaired subtitle; `fo`, foreign only subtitle; `n`, narrative, standard subtitle. For instance `hi,n,fo` sorts the subtitles by hearing impaired first, then narrative and foreign only last. If a category is omitted, the corresponding subtitles will be skipped. For instance `hi` will select the best subtitle among hearing impaired only subtitles. An empty string (the default) with not sort or filter out the subtitles.
+The `hearing_impaired` option has been replaced by `subtitle_categories`. See the options of the <plugin:subliminal> plugin for details.
 
 ## **3.19.0** - 2026-03-05
 

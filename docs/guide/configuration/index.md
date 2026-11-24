@@ -38,7 +38,7 @@ The first path containing a config file will be used. Creating the `~/.flexget/`
 
 ## Top-Level Keys
 
-In YAML, indendation is crucially important. Most of your time will be spent with keys that are indented at least two spaces. Following are the top-level keys. In other words, these are never indented.
+In YAML, indentation is crucially important. Most of your time will be spent with keys that are indented at least two spaces. Following are the top-level keys. In other words, these are never indented.
 
 - `tasks`
 - `templates` (see [plugin](plugin:template))

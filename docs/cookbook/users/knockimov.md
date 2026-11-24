@@ -34,7 +34,7 @@ Below is my configuration as of 2015.06.01. Template is located at the bottom of
 #------------------------------------------------
 # First we give a global-template that will be owned by all tasks that will be run.
 # Remember to change your username, password and your host for transmission.
-# For e-mail to work, change sending/recieving e-mail and password. This uses gMail.
+# For e-mail to work, change sending/receiving e-mail and password. This uses gMail.
 #
 #####################################################################################
 

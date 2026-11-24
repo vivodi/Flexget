@@ -80,7 +80,7 @@ from_emby: Creates entries from emby's watched list, favorites, libraries or pla
 from_imdb: Produce entries based on an IMDB person, company or character
 from_piratebay: Produce entries based on piratebay api.
 kitsu: Produce Entries based on your  [Kitsu.io](http://kitsu.io) libraries.
-lists/imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).<br> **Note:** This plugin does not currently work, look into <plugin:imdb_watchlist>
+imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).<br> **Note:** This plugin does not currently work, look into <plugin:imdb_watchlist>
 filmweb_watchlist: Use your Filmweb watchlist as an input
 imdb_watchlist: Use you IMDB watchlist as an input
 letterboxd: Create entries for movies on any public [Letterboxd](http://letterboxd.com) list
@@ -90,9 +90,9 @@ npo_watchlist: Create entries for the shows and episodes in your npo.nl account 
 pogcal: Produce entries for shows marked on your [pogdesign calendar](http://www.pogdesign.co.uk/cat/).
 rottentomatoes_list: Use movies from [Rotten Tomatoes](http://www.rottentomatoes.com) lists.
 sceper: Parse [http://sceper.ws](http://sceper.ws).
-lists/thetvdb_list: Produce an entry for all shows you have marked as favorites at http://thetvdb.com. [Managed list](/plugins/index.md#managed-list)
+thetvdb_list: Produce an entry for all shows you have marked as favorites at http://thetvdb.com. [Managed list](/plugins/index.md#managed-list)
 next_trakt_episodes: Create entries for the latest or the next episode to watch or collect by your trakt.tv activity.
-lists/trakt_list: Create entries from one of your trakt.tv lists. [Managed list](/plugins/index.md#managed-list)
+trakt_list: Create entries from one of your trakt.tv lists. [Managed list](/plugins/index.md#managed-list)
 twitterfeed: Create entries from a twitter account.
 lostfilm: Create entries from lostfilm.tv
 ```
@@ -102,18 +102,18 @@ lostfilm: Create entries from lostfilm.tv
 Input plugins designed to retrieve data from 3rd party software, such as Sonarr, couchpotato, deluge & etc.
 
 ```{plugintable}
-lists/couchpotato_list: Produce entries from couchpotato wanted movies list. [Managed list](/plugins/index.md#managed-list)
+couchpotato_list: Produce entries from couchpotato wanted movies list. [Managed list](/plugins/index.md#managed-list)
 from_deluge: Use torrents loaded in a Deluge daemon as input.
 from_rtorrent: Use torrents loaded in a rTorrent as input.
 from_telegram: Use telegram messages as input.
 from_transmission: Use torrents loaded in Transmission as input.
 from_qbittorrent: Use torrents loaded in QBittorrent as input.
-lists/ombi_list: Add or remove entries from ombi.
+ombi_list: Add or remove entries from ombi.
 plex: Produce entries for shows present in a [Plex Media Server](http://www.plexapp.com) section.
-lists/plex_watchlist: Plex watchlist [Managed list](/plugins/index.md#managed-list)
-lists/radarr_list: Produce entries from or to radarr_list. [Managed list](/plugins/index.md#managed-list)
+plex_watchlist: Plex watchlist [Managed list](/plugins/index.md#managed-list)
+radarr_list: Produce entries from or to radarr_list. [Managed list](/plugins/index.md#managed-list)
 sickbeard: Produce entries from Sickbeard's show list
-lists/sonarr_list: Produce entries from Sonarr's show list. [Managed list](/plugins/index.md#managed-list)
+sonarr_list: Produce entries from Sonarr's show list. [Managed list](/plugins/index.md#managed-list)
 next_sonarr_episodes: Produce entries for missing episodes from Sonarr
 medusa: Produce entries from Medusa's show list
 ```
@@ -131,10 +131,10 @@ mock: Generates simulated entries from predefined titles and fields to debug and
 next_series_episodes: Emits the next episode needed for each series configured in the series plugin. Useful for example with <plugin:discover>.
 next_series_seasons: Emits the next season needed for each series configured in the series plugin. Useful for example with <plugin:discover>.
 inputs: Configure the same input plugin multiple times in one task.
-lists/entry_list: Use or add entries to a custom made entry list. [Managed list](/plugins/index.md#managed-list)
-lists/movie_list: Use or add entries to a custom made movie list. [Managed list](/plugins/index.md#managed-list)
-lists/subtitle_list: Use or add entries to a custom made subtitle list. [Managed list](/plugins/index.md#managed-list)
-lists/pending_list: Manually approve entries. [Managed list](/plugins/index.md#managed-list)
+entry_list: Use or add entries to a custom made entry list. [Managed list](/plugins/index.md#managed-list)
+movie_list: Use or add entries to a custom made movie list. [Managed list](/plugins/index.md#managed-list)
+subtitle_list: Use or add entries to a custom made subtitle list. [Managed list](/plugins/index.md#managed-list)
+pending_list: Manually approve entries. [Managed list](/plugins/index.md#managed-list)
 ```
 
 ## Filter
@@ -151,7 +151,7 @@ all_series: Accepts any entry that appears to be an episode of a series.
 proper_movies: Keep track of downloaded movies and force re-download proper versions.
 series/index: Accept TV-series episodes. Quality and episode number aware.
 series_premiere: Accept any entry that appears to be the first episode of a series.
-lists/list_match: Use this plugin to filter entries based on another list plugin.
+list_match: Use this plugin to filter entries based on another list plugin.
 ```
 
 ### Metadata filters
@@ -268,27 +268,27 @@ notify: Configure what notifications should be sent for a given task.
 Then, choose one or more of the following notifier plugins in the `via` configuration option of the <plugin:notify> plugin to deliver the messages:
 
 ```{plugintable}
-notifiers/bark: Send a [Bark](https://github.com/Finb/Bark/blob/master/README.en.md) notification
-notifiers/discord: Send a [Discord](https://discordapp.com/) notification
-notifiers/email: Send an email message
-notifiers/gotify: Send a [Gotify](https://gotify.net) notification
-notifiers/join: Send a [Join](https://joaoapps.com/join/) notification
-notifiers/notifymyandroid: Send a [NMA](http://www.notifymyandroid.com/) notification
-notifiers/mqtt: Send MQTT notification
-notifiers/matrix: Send [matrix](https://matrix.org) notification
-notifiers/ntfysh: Send ntfy.sh notification
-notifiers/prowl: Send a [Prowl](https://www.prowlapp.com/) notification
-notifiers/pushalot: Send a [Pushalot](https://pushalot.com/) notification
-notifiers/pushbullet: Send a [Pushbullet](https://www.pushbullet.com/) notification
-notifiers/pushover: Send a [Pushover](https://pushover.net/apps/clone/Flexget) notification
-notifiers/pushsafer: Send a [Pushsafer](https://www.pushsafer.com/en/FlexGet) notification
-notifiers/rapidpush: Send a [Rapidpush](https://rapidpush.net/) notification
-notifiers/slack: Send a [Slack](https://slack.com/) notification
-notifiers/sms_ru: Send a [SMS.RU](http://sms.ru/) notification
-notifiers/telegram: Send a [Telegram](https://telegram.org/) notification
-notifiers/toast: Send a notification to your system's notification center
-notifiers/xmpp: Send an [XMPP](https://xmpp.org/) notification
-notifiers/ms_teams: Send a [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software) notification
+bark: Send a [Bark](https://github.com/Finb/Bark/blob/master/README.en.md) notification
+discord: Send a [Discord](https://discordapp.com/) notification
+email: Send an email message
+gotify: Send a [Gotify](https://gotify.net) notification
+join: Send a [Join](https://joaoapps.com/join/) notification
+notifymyandroid: Send a [NMA](http://www.notifymyandroid.com/) notification
+mqtt: Send MQTT notification
+matrix: Send [matrix](https://matrix.org) notification
+ntfysh: Send ntfy.sh notification
+prowl: Send a [Prowl](https://www.prowlapp.com/) notification
+pushalot: Send a [Pushalot](https://pushalot.com/) notification
+pushbullet: Send a [Pushbullet](https://www.pushbullet.com/) notification
+pushover: Send a [Pushover](https://pushover.net/apps/clone/Flexget) notification
+pushsafer: Send a [Pushsafer](https://www.pushsafer.com/en/FlexGet) notification
+rapidpush: Send a [Rapidpush](https://rapidpush.net/) notification
+slack: Send a [Slack](https://slack.com/) notification
+sms_ru: Send a [SMS.RU](http://sms.ru/) notification
+telegram: Send a [Telegram](https://telegram.org/) notification
+toast: Send a notification to your system's notification center
+xmpp: Send an [XMPP](https://xmpp.org/) notification
+ms_teams: Send a [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software) notification
 ```
 
 There is also a notifier plugin that does not use the `notifier` interface, but is instead used as a regular output plugin:
@@ -305,8 +305,8 @@ Use accepted entries as an input for various FlexGet plugins such as add to movi
 digest: Collects entries from tasks to be combined into another task (usually for notification.)
 series_remove: Remove accepted series \ episodes from the <plugin:series> plugin
 set_series_begin: Set the first episode to download for series.
-lists/list_add: Use this plugin to add accepted entries to another list plugin.
-lists/list_remove: Use this plugin to remove accepted entries from another list plugin.
+list_add: Use this plugin to add accepted entries to another list plugin.
+list_remove: Use this plugin to remove accepted entries from another list plugin.
 ```
 
 ### File operations output
@@ -476,20 +476,20 @@ Managed list plugins are managed by list action plugins.
 Managed list plugins are a specialized class of plugins that primarily function as input plugins, but can also serve as dynamic targets for list action plugins to add, remove, or match entries across different task phases.
 
 ```{plugintable}
-lists/couchpotato_list: Use or add entries from one of your couchpotato watch list.
-lists/emby_list: Allows list management in emby server
-lists/entry_list: Use or add entries to a custom made entry list.
-lists/imdb_list: Use or add entries from one of your IMDB lists.
-lists/movie_list: Use or add entries to a custom made movie list.
-lists/ombi_list: Use or add entries from ombi.
-lists/pending_list: Manually approve entries to be accepted
-lists/plex_watchlist: Use or add entries from plex
-lists/radarr_list: Use or add entries from Radarr.
-lists/regexp_list: Use or add entries to a custom made regexp list.
-lists/sonarr_list: Use or add entries from Sonarr shows.
-lists/subtitle_list: Use or add entries to a custom made subtitle list.
-lists/thetvdb_list: Use or add entries from your TheTVDB favorites list.
-lists/trakt_list: Use or add entries from one of your trakt.tv lists.
+couchpotato_list: Use or add entries from one of your couchpotato watch list.
+emby_list: Allows list management in emby server
+entry_list: Use or add entries to a custom made entry list.
+imdb_list: Use or add entries from one of your IMDB lists.
+movie_list: Use or add entries to a custom made movie list.
+ombi_list: Use or add entries from ombi.
+pending_list: Manually approve entries to be accepted
+plex_watchlist: Use or add entries from plex
+radarr_list: Use or add entries from Radarr.
+regexp_list: Use or add entries to a custom made regexp list.
+sonarr_list: Use or add entries from Sonarr shows.
+subtitle_list: Use or add entries to a custom made subtitle list.
+thetvdb_list: Use or add entries from your TheTVDB favorites list.
+trakt_list: Use or add entries from one of your trakt.tv lists.
 ```
 
 ### List action plugins
@@ -497,10 +497,10 @@ lists/trakt_list: Use or add entries from one of your trakt.tv lists.
 These plugins allow you to manipulate or filter entries against any managed list plugin:
 
 ```{plugintable}
-lists/list_add: Use this plugin to add accepted entries to a list plugin.
-lists/list_remove: Use this plugin to remove accepted entries from a list plugin.
-lists/list_match: Use this plugin to filter entries based on the contents of a list.
-lists/list_clear: Use this plugin to clear all items from a list plugin.
+list_add: Use this plugin to add accepted entries to a list plugin.
+list_remove: Use this plugin to remove accepted entries from a list plugin.
+list_match: Use this plugin to filter entries based on the contents of a list.
+list_clear: Use this plugin to clear all items from a list plugin.
 ```
 
 All of the list action plugins take a list of managed list plugins in their schema, so all operation can be used on multiple plugins at the same time:
@@ -539,49 +539,49 @@ You can always get an up-to-date overview of the available search plugins by usi
 ### Internal
 
 ```{plugintable}
-lists/entry_list: Search in an `entry_list`
-searches/flexget_archive: Searches within previously archived entries
+entry_list: Search in an `entry_list`
+flexget_archive: Searches within previously archived entries
 ```
 
 ### General
 
 ```{plugintable}
-searches/search_rss: Generates query based rss feeds
-searches/torznab: Generates query based torznab
+search_rss: Generates query based rss feeds
+torznab: Generates query based torznab
 ```
 
 ### Public
 
 ```{plugintable}
-searches/1337x: Search [1337x.to](https://1337x.to/)
-searches/argenteam: Generates entries from [www.argenteam.net](http://www.argenteam.net/)
-searches/descargas2020: Generates entries from [descargas2020.com](http://descargas2020.com)
-searches/divxatope: Generates entries from [divxatope.com](http://divxatope.com/)
+1337x: Search [1337x.to](https://1337x.to/)
+argenteam: Generates entries from [www.argenteam.net](http://www.argenteam.net/)
+descargas2020: Generates entries from [descargas2020.com](http://descargas2020.com)
+divxatope: Generates entries from [divxatope.com](http://divxatope.com/)
 eztv: Searches EZTV by IMDB ID
-searches/gazelle: Generates entries from gazelle-based websites like the now-defunct what.cd
-searches/nyaa: Generates entries from [nyaa.si](http://nyaa.si/)
-searches/limetorrents: Generates entries from limetorrents.cc
-searches/piratebay: Generates entries from [thepiratebay](http://thepiratebay.gl/)
-searches/solidtorrents: Generates entries from [solidtorrents](http://solidtorrents.net/)
+gazelle: Generates entries from gazelle-based websites like the now-defunct what.cd
+nyaa: Generates entries from [nyaa.si](http://nyaa.si/)
+limetorrents: Generates entries from limetorrents.cc
+piratebay: Generates entries from [thepiratebay](http://thepiratebay.gl/)
+solidtorrents: Generates entries from [solidtorrents](http://solidtorrents.net/)
 ```
 
 ### Private
 
 ```{plugintable}
-searches/alpharatio: Searches torrent site AlphaRatio
-searches/awesomehd: Searches torrent site AwesomeHD
-searches/btn: Searches torrent site BTN
-searches/cpasbien: Generates entries from [cpasbien.pw](http://www.cpasbien.pw/)
-searches/fuzer: Searches torrent site [Fuzer](https://www.fuzer.me/)
-searches/iptorrents: Generates entries from [iptorrents.com](http://iptorrents.com)
-searches/filelist_api: Searches torrent site Filelist
-searches/morethantv: Generates entries from [morethan.tv](http://morethan.tv) (mtv)
-searches/newznab: Generates entries from [newznab.com](http://newznab.com)
-searches/gazelle: Generates entries from [NWCD](https://notwhat.cd/) and [RED](https://redacted.ch/)
-searches/passthepopcorn: Searches torrent site PassThePopcorn
-searches/ptn: Searches torrent site PtN
-searches/torrentday: Generates entries from torrentday.com
-searches/torrentleech: Generates entries from [torrentleech.org](http://torrentleech.org/)
+alpharatio: Searches torrent site AlphaRatio
+awesomehd: Searches torrent site AwesomeHD
+btn: Searches torrent site BTN
+cpasbien: Generates entries from [cpasbien.pw](http://www.cpasbien.pw/)
+fuzer: Searches torrent site [Fuzer](https://www.fuzer.me/)
+iptorrents: Generates entries from [iptorrents.com](http://iptorrents.com)
+filelist_api: Searches torrent site Filelist
+morethantv: Generates entries from [morethan.tv](http://morethan.tv) (mtv)
+newznab: Generates entries from [newznab.com](http://newznab.com)
+gazelle: Generates entries from [NWCD](https://notwhat.cd/) and [RED](https://redacted.ch/)
+passthepopcorn: Searches torrent site PassThePopcorn
+ptn: Searches torrent site PtN
+torrentday: Generates entries from torrentday.com
+torrentleech: Generates entries from [torrentleech.org](http://torrentleech.org/)
 ```
 
 ## Daemon
@@ -589,8 +589,8 @@ searches/torrentleech: Generates entries from [torrentleech.org](http://torrentl
 These plugins are specifically for when FlexGet is being used in daemon mode. They differ from the other plugins documented here, in that they should be configured at the root of your config. Not inside any tasks or templates.
 
 ```{plugintable}
-daemon/scheduler: Executes tasks with a given interval or schedule while daemon is running.
-daemon/irc: Connect a bot to an IRC channel and act on tracker announcements.
+scheduler: Executes tasks with a given interval or schedule while daemon is running.
+irc: Connect a bot to an IRC channel and act on tracker announcements.
 ```
 
 ## Third-party plugins

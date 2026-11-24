@@ -8,21 +8,21 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ## Configuration
 
-| Option      | Type    | Description                                                                                                                                                     | Default                                  |
-| ----------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| **api_key** | text    | User's API key. **Required.**                                                                                                                                   |                                          |
-| device      | text    | Device ID. Can also be a list. Can not select together with `group`                                                                                             |                                          |
-| device_name | text    | Device name. Can also be a list.                                                                                                                                |                                          |
-| group       | text    | Sepcifed device group to send notification to. One of `all`, `android`, `chrome`, `windows10`, `phone`, `tablet` or `pc`. can not select together with `device` | `all`                                    |
-| url         | URL     | Notification URL                                                                                                                                                | Gets default from <plugin:notify> plugin |
-| icon        | URL     | Notification icon                                                                                                                                               |                                          |
-| sms_number  | text    | Send an SMS to this number using device (in addition to regular notification). Will use `message` as SMS body                                                   |                                          |
-| priority    | numeric | Sets notification priority. Can be between -2 and 2.                                                                                                            |                                          |
+| Option      | Type    | Description                                                                                                                                                     | Default                                              |
+| ----------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| **api_key** | text    | User's API key. **Required.**                                                                                                                                   |                                                      |
+| device      | text    | Device ID. Can also be a list. Can not select together with `group`                                                                                             |                                                      |
+| device_name | text    | Device name. Can also be a list.                                                                                                                                |                                                      |
+| group       | text    | Sepcifed device group to send notification to. One of `all`, `android`, `chrome`, `windows10`, `phone`, `tablet` or `pc`. can not select together with `device` | `all`                                                |
+| url         | URL     | Notification URL                                                                                                                                                | Gets default from [`notify`](/plugins/notify) plugin |
+| icon        | URL     | Notification icon                                                                                                                                               |                                                      |
+| sms_number  | text    | Send an SMS to this number using device (in addition to regular notification). Will use `message` as SMS body                                                   |                                                      |
+| priority    | numeric | Sets notification priority. Can be between -2 and 2.                                                                                                            |                                                      |
 
 ### Examples
 
 :::{warning}
-Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the [`notify`](/plugins/notify) plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

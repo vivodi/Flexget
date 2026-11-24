@@ -80,7 +80,7 @@ from_emby: Creates entries from emby's watched list, favorites, libraries or pla
 from_imdb: Produce entries based on an IMDB person, company or character
 from_piratebay: Produce entries based on piratebay api.
 kitsu: Produce Entries based on your  [Kitsu.io](http://kitsu.io) libraries.
-imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).<br> **Note:** This plugin does not currently work, look into <plugin:imdb_watchlist>
+imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).<br> **Note:** This plugin does not currently work, look into [`imdb_watchlist`](/plugins/imdb_watchlist)
 filmweb_watchlist: Use your Filmweb watchlist as an input
 imdb_watchlist: Use you IMDB watchlist as an input
 letterboxd: Create entries for movies on any public [Letterboxd](http://letterboxd.com) list
@@ -123,13 +123,14 @@ medusa: Produce entries from Medusa's show list
 Input plugins that will generate entries based on preexisting data in FlexGet.
 
 ```{plugintable}
+backlog: Keeps task entries in a temporary backlog and re-injects them on subsequent executions. [Builtin](/guide/builtin)
 configure_series: Configures the series plugin with all the shows given by any input plugin (eg. filesystem, rss).
 discover: Produce entries from search results.
-from_digest: Outputs entries which have been collected by the <plugin:digest> plugin.
+from_digest: Outputs entries which have been collected by the [`digest`](/plugins/digest) plugin.
 from_task: Runs another task and outputs accepted entries from that task.
 mock: Generates simulated entries from predefined titles and fields to debug and test task pipelines without fetching external sources.
-next_series_episodes: Emits the next episode needed for each series configured in the series plugin. Useful for example with <plugin:discover>.
-next_series_seasons: Emits the next season needed for each series configured in the series plugin. Useful for example with <plugin:discover>.
+next_series_episodes: Emits the next episode needed for each series configured in the series plugin. Useful for example with [`discover`](/plugins/discover).
+next_series_seasons: Emits the next season needed for each series configured in the series plugin. Useful for example with [`discover`](/plugins/discover).
 inputs: Configure the same input plugin multiple times in one task.
 entry_list: Use or add entries to a custom made entry list. [Managed list](/plugins/index.md#managed-list)
 movie_list: Use or add entries to a custom made movie list. [Managed list](/plugins/index.md#managed-list)
@@ -178,7 +179,7 @@ pending_approval: Store entries in local cache until manually approved via CLI o
 remember_rejected: Remember rejections and reject them in future runs.
 require_field: Reject entries that do not have the specified fields.
 seen_movies: Rejects already downloaded movies (detected by imdb-link).
-seen: Reject already downloaded entries. [Builtin](/guide/index)
+seen: Reject already downloaded entries. [Builtin](/guide/builtin)
 unique: Accept/Reject entries with duplicate fields, except for the first item.
 ```
 
@@ -190,7 +191,7 @@ Filters based specifically for torrents
 content_filter: Reject based on filenames within torrents.
 magnets: Rejects entries with only magnet links.
 private_torrents: Reject private or public torrents.
-seen_info_hash: Rejects already downloaded torrents (detected by torrent info hash). [Builtin](/guide/index)
+seen_info_hash: Rejects already downloaded torrents (detected by torrent info hash). [Builtin](/guide/builtin)
 torrent_alive: Reject any torrents that do not have an active tracker with seeds.
 ```
 
@@ -265,7 +266,7 @@ First, configure what notifications should be sent for a given task:
 notify: Configure what notifications should be sent for a given task.
 ```
 
-Then, choose one or more of the following notifier plugins in the `via` configuration option of the <plugin:notify> plugin to deliver the messages:
+Then, choose one or more of the following notifier plugins in the `via` configuration option of the [`notify`](/plugins/notify) plugin to deliver the messages:
 
 ```{plugintable}
 bark: Send a [Bark](https://github.com/Finb/Bark/blob/master/README.en.md) notification
@@ -303,7 +304,7 @@ Use accepted entries as an input for various FlexGet plugins such as add to movi
 
 ```{plugintable}
 digest: Collects entries from tasks to be combined into another task (usually for notification.)
-series_remove: Remove accepted series \ episodes from the <plugin:series> plugin
+series_remove: Remove accepted series \ episodes from the [`series`](/plugins/series/index) plugin
 set_series_begin: Set the first episode to download for series.
 list_add: Use this plugin to add accepted entries to another list plugin.
 list_remove: Use this plugin to remove accepted entries from another list plugin.
@@ -319,7 +320,7 @@ decompress: Extract Zip and RAR files.
 delete: Delete local files.
 download: Download passed entries into given path.
 exec: Executes commands on entries.
-ftp_download: Download entries retrieved from <plugin:ftp_list>
+ftp_download: Download entries retrieved from [`ftp_list`](/plugins/ftp_list)
 move: Move local files.
 sftp_download: Download files from an SFTP server
 sftp_upload: Upload files to an SFTP server
@@ -379,7 +380,7 @@ path_by_ext: Change (download) path based on file-type (extension).
 path_by_space: Select a path based on disk stats
 remove_trackers: Remove trackers from a torrent.
 set: Set 'path' or other info per task. Can be dynamic per entry.
-torrent: Parse torrent files, populate `torrent`, `torrent_info_hash` and `filename` field, and writes back any modifications made by other plugins
+torrent: Parse torrent files, populate `torrent`, `torrent_info_hash` and `filename` field, and writes back any modifications made by other plugins [Builtin](/guide/builtin)
 ```
 
 ### Data operations
@@ -456,7 +457,7 @@ parameterize: Allows the config for an input plugin to be parameterized using an
 priority: Change task execution order.
 plugin_priority: Change plugin priorities.
 reorder_quality: Reorder [qualities](/guide/qualities) to make one quality better or worse than another.
-retry_failed: Save failed entries so they can be retried. [Builtin](/guide/index)
+retry_failed: Save failed entries so they can be retried. [Builtin](/guide/builtin)
 run_task: Trigger execution of another task.
 variables: Replace specific jinja2 values in config before executing tasks.
 sequence: Allows the same plugin to be configured multiple times in a task.
@@ -528,7 +529,7 @@ Want to create or convert an existing plugin to a managed list plugin? See [deve
 
 ## Search
 
-FlexGet provides framework for querying searches from supported sites. These cannot be used directly in a task, but can be used with the <plugin:urlrewrite_search> & <plugin:discover> plugins where they act like options for their parent plugins. This section lists these options and gives a brief description of their function.
+FlexGet provides framework for querying searches from supported sites. These cannot be used directly in a task, but can be used with the [`urlrewrite_search`](/plugins/urlrewrite_search) & [`discover`](/plugins/discover) plugins where they act like options for their parent plugins. This section lists these options and gives a brief description of their function.
 
 :::{warning}
 This list is very possibly out of date, it is maintained infrequently.

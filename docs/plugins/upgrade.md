@@ -69,7 +69,7 @@ tasks:
       propers: yes
 ```
 
-### Example with <plugin:timeframe>
+### Example with [`timeframe`](/plugins/timeframe)
 
 In this example the first task will download episodes for existing series on the filesystem. It will wait for 720p for 6 hours if not accept what ever quality is available.
 

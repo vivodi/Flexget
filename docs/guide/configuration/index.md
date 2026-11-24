@@ -41,11 +41,11 @@ The first path containing a config file will be used. Creating the `~/.flexget/`
 In YAML, indentation is crucially important. Most of your time will be spent with keys that are indented at least two spaces. Following are the top-level keys. In other words, these are never indented.
 
 - `tasks`
-- `templates` (see [plugin](plugin:template))
-- `schedule` (see [plugin](plugin:scheduler))
+- `templates` (see [plugin](/plugins/template))
+- `schedule` (see [plugin](/plugins/scheduler))
 - `web_server` (see [Web UI](/guide/web-ui/index))
-- `variables` (see [plugin](plugin:variables))
-- `irc` (see [plugin](plugin:irc))
+- `variables` (see [plugin](/plugins/variables))
+- `irc` (see [plugin](/plugins/irc))
 
 Everything else in FlexGet is indented under one of the above keys. For example, your tasks are placed under `tasks`, and plugins are placed within those tasks.
 
@@ -68,7 +68,7 @@ This line defining the task name (`test-task`) also ends with a colon, which mea
 
 The contents of an individual task are always [plugins](/plugins/index). There are three main types of plugins we normally want in a task, an [input](/plugins/index.md#input) (where do you want FlexGet to look for things?), a [filter](/plugins/index.md#filter) (which of those things do you want?), and an [output](/plugins/index.md#output) (what do you want FlexGet to do with those things?).
 
-Let's start by adding an input plugin to our task, `test-task`. In this case we will use the <plugin:rss> plugin as our input. The indentation of rss is increased and means that it belongs to the `test-task`.
+Let's start by adding an input plugin to our task, `test-task`. In this case we will use the [`rss`](/plugins/rss) plugin as our input. The indentation of rss is increased and means that it belongs to the `test-task`.
 
 ```yaml
 tasks:
@@ -90,7 +90,7 @@ tasks:
 
 Our input plugin will create an entry for every item that comes into the RSS feed, but we still need to tell FlexGet which of those items we want.
 
-We do this with a [filter](/plugins/index.md#filter) plugin. One of the most common is the <plugin:series> plugin, so we will configure that here. This plugin will belong to our `test-task` so we remain at the same indentation level, two more spaces than `test-task`.
+We do this with a [filter](/plugins/index.md#filter) plugin. One of the most common is the [`series`](/plugins/series/index) plugin, so we will configure that here. This plugin will belong to our `test-task` so we remain at the same indentation level, two more spaces than `test-task`.
 
 ```yaml
 tasks:
@@ -99,7 +99,7 @@ tasks:
     series:
 ```
 
-Now we must consult the <plugin:series> wiki page to determine how to configure the series plugin. There are two formats the series plugin configuration can take; we will stick with the simple one in this tutorial. (Eventually, you may want to switch to the [grouped format](plugin:series/per-group-settings).)
+Now we must consult the [`series`](/plugins/series/index) wiki page to determine how to configure the series plugin. There are two formats the series plugin configuration can take; we will stick with the simple one in this tutorial. (Eventually, you may want to switch to the [grouped format](/plugins/series/per-group-settings).)
 
 In the simple format, the series plugin just takes a list of the series you want. Since our last line ended with a colon, we go to the next line with two more spaces. Each item in our list will be at this same indentation level, and start with `- ` (dash followed by a space), as such: <!-- rumdl-disable-line MD038 -->
 
@@ -124,7 +124,7 @@ tasks:
 
 Since we are defining options for this show, we ended the line with a colon. This normally means we define the options on the next line with two more spaces.
 
-There is a slight exception when defining options for a list item, in that we have to go two spaces from the start of the word on the previous line, for a total of four spaces. Here we will define the [`quality`](plugin:series/quality) option of the series plugin to only allow 720p copies of this show to be downloaded.
+There is a slight exception when defining options for a list item, in that we have to go two spaces from the start of the word on the previous line, for a total of four spaces. Here we will define the [`quality`](/plugins/series/quality) option of the series plugin to only allow 720p copies of this show to be downloaded.
 
 ```yaml
 tasks:
@@ -138,7 +138,7 @@ tasks:
 
 Now that we have an input and a filter plugin, we need to tell FlexGet what we want to do with the entries that are accepted by our filter. We do this with an [output plugin](/plugins/index.md#output).
 
-One common output plugin is the <plugin:download> plugin, which we could use to save our items to a watch directory for a bittorrent or nzb client. (If you are using <plugin:deluge> or <plugin:transmission> you may want to consider using its dedicated output plugin instead.)
+One common output plugin is the [`download`](/plugins/download) plugin, which we could use to save our items to a watch directory for a bittorrent or nzb client. (If you are using [`deluge`](/plugins/deluge) or [`transmission`](/plugins/transmission) you may want to consider using its dedicated output plugin instead.)
 
 ```yaml
 tasks:
@@ -153,7 +153,7 @@ tasks:
 
 Note in the above example, this is the first time we have unindented (moved the text back towards the left side of the screen). Since `download` is a plugin of its own and it doesn't belong to `series`, but rather to our `test-task`, it's moved back to line up with `series` and `rss`.
 
-The <plugin:download> plugin also has a simple configuration option, in which we just define the path where we would like FlexGet to save our content.
+The [`download`](/plugins/download) plugin also has a simple configuration option, in which we just define the path where we would like FlexGet to save our content.
 
 ```yaml
 tasks:
@@ -179,8 +179,8 @@ Check out [this page](still-confused-yaml) if you are still confused about YAML 
 ## Common misconceptions
 
 - Plugin order doesn't matter. You can list them in any order you like. The most logical order would be `inputs` > `filters` > `outputs`.
-- Task order doesn't matter. Tasks are executed in a seemingly random order. Use the <plugin:priority> plugin to prioritize tasks when necessary.
-- With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as <plugin:sequence> plugin and <plugin:inputs> plugin can be used to overcome this when necessary.
+- Task order doesn't matter. Tasks are executed in a seemingly random order. Use the [`priority`](/plugins/priority) plugin to prioritize tasks when necessary.
+- With very few exceptions, you cannot use plugins more than once in a single task. This limitation was chosen because it allows simpler syntax in the configuration file. Some plugins such as [`sequence`](/plugins/sequence) plugin and [`inputs`](/plugins/inputs) plugin can be used to overcome this when necessary.
 
 ## Tips
 

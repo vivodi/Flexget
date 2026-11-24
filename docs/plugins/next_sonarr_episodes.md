@@ -2,7 +2,7 @@
 
 This plugin creates an [Entry](/guide/entry) for the first missing episode for every show as defined in [Sonarr](http://sonarr.tv) .
 
-This plugin can be used in combination with several plugins, like <plugin:discover> to search for new episodes to download, or <plugin:set_series_begin> to reset the first episode for configured series, and so on.
+This plugin can be used in combination with several plugins, like [`discover`](/plugins/discover) to search for new episodes to download, or [`set_series_begin`](/plugins/set_series_begin) to reset the first episode for configured series, and so on.
 
 ## Plugin Settings
 
@@ -24,7 +24,7 @@ The following settings are optional:
 
 ### Example: set_series_begin plugin
 
-This example shows how the next_sonarr_episodes plugin could be used with the <plugin:set_series_begin> plugin in order to set the first episode for all monitored and running shows as defined in [Sonarr](http://sonarr.tv):
+This example shows how the next_sonarr_episodes plugin could be used with the [`set_series_begin`](/plugins/set_series_begin) plugin in order to set the first episode for all monitored and running shows as defined in [Sonarr](http://sonarr.tv):
 
 ```yaml
 set-series-begin-from-sonarr:
@@ -39,7 +39,7 @@ set-series-begin-from-sonarr:
 
 ### Example: discover_plugin
 
-This example shows how the next_sonarr_episodes plugin could be used with the <plugin:discover> plugin in order to download the first missing episode for all monitored and running shows as defined in [Sonarr](http://sonarr.tv):
+This example shows how the next_sonarr_episodes plugin could be used with the [`discover`](/plugins/discover) plugin in order to download the first missing episode for all monitored and running shows as defined in [Sonarr](http://sonarr.tv):
 
 ```yaml
 discover-tv-from-sonarr:

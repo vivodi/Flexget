@@ -1,6 +1,6 @@
 # `movie-list`
 
-View and manage [movie lists](plugin:movie_list).
+View and manage [movie lists](/plugins/movie_list).
 
 ## Sub-commands
 

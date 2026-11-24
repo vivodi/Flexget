@@ -37,5 +37,5 @@ The following entry fields are set by default on input.
 - path
 
 :::{seealso}
-This plugin is almost always used in conjunction with <plugin:rtorrent>.
+This plugin is almost always used in conjunction with [`rtorrent`](/plugins/rtorrent).
 :::

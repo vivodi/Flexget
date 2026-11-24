@@ -1,6 +1,6 @@
 # Manage series and multiple feeds easily with a template
 
-With <plugin:template> plugin you can avoid having to duplicate configuration in multiple tasks. This can be adapted for movies, comics etc. easily. See <plugin:template> documentation for more tips.
+With [`template`](/plugins/template) plugin you can avoid having to duplicate configuration in multiple tasks. This can be adapted for movies, comics etc. easily. See [`template`](/plugins/template) documentation for more tips.
 
 ```yaml
 templates:
@@ -21,6 +21,6 @@ tasks:
     template: tv
 ```
 
-Uses plugins: <plugin:template>, <plugin:rss>, <plugin:series>, <plugin:exists_series>, <plugin:download>
+Uses plugins: [`template`](/plugins/template), [`rss`](/plugins/rss), [`series`](/plugins/series/index), [`exists_series`](/plugins/exists_series), [`download`](/plugins/download)
 
 [Back to The Cookbook](/cookbook/index)

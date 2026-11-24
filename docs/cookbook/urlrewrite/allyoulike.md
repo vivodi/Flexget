@@ -26,4 +26,4 @@ exec:
   - echo autoStart=TRUE >> "~/.flexget/folderwatch/{{title}}.crawljob"
 ```
 
-In addition you will need to add a filtering plugin such as <plugin:list_match> or <plugin:series> to filter which content you actually want to download.
+In addition you will need to add a filtering plugin such as [`list_match`](/plugins/list_match) or [`series`](/plugins/series/index) to filter which content you actually want to download.

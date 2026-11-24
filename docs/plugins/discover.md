@@ -36,7 +36,7 @@ An overview of available [search plugins](/plugins/index.md#search) can be found
 
 ### Reruns
 
-When using <plugin:next_series_episodes> as an input for `discover` it will attempt to retrieve new episodes until it fails to find more (up to 100 runs). The number of reruns can be limited with <plugin:max_reruns> plugin.
+When using [`next_series_episodes`](/plugins/next_series_episodes) as an input for `discover` it will attempt to retrieve new episodes until it fails to find more (up to 100 runs). The number of reruns can be limited with [`max_reruns`](/plugins/max_reruns) plugin.
 
 ## Examples
 
@@ -52,11 +52,11 @@ series:
   - name
 ```
 
-Requires <plugin:series> configuration or <plugin:configure_series> in the task.
+Requires [`series`](/plugins/series/index) configuration or [`configure_series`](/plugins/configure_series) in the task.
 
 ### Search movie list
 
-This example would produce results from the piratebay search engine based on the movies in the list `movies` (default name) in the <plugin:movie_list> plugin. It will only search for movies that have a release date that is no more than 30 days in the future.
+This example would produce results from the piratebay search engine based on the movies in the list `movies` (default name) in the [`movie_list`](/plugins/movie_list) plugin. It will only search for movies that have a release date that is no more than 30 days in the future.
 
 ```yaml
 tasks:
@@ -92,4 +92,4 @@ discover:
     - any supported search plugin
 ```
 
-See <plugin:list_match> and <plugin:movie_list> for further information.
+See [`list_match`](/plugins/list_match) and [`movie_list`](/plugins/movie_list) for further information.

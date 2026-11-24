@@ -1,6 +1,6 @@
 # `pending-list`
 
-View and manage [pending lists](plugin:pending_list).
+View and manage [pending lists](/plugins/pending_list).
 
 ## Sub-commands
 

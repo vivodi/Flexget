@@ -63,7 +63,7 @@ tasks:
 
 ### Example with custom identifier
 
-The <plugin:metainfo_series> and <plugin:metainfo_movie> plugins will, by default, set an identifier.
+The [`metainfo_series`](/plugins/metainfo_series) and [`metainfo_movie`](/plugins/metainfo_movie) plugins will, by default, set an identifier.
 
 You can override the format using [Jinja Templates](/guide/jinja).
 
@@ -75,7 +75,7 @@ tasks:
       wait: 1 day
 ```
 
-### Example with <plugin:upgrade>
+### Example with [`upgrade`](/plugins/upgrade)
 
 In this example, the first task will download episodes for existing series on the filesystem. It will wait for 720p for 6 hours if not accept what ever quality is available.
 

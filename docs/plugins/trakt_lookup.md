@@ -1,7 +1,7 @@
 # Trakt Lookup
 
 This plugin returns series information from Trakt.tv. The name of the series usually has to be VERY close to what's shown on Trakt.\
-If you are having problems returning the correct information for a show, please add the `tvdb_id` to the series using the [set](plugin:series/set) plugin.
+If you are having problems returning the correct information for a show, please add the `tvdb_id` to the series using the [set](/plugins/series/set) plugin.
 
 :::{note}
 Please see [Trakt Authentication](/guide/trakt.md/#trakt-authentication) for how to authorize Flexget to access your private Trakt.tv account.
@@ -146,7 +146,7 @@ trakt_lookup:
 
 ### Set filename
 
-The most common uses we'll see are using it for <plugin:make_rss> and making pretty filenames using <plugin:set> to set `content_filename` in the <plugin:deluge>. The 'default' jinja filter is used to insert 'Unknown' if trakt_lookup fails to get an entry field.
+The most common uses we'll see are using it for [`make_rss`](/plugins/make_rss) and making pretty filenames using [`set`](/plugins/set) to set `content_filename` in the [`deluge`](/plugins/deluge). The 'default' jinja filter is used to insert 'Unknown' if trakt_lookup fails to get an entry field.
 
 ```yaml
 trakt_lookup: yes

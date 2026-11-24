@@ -15,4 +15,4 @@ tasks:
     download: /path/to/torrents/
 ```
 
-Uses plugins: <plugin:regexp>,<plugin:download>
+Uses plugins: [`regexp`](/plugins/regexp),[`download`](/plugins/download)

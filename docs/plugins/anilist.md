@@ -1,6 +1,6 @@
 # AniList
 
-This plugin produces an [entry](/guide/entry) for each item on a user's [AniList](https://anilist.co) list. It can be used as a source for the <plugin:configure_series> plugin.
+This plugin produces an [entry](/guide/entry) for each item on a user's [AniList](https://anilist.co) list. It can be used as a source for the [`configure_series`](/plugins/configure_series) plugin.
 
 **Notes:**
 
@@ -47,7 +47,7 @@ Will try to populate the following fields for its entries:
 
 ### Add to list
 
-This example adds a user's `anilist` entries using all the default values to a custom [entry-list](plugin:entry_list) for further processing by other tasks.
+This example adds a user's `anilist` entries using all the default values to a custom [entry-list](/plugins/entry_list) for further processing by other tasks.
 
 ```yaml
 anilist: <<username>>
@@ -57,7 +57,7 @@ list_add:
 
 ### Autoconfigure series
 
-This example shows use of `anilist` together with <plugin:configure_series> to download episodes of anime the user is currently watching and is airing either now or in the future.
+This example shows use of `anilist` together with [`configure_series`](/plugins/configure_series) to download episodes of anime the user is currently watching and is airing either now or in the future.
 
 ```yaml
 configure_series:

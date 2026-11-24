@@ -2,7 +2,7 @@
 
 Sleep during the specified task execution phase.
 
-(Setting limits on how often requests can be sent to a particular domain should be with the <plugin:domain_delay> plugin.)
+(Setting limits on how often requests can be sent to a particular domain should be with the [`domain_delay`](/plugins/domain_delay) plugin.)
 
 ## Phase Order
 
@@ -28,7 +28,7 @@ The phase during which each plugin operates can be seen by running the following
 $ flexget plugins
 ```
 
-This list also shows the priority a plugin has set by default in each phase. (See below for more about using <plugin:plugin_priority> in combination with this plugin.)
+This list also shows the priority a plugin has set by default in each phase. (See below for more about using [`plugin_priority`](/plugins/plugin_priority) in combination with this plugin.)
 
 ## Configuration
 
@@ -50,7 +50,7 @@ sleep:
 
 Priority determines which order plugins execute in, ranging from 255 (earliest) to -255 (latest).
 
-As an example, the <plugin:set> plugin has a priority number of 128 during the metainfo phase. Most, if not all, other plugins running during this phase have a lower number for priority, which means they run later. You can change the priority of plugins using <plugin:plugin_priority>, which may be needed in combination with this task.
+As an example, the [`set`](/plugins/set) plugin has a priority number of 128 during the metainfo phase. Most, if not all, other plugins running during this phase have a lower number for priority, which means they run later. You can change the priority of plugins using [`plugin_priority`](/plugins/plugin_priority), which may be needed in combination with this task.
 
 By default, the sleep plugin has a priority of 255 in all phases, meaning it will run at the beginning of the phase during which it is set to run. However, you may need to delay execution of a phase between two plugins that run during that phase.
 
@@ -58,7 +58,7 @@ Imagine a scenario with two output plugins - one that modifies the stored locati
 
 ### Example
 
-A sample configuration for the above scenario is listed below, and uses <plugin:deluge> and <plugin:aria2>, which are both output plugins. Deluge is a torrent client, and aria2 is a download manager. This example gets a list of torrents from Deluge, changes their file locations, and then passes the new locations to aria2. The sleep plugin is used to ensure enough time has passed between issuing the move command in Deluge and giving the new paths to aria2. The default priority for deluge is 135, for aria2 is 128, and for sleep is 255. Therefore, the priority of sleep is changed to 129, so it will run between them.
+A sample configuration for the above scenario is listed below, and uses [`deluge`](/plugins/deluge) and [`aria2`](/plugins/aria2), which are both output plugins. Deluge is a torrent client, and aria2 is a download manager. This example gets a list of torrents from Deluge, changes their file locations, and then passes the new locations to aria2. The sleep plugin is used to ensure enough time has passed between issuing the move command in Deluge and giving the new paths to aria2. The default priority for deluge is 135, for aria2 is 128, and for sleep is 255. Therefore, the priority of sleep is changed to 129, so it will run between them.
 
 ```yaml
 from_deluge:

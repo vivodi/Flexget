@@ -74,7 +74,7 @@ templates:
 
 **config.yml** - feeds section:
 
-Thanks to user gazpachoking and his patch in r1367 we can now use Plugin/<plugin:set> to set the path for each entry in feed manage-series and manage-series-remote.
+Thanks to user gazpachoking and his patch in r1367 we can now use Plugin/[`set`](/plugins/set) to set the path for each entry in feed manage-series and manage-series-remote.
 
 ```yaml
 feeds:
@@ -211,7 +211,7 @@ feeds:
       active: False
 ```
 
-Uses plugins: <plugin:template>, <plugin:email>, <plugin:transmission>, `adv_exec`, <plugin:exists_series>, <plugin:series>, <plugin:quality>, <plugin:html>, <plugin:rss>, <plugin:filesystem>, <plugin:manipulate>
+Uses plugins: [`template`](/plugins/template), [`email`](/plugins/email), [`transmission`](/plugins/transmission), `adv_exec`, [`exists_series`](/plugins/exists_series), [`series`](/plugins/series/index), [`quality`](/plugins/quality), [`html`](/plugins/html), [`rss`](/plugins/rss), [`filesystem`](/plugins/filesystem), [`manipulate`](/plugins/manipulate)
 
 [Back to The Cookbook/Series](/cookbook/series/index)
 

@@ -24,4 +24,4 @@ list_remove:
       type: movies
 ```
 
-Uses: <plugin:trakt_list>, <plugin:accept_all>
+Uses: [`trakt_list`](/plugins/trakt_list), [`accept_all`](/plugins/accept_all)

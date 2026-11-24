@@ -1,6 +1,6 @@
 # Set torrent client download path from series name
 
-When using a bittorrent client plugin as your output plugin, (<plugin:deluge> or <plugin:transmission>,) you can <plugin:set> the `path` field of an entry to control where the client will save the content (the set plugin is also available as a per series option). This, combined with [jinja formatting](/guide/jinja) allows all series to be easily downloaded to separate series and season folders. This recipe uses the transmission plugin, but that can easily be replaced with the deluge plugin.
+When using a bittorrent client plugin as your output plugin, ([`deluge`](/plugins/deluge) or [`transmission`](/plugins/transmission),) you can [`set`](/plugins/set) the `path` field of an entry to control where the client will save the content (the set plugin is also available as a per series option). This, combined with [jinja formatting](/guide/jinja) allows all series to be easily downloaded to separate series and season folders. This recipe uses the transmission plugin, but that can easily be replaced with the deluge plugin.
 
 ```yaml
 tasks:
@@ -20,4 +20,4 @@ tasks:
     transmission: yes
 ```
 
-Uses plugins: <plugin:rss>, <plugin:series>, <plugin:set>, <plugin:transmission>
+Uses plugins: [`rss`](/plugins/rss), [`series`](/plugins/series/index), [`set`](/plugins/set), [`transmission`](/plugins/transmission)

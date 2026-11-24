@@ -1,6 +1,6 @@
 # Disable
 
-This plugin can be used to disable a plugin which you have included via the <plugin:template> or <plugin:include> plugin, as well as to disable [builtin](/guide/index) plugins.
+This plugin can be used to disable a plugin which you have included via the [`template`](/plugins/template) or [`include`](/plugins/include) plugin, as well as to disable [builtin](/guide/index) plugins.
 
 ## Configuration
 
@@ -25,7 +25,7 @@ tasks:
       .
 ```
 
-Task nzbs uses all other configuration from template movies but removes the download plugin and instead uses <plugin:sabnzbd>.
+Task nzbs uses all other configuration from template movies but removes the download plugin and instead uses [`sabnzbd`](/plugins/sabnzbd).
 
 ## Example (disabling builtin plugins)
 
@@ -35,7 +35,7 @@ Disables all builtins:
 disable: builtins
 ```
 
-Disables the <plugin:seen> and <plugin:seen_info_hash> builtins:
+Disables the [`seen`](/plugins/seen) and [`seen_info_hash`](/plugins/seen_info_hash) builtins:
 
 ```yaml
 disable:

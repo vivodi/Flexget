@@ -1,6 +1,6 @@
 # Begin
 
-If you already have part of a show and need to specify where FlexGet should begin downloading, it can be done using the `begin` option. This should be equal to the first episode you want FlexGet to accept. This may not be needed in most cases, since FlexGet will not skip forward and back seasons due to [tracking](tracking) functionality. If you are using `<plugin:next_series_episodes>` or `<plugin:next_series_seasons>`, those plugins will reference the `begin` episode if it's set. There are two ways to set this value: from config or from the CLI.
+If you already have part of a show and need to specify where FlexGet should begin downloading, it can be done using the `begin` option. This should be equal to the first episode you want FlexGet to accept. This may not be needed in most cases, since FlexGet will not skip forward and back seasons due to [tracking](tracking) functionality. If you are using `[`next_series_episodes`](/plugins/next_series_episodes)` or `[`next_series_seasons`](/plugins/next_series_seasons)`, those plugins will reference the `begin` episode if it's set. There are two ways to set this value: from config or from the CLI.
 
 ## Valid Values
 

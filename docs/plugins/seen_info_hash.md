@@ -14,7 +14,7 @@ seen_info_hash: local
 
 ## Turning Off
 
-To turn off this plugin on a particular task, you can either use the <plugin:disable> plugin, or configure it like this:
+To turn off this plugin on a particular task, you can either use the [`disable`](/plugins/disable) plugin, or configure it like this:
 
 ```yaml
 seen_info_hash: no

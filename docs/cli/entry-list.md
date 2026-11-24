@@ -1,6 +1,6 @@
 # `entry-list`
 
-View and manage [entry lists](plugin:entry_list).
+View and manage [entry lists](/plugins/entry_list).
 
 ## Sub-commands
 

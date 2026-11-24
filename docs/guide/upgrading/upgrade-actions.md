@@ -6,7 +6,7 @@ Starting from version 2.0.0 we are using semantic versioning, in the form that a
 
 ## **3.22.0** - 2026-10-08
 
-### <plugin:convert_magnet>
+### [`convert_magnet`](/plugins/convert_magnet)
 
 `force` config option is renamed to `fail_entry_on_error`.
 
@@ -17,19 +17,19 @@ Added support for Python 3.15.
 
 ## **3.20.0** - 2026-08-05
 
-### <plugin:subliminal>
+### [`subliminal`](/plugins/subliminal)
 
-The `hearing_impaired` option has been replaced by `subtitle_categories`. See the options of the <plugin:subliminal> plugin for details.
+The `hearing_impaired` option has been replaced by `subtitle_categories`. See the options of the [`subliminal`](/plugins/subliminal) plugin for details.
 
 ## **3.19.0** - 2026-03-05
 
-### <plugin:torznab>
+### [`torznab`](/plugins/torznab)
 
 Configuration option `website` was renamed to `url` to be inline with other plugins.
 
 ## **3.18.0** - 2025-08-27
 
-### [Emby lookup](plugin:emby_lookup)
+### [Emby lookup](/plugins/emby_lookup)
 
 All series fields have been renamed from the misspelled version of `series` without the trailing 's':
 
@@ -68,7 +68,7 @@ Added support for Python 3.14.
 
 ## **3.16.0** - 2025-05-18
 
-### <plugin:filesystem>
+### [`filesystem`](/plugins/filesystem)
 
 The `accessed`, `modified`, and `created` entry fields have been named to `atime`, `mtime`, and `ctime`. These fields may have different semantics on different OSs, so the friendly names were removed so as to not cause confusion.
 
@@ -84,7 +84,7 @@ Previously the series plugin would default to a target of `720p hdtv+` if timefr
 
 ## **3.13.0** - 2024-12-12
 
-### <plugin:telegram>
+### [`telegram`](/plugins/telegram)
 
 Telegram plugin now requires python-telegram-bot v21.9 or later. `pip install --upgrade python-telegram-bot`
 You can specify `chat_id` directly in the configuration file.
@@ -98,14 +98,14 @@ Python 3.8 has been EoL since June. Support for it has now been dropped. You'll 
 
 ## **3.11.42** - 2024-08-04
 
-### <plugin:telegram>
+### [`telegram`](/plugins/telegram)
 
 The `parse_mode: markdown` setting was updated to use [MarkdownV2](https://core.telegram.org/bots/api#markdownv2-style).
 The [legacy parse mode](https://core.telegram.org/bots/api#markdown-style) was moved to `parse_mode: markdown_legacy`
 
 ## **3.11.13** - 2024-01-27
 
-The <plugin:transmission> (and <plugin:from_transmission>) plugins now require `transmission-rpc` version 7.0.3 or greater. Run `pip install --upgrade transmission-rpc` from the environment where flexget is installed to upgrade.
+The [`transmission`](/plugins/transmission) (and [`from_transmission`](/plugins/from_transmission)) plugins now require `transmission-rpc` version 7.0.3 or greater. Run `pip install --upgrade transmission-rpc` from the environment where flexget is installed to upgrade.
 
 ## **3.11.0** – 2023-12-25
 
@@ -127,7 +127,7 @@ Python 3.7 has been EoL since June. Support for it has now been dropped. You'll 
 
 ### passthepopcorn login
 
-The <plugin:passthepopcorn> plugin has been fixed, but configs need to be updated to use the `apiuser` and `apikey` configuration rather than `username` and `password`.
+The [`passthepopcorn`](/plugins/passthepopcorn) plugin has been fixed, but configs need to be updated to use the `apiuser` and `apikey` configuration rather than `username` and `password`.
 
 ## **3.9.0** – 2023-08-17
 
@@ -147,11 +147,11 @@ More info in [the PR](https://github.com/Flexget/Flexget/pull/3802)
 
 ## **3.7.0** – 2023-05-09
 
-The <plugin:morethantv> plugin categories have been updated to match changes made at the site. They will need to be updated in your config to use the new categories.
+The [`morethantv`](/plugins/morethantv) plugin categories have been updated to match changes made at the site. They will need to be updated in your config to use the new categories.
 
 ## **3.6.0** – 2023-04-09
 
-The <plugin:transmission> (and <plugin:from_transmission>) plugins now require `transmission-rpc` version 4.1.4 or greater. Run `pip install --upgrade transmission-rpc` from the environment where flexget is installed to upgrade.
+The [`transmission`](/plugins/transmission) (and [`from_transmission`](/plugins/from_transmission)) plugins now require `transmission-rpc` version 4.1.4 or greater. Run `pip install --upgrade transmission-rpc` from the environment where flexget is installed to upgrade.
 
 ## **3.5.0** -- 2022-11-03
 
@@ -175,7 +175,7 @@ if:
 
 ## **3.1.154** -- 2021-11-23
 
-`imdb_list` plugin has been changed to use cookies to avoid issues with captcha. See updatad [wiki here](plugin:imdb_list#cookies) _Sorry, we missed this breaking change in the version system, we bumped to version 3.2 to retroactively document this breaking change._
+`imdb_list` plugin has been changed to use cookies to avoid issues with captcha. See updatad [wiki here](/plugins/imdb_list.md#cookies) _Sorry, we missed this breaking change in the version system, we bumped to version 3.2 to retroactively document this breaking change._
 
 ## **3.1.92** -- 2020-12-26
 
@@ -191,7 +191,7 @@ Python 2 support is dropped as Python 2 reaches EOL in Jan 1st 2020. The minimal
 
 ## **2.21.0** -- 2019.05.21
 
-Added new <plugin:limit> plugin which replaces limit option from older plugins (ie. trakt_list). Some are still backwards compatible.
+Added new [`limit`](/plugins/limit) plugin which replaces limit option from older plugins (ie. trakt_list). Some are still backwards compatible.
 
 ## **2.20.0** -- 2019.02.11
 
@@ -201,13 +201,13 @@ The `clean_transmission` plugin has been deprecated. The transmission plugin has
 
 `clean_transmission` is still available to use at the moment, but some of its internals had to be tweaked. If you do not immediately replace this plugin, make sure to do a `--test` run to ensure it still causes the behavior you expect.
 
-### <plugin:from_transmission>
+### [`from_transmission`](/plugins/from_transmission)
 
 The `onlycomplete` option default has been changed from `yes` to `no` in addition to being renamed `only_complete`. By default all entries loaded in transmission will be provided now.
 
 `from_transmission` also provides more information from transmission with entry fields prefixed with `transmission_`.
 
-### <plugin:transmission>
+### [`transmission`](/plugins/transmission)
 
 All multi-word options have been changed to have an underscore for consistency and readability. In addition, the spelling of 'honour' has been changed to match the spelling in transmission.
 
@@ -220,7 +220,7 @@ All multi-word options have been changed to have an underscore for consistency a
 | bandwidthpriority | bandwidth_priority                            |
 | hono**u**rlimits  | honor_limits<br/>* _note the spelling change_ |
 
-### <plugin:from_deluge>
+### [`from_deluge`](/plugins/from_deluge)
 
 The `keys` option has been removed. from_deluge now provides all fields from deluge with the `deluge_` prefix. Field names may vary slightly between deluge versions. Do a test run of your task to verify field names after the update:
 
@@ -230,7 +230,7 @@ $ flexget --test execute --tasks my_from_deluge_task --dump
 
 This will show all available field names and values which you can use to update your config appropriately.
 
-### <plugin:deluge>
+### [`deluge`](/plugins/deluge)
 
 All multi-word options have been changed to have an underscore for consistency and readability. `movedone` was changed to `move_completed_path` to align with deluge naming.
 
@@ -248,11 +248,11 @@ All multi-word options have been changed to have an underscore for consistency a
 
 ## **2.19.0** -- 2019.01.29
 
-Internal sorting of entries has been removed from both the <plugin:discover> and <plugin:series> plugins.
+Internal sorting of entries has been removed from both the [`discover`](/plugins/discover) and [`series`](/plugins/series/index) plugins.
 
 ### Series
 
-Formerly, the series plugin sorted by quality, and when multiple copies of an episode were available on a given run of a task, the highest quality would be chosen. Now that this internal sorting has been removed, the <plugin:sort_by> plugin can be used in the task to prioritize based on quality, or other metrics. To emulate the old behavior the following can be added to the task:
+Formerly, the series plugin sorted by quality, and when multiple copies of an episode were available on a given run of a task, the highest quality would be chosen. Now that this internal sorting has been removed, the [`sort_by`](/plugins/sort_by) plugin can be used in the task to prioritize based on quality, or other metrics. To emulate the old behavior the following can be added to the task:
 
 ```yaml
 sort_by:
@@ -286,8 +286,8 @@ The `form` plugin has been changed to use mechanicalsoup rather than mechanize. 
 
 ## **2.14.0** -- 2018.06.24
 
-- Configuration structure for the `irc_daemon` plugins `task_re` option has been modified to treat tasks with more than one pattern defined as an AND condition rather than OR. This requires modification of existing configurations to the new structure. More information with an example is available in the updated [`irc_daemon` plugin documentation](plugin:irc).
-- [`fuzer` search plugin](plugin:fuzer) was changed to accommodate site's usage of recaptcha.
+- Configuration structure for the `irc_daemon` plugins `task_re` option has been modified to treat tasks with more than one pattern defined as an AND condition rather than OR. This requires modification of existing configurations to the new structure. More information with an example is available in the updated [`irc_daemon` plugin documentation](/plugins/irc).
+- [`fuzer` search plugin](/plugins/fuzer) was changed to accommodate site's usage of recaptcha.
 
 ## **2.13.0** -- 2018.03.01
 
@@ -312,7 +312,7 @@ The following is a list of search plugins that have been removed due to site clo
 
 ### Subliminal
 
-The <plugin:subliminal> plugin has been changed to reject entries for which it cannot find all requested subtitle languages. Before this change, it would fail entries, but it was deemed counterintuitive.
+The [`subliminal`](/plugins/subliminal) plugin has been changed to reject entries for which it cannot find all requested subtitle languages. Before this change, it would fail entries, but it was deemed counterintuitive.
 
 In addition, single mode will now ignore existing subtitles if the languages do not match. This is the same behaviour as running subliminal manually via CLI.
 
@@ -328,10 +328,10 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 - [Notification system](/plugins/index.md#notifier-services-output) has been changed once more. Hopefully we worked most of the kinks out of the new system with this one.
 
-- Backwards compatibility with old system has been taken out; it wasn't working quite properly anyway. You cannot use the individual notifiers at task level anymore. You must use the <plugin:notify> plugin, which is also where message content is now configured.
+- Backwards compatibility with old system has been taken out; it wasn't working quite properly anyway. You cannot use the individual notifiers at task level anymore. You must use the [`notify`](/plugins/notify) plugin, which is also where message content is now configured.
 
 - `notify_task`, `notify_entries`, `notify_abort`:
-  - plugins removed and combined back into <plugin:notify> plugin, with subkeys `task`, `entries`, and `abort` subkeys
+  - plugins removed and combined back into [`notify`](/plugins/notify) plugin, with subkeys `task`, `entries`, and `abort` subkeys
 
 - `to` option:
   - previously when specifying how a notification should be sent it went under the `to` key. This has been renamed to `via`.
@@ -340,23 +340,23 @@ In addition, single mode will now ignore existing subtitles if the languages do 
   - option has been renamed to `template`
 
 - `notify_osd`:
-  - notifier renamed to <plugin:toast> (and preliminary Windows support added)
+  - notifier renamed to [`toast`](/plugins/toast) (and preliminary Windows support added)
 
-- If you use any of the following plugins, you will most likely have to update your config. See their individual wiki pages for the new config format, as well as the <plugin:notify> plugin.
+- If you use any of the following plugins, you will most likely have to update your config. See their individual wiki pages for the new config format, as well as the [`notify`](/plugins/notify) plugin.
 
-  - <plugin:email>
-  - <plugin:join>
-  - <plugin:toast> (previously `notify_osd`)
-  - <plugin:notifymyandroid>
-  - <plugin:prowl>
-  - <plugin:pushalot>
-  - <plugin:pushbullet>
-  - <plugin:pushover>
-  - <plugin:rapidpush>
-  - <plugin:slack>
-  - <plugin:sms_ru>
-  - <plugin:telegram>
-  - <plugin:xmpp>
+  - [`email`](/plugins/email)
+  - [`join`](/plugins/join)
+  - [`toast`](/plugins/toast) (previously `notify_osd`)
+  - [`notifymyandroid`](/plugins/notifymyandroid)
+  - [`prowl`](/plugins/prowl)
+  - [`pushalot`](/plugins/pushalot)
+  - [`pushbullet`](/plugins/pushbullet)
+  - [`pushover`](/plugins/pushover)
+  - [`rapidpush`](/plugins/rapidpush)
+  - [`slack`](/plugins/slack)
+  - [`sms_ru`](/plugins/sms_ru)
+  - [`telegram`](/plugins/telegram)
+  - [`xmpp`](/plugins/xmpp)
 
 - Examples of new notifier config:
 
@@ -382,7 +382,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 ### `secrets`
 
-- renamed to <plugin:variables> to reflect the more general usage pattern it has gotten.
+- renamed to [`variables`](/plugins/variables) to reflect the more general usage pattern it has gotten.
 
 - The formatting for replacing variables has also been changed so as to not conflict with other jinja in the config file. Example change needed:
 
@@ -406,7 +406,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
   replace: \{\? \1 \?\}
   ```
 
-### <plugin:if>
+### [`if`](/plugins/if)
 
 - changed to use [jinja expressions](http://jinja.pocoo.org/docs/2.9/templates/#expressions) rather than raw python ones. As the syntax is very similar, most if statements should continue to work correctly.
 - If notable changes end up being needed, feel free to come discuss in [chat](/guide/support) and/or update this space with instructions for others.
@@ -428,15 +428,15 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 **This information is kept for reference, but the notification system was changed again in 2.9.0!**
 
 - Major change to all notification plugins. Consult new `notifiers` page for name changes and schema changes
-- <plugin:email>:
-  - plugin completely changed, removed cross task functionality (replaced by new <plugin:notify> functionality)
+- [`email`](/plugins/email):
+  - plugin completely changed, removed cross task functionality (replaced by new [`notify`](/plugins/notify) functionality)
 - `whatcd`:
   - removed plugin
 
 ## **2.6.0** -- 2016.11.15
 
-- <plugin:move>, <plugin:copy>:
-  - Changed option `filename` to `rename` since it caused issues with <plugin:filesystem> plugin.
+- [`move`](/plugins/move), [`copy`](/plugins/copy):
+  - Changed option `filename` to `rename` since it caused issues with [`filesystem`](/plugins/filesystem) plugin.
   - jinja2 replacement render issues will not abort task and not fallback to default.
 - [Daemon](/guide/daemon):
   - `flexget daemon reload` has been renamed to `flexget daemon reload-config` to avoid confusion.
@@ -449,7 +449,7 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 ## **2.4.0** -- 2016.10.18
 
-- <plugin:move>, <plugin:delete>, <plugin:copy>:
+- [`move`](/plugins/move), [`delete`](/plugins/delete), [`copy`](/plugins/copy):
   - `along` has been greatly simplified and includes similarly named files with specified extensions -- regex/glob no longer supported.
 - [Daemon](/guide/daemon)
   - automatically reloads config before task execution if it detects any changes.
@@ -485,13 +485,13 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 ## **2.3.0** -- 2016.08.17
 
-- <plugin:discover>:
+- [`discover`](/plugins/discover):
   - `release_estimations` option now defaults to `strict` instead of `loose`, meaning anything with no release date or one that lies in the future will not be included in the search
-  - will now keep searching for new items until it fails to find any (maximum 100 runs). Can be set to the old behaviour using <plugin:max_reruns> plugin.
+  - will now keep searching for new items until it fails to find any (maximum 100 runs). Can be set to the old behaviour using [`max_reruns`](/plugins/max_reruns) plugin.
 - `movie_queue`:
-  - removed along with all related plugins. Use <plugin:movie_list> instead.
+  - removed along with all related plugins. Use [`movie_list`](/plugins/movie_list) instead.
 - `imdb_required`:
-  - Removed plugin. Switch to <plugin:imdb_lookup> and <plugin:require_field>.
+  - Removed plugin. Switch to [`imdb_lookup`](/plugins/imdb_lookup) and [`require_field`](/plugins/require_field).
 - [CLI](/cli/index):
   - Changed practically all CLI plugins to output using a standardized table [dependency](https://github.com/Robpol86/terminaltables) for a more consistent (and pretty experience). Some of the content has been altered in the relevant plugins, and `--porcelain` works slightly different now. See relevant plugin Wiki for details.
 - [CLI `trakt`](/cli/trakt):
@@ -501,17 +501,17 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 
 ## **2.2.0** -- 2016.07.27
 
-- <plugin:irc>:
+- [`irc`](/plugins/irc):
   - plugin uses outside dependency now. Install with `pip install irc_bot`
 - `thetvdb_add`, `thetvdb_remove`, `thetvdb_favorites`:
-  - plugins removed. Use <plugin:thetvdb_list> instead.
+  - plugins removed. Use [`thetvdb_list`](/plugins/thetvdb_list) instead.
 - `kat`:
   - removed plugin
 - `uoccin`:
   - removed all plugins and moved them to [extras](https://github.com/Flexget/extras/) repo.
-- <plugin:move>, <plugin:copy>, <plugin:delete>
+- [`move`](/plugins/move), [`copy`](/plugins/copy), [`delete`](/plugins/delete)
   - tweaked `along` setting in plugins. See their wiki entries for details.
-- <plugin:download>, <plugin:move>:
+- [`download`](/plugins/download), [`move`](/plugins/move):
   - removed the `output` attribute when using the plugins. Use `location` instead.
 
 ## **2.1.0** -- 2016.06.23
@@ -521,25 +521,25 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 As an effort to provide more consistent configuration and better user experience, several changes are presented with this version:
 
 - `list_accept`, `list_reject`, `list_queue`:
-  - removed plugins. Replaced with <plugin:list_match>. See plugin page for detailed information on new syntax.
+  - removed plugins. Replaced with [`list_match`](/plugins/list_match). See plugin page for detailed information on new syntax.
 - `emit_series`:
-  - changed to <plugin:next_series_episodes>
+  - changed to [`next_series_episodes`](/plugins/next_series_episodes)
 - `sonarr_emit`:
-  - changed to <plugin:next_sonarr_episodes>
+  - changed to [`next_sonarr_episodes`](/plugins/next_sonarr_episodes)
 - `trakt_emit`:
-  - changed to <plugin:next_trakt_episodes>
+  - changed to [`next_trakt_episodes`](/plugins/next_trakt_episodes)
 - `send_telegram`:
-  - changed to <plugin:telegram>
+  - changed to [`telegram`](/plugins/telegram)
 - `path_select`:
-  - changed to <plugin:path_by_space>
+  - changed to [`path_by_space`](/plugins/path_by_space)
 - `emit_digest`:
-  - changed to <plugin:from_digest>
+  - changed to [`from_digest`](/plugins/from_digest)
 - `emit_uoccin`:
   - changed to `from_uoccin`
 - `dynamic_imdb`:
-  - changed to <plugin:from_imdb>
+  - changed to [`from_imdb`](/plugins/from_imdb)
 - `trakt_add`, `trakt_remove`:
-  - removed and replaced with <plugin:list_add>, <plugin:list_remove> and <plugin:trakt_list>
+  - removed and replaced with [`list_add`](/plugins/list_add), [`list_remove`](/plugins/list_remove) and [`trakt_list`](/plugins/trakt_list)
 
 ## **2.0.0** -- 2016.04.24
 
@@ -564,7 +564,7 @@ Please log bugs in [GitHub](https://github.com/Flexget/Flexget/issues).
 
 A new convention of plugins that allows usage as input, filter and output. See [wiki page](/plugins/index.md#managed-list) for additional information.
 
-- <plugin:imdb_list> plugin has changed attributes (and can now be used to add, remove or filter movies from IMDB watchlist directly).
+- [`imdb_list`](/plugins/imdb_list) plugin has changed attributes (and can now be used to add, remove or filter movies from IMDB watchlist directly).
 - `couchpotato` changed its name to `couchpotato_list`.
 - `sonarr` changed its name to `sonarr_list`.
 
@@ -595,7 +595,7 @@ Python 2.6 is no longer being supported by FlexGet. Support for python 2.6 itsel
 
 ## 1.2.464 -- 2016.02.29
 
-The `ignore_estimations` option in the <plugin:discover> plugin was changed and now it should be used as `release_estimations`. See plugin page for further information. If you did not use that option, no action is needed.
+The `ignore_estimations` option in the [`discover`](/plugins/discover) plugin was changed and now it should be used as `release_estimations`. See plugin page for further information. If you did not use that option, no action is needed.
 
 ## 1.2.455 -- 2016.02.18
 
@@ -603,13 +603,13 @@ The `urlrewrite_redirect` plugin, which previously rewrite all accepted entries'
 
 ## 1.2.452 -- 2016.02.11
 
-The `listdir` and `find` plugins (which have been deprecated for a while) have now been removed. Their functionality can be replicated with the <plugin:filesystem> plugin. If you haven't already, you will need to make this change in your config.
+The `listdir` and `find` plugins (which have been deprecated for a while) have now been removed. Their functionality can be replicated with the [`filesystem`](/plugins/filesystem) plugin. If you haven't already, you will need to make this change in your config.
 
 Deluge 1.1 support has been removed from the deluge plugin.
 
 ## 1.2.446 -- 2016.02.02
 
-The markdown option in the <plugin:telegram> plugin was changed from `use_markdown` to `parse_mode` and it now accept either `markdown` or `html`. Update your configurations accordingly. [Telegram API page for more details](https://core.telegram.org/bots/api#formatting-options). Also, the minimal required version of `python-telegram-bot` is `3.2.0`. Upgrade using `pip install python-telegram-bot --upgrade`.
+The markdown option in the [`telegram`](/plugins/telegram) plugin was changed from `use_markdown` to `parse_mode` and it now accept either `markdown` or `html`. Update your configurations accordingly. [Telegram API page for more details](https://core.telegram.org/bots/api#formatting-options). Also, the minimal required version of `python-telegram-bot` is `3.2.0`. Upgrade using `pip install python-telegram-bot --upgrade`.
 
 ## ?? -- 2015.12.29
 
@@ -623,7 +623,7 @@ You can no longer use the plugin `html` or `rss` for scraping the Torrent411 web
 
 ## 1.2.410 -- 2015.12.16
 
-Due to a complete refactor of <plugin:pushover> plugin, the field `urltitle` need to be changed to `url_title` in config. Users that do not use that field in their Pushover plugin config do not need to change anything, and all should work well.
+Due to a complete refactor of [`pushover`](/plugins/pushover) plugin, the field `urltitle` need to be changed to `url_title` in config. Users that do not use that field in their Pushover plugin config do not need to change anything, and all should work well.
 
 ## 1.2.389 --2015.11.15
 
@@ -642,15 +642,15 @@ They no longer require `password` and so this option should be deleted from your
 
 Affected Plugins:
 
-- <plugin:trakt_list>
+- [`trakt_list`](/plugins/trakt_list)
 - `trakt_emit`
 - `trakt_add`
 - `trakt_remove`
-- <plugin:trakt_lookup>
+- [`trakt_lookup`](/plugins/trakt_lookup)
 
 **trakt_collected_lookup / trakt_watched_lookup**
 
-These plugins have been merged with `trakt_lookup` and no longer exist. You'll need to specify the `account` option in <plugin:trakt_lookup> in order for the related fields to be looked up.
+These plugins have been merged with `trakt_lookup` and no longer exist. You'll need to specify the `account` option in [`trakt_lookup`](/plugins/trakt_lookup) in order for the related fields to be looked up.
 
 **trakt_lookup**
 
@@ -662,7 +662,7 @@ Now supports movie lookups as well as episode and show lookups. It also takes tw
 
 **find / listdir**
 
-The `find` and `listdir` plugins have been merged into one <plugin:filesystem> plugin. You will need to replace both in your config with just `filesystem`.
+The `find` and `listdir` plugins have been merged into one [`filesystem`](/plugins/filesystem) plugin. You will need to replace both in your config with just `filesystem`.
 
 ## 1.2.359 -- 2015.10.09
 
@@ -670,7 +670,7 @@ A json api has been added which requires a few new dependencies. If you are inst
 
 ## 1.2.261 -- 2015.01.12
 
-`disable_builtins` and `disable_plugin` plugins have been combined into the <plugin:disable> plugin. You will need to replace both in your config with just `disable`. If you were using `disable_builtins: yes` form, this should be changed to `disable: builtins`
+`disable_builtins` and `disable_plugin` plugins have been combined into the [`disable`](/plugins/disable) plugin. You will need to replace both in your config with just `disable`. If you were using `disable_builtins: yes` form, this should be changed to `disable: builtins`
 
 ## 1.2.247 -- 2015.01.01
 

@@ -18,4 +18,4 @@ movies search:
   transmission: yes # You could use another output plugin instead of this (deluge, download)
 ```
 
-- Plugins used: <plugin:movie_list>, <plugin:trakt_lookup>,<plugin:transmission>,<plugin:accept_all>, <plugin:movie_list>, <plugin:list_match>, <plugin:seen>, <plugin:torrent_alive>,<plugin:priority>,<plugin:discover>,[search plugin](/plugins/index.md#search) [piratebay](plugin:piratebay).
+- Plugins used: [`movie_list`](/plugins/movie_list), [`trakt_lookup`](/plugins/trakt_lookup),[`transmission`](/plugins/transmission),[`accept_all`](/plugins/accept_all), [`movie_list`](/plugins/movie_list), [`list_match`](/plugins/list_match), [`seen`](/plugins/seen), [`torrent_alive`](/plugins/torrent_alive),[`priority`](/plugins/priority),[`discover`](/plugins/discover),[search plugin](/plugins/index.md#search) [piratebay](/plugins/piratebay).

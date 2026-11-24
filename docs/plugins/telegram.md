@@ -43,7 +43,7 @@ Not all Telegram users have a username. In such cases you would have to use the 
 ## Configuration examples
 
 :::{note}
-Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the [`notify`](/plugins/notify) plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

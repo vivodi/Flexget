@@ -71,7 +71,7 @@ deluge:
 
 ### Advanced
 
-Some plugins allow <plugin:set> to be applied on matched entries.
+Some plugins allow [`set`](/plugins/set) to be applied on matched entries.
 The deluge plugin will read any of the normal parameters from the entry fields, except for deluge daemon info (host, port, username, password).
 Here is an example using the series module:
 
@@ -105,6 +105,8 @@ deluge: yes
 ```
 
 The more specific set commands will override the less specific ones (i.e. the set command from name 4 will override the set values from the hdtv group.)
+
+(content-renaming)=
 
 ### Content Renaming
 

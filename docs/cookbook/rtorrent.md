@@ -93,7 +93,7 @@ You need to setup a proper crontab entries and start rTorrent to make the magic 
 23 */2 * * * /path/to/flexget/flexget.py --cron
 ```
 
-This will cause FlexGet to be run every second hour 23 minutes past the hour (00:23, 02:23, 04:23, 06:23 and so on), to adjust this read the crontab manual. Also please try to understand the effects of your changes and study the <plugin:interval> module before you make any changes.
+This will cause FlexGet to be run every second hour 23 minutes past the hour (00:23, 02:23, 04:23, 06:23 and so on), to adjust this read the crontab manual. Also please try to understand the effects of your changes and study the [`interval`](/plugins/interval) module before you make any changes.
 
 finally you need to start rTorrent:
 
@@ -111,7 +111,7 @@ You are all done, your downloads should start and stop automatically. All that i
 
 ## Further improvements
 
-<plugin:torrent_scrub> removes resume information from downloads that prevent the torrent from properly starting in rTorrent.
-Plugins/<plugin:rtorrent_magnet> allows saving magnet links in rTorrent format.
+[`torrent_scrub`](/plugins/torrent_scrub) removes resume information from downloads that prevent the torrent from properly starting in rTorrent.
+Plugins/[`rtorrent_magnet`](/plugins/rtorrent_magnet) allows saving magnet links in rTorrent format.
 
 [Back to The Cookbook](/cookbook/index)

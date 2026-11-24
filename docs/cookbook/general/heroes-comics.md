@@ -16,6 +16,6 @@ feeds:
     download: ~/heroes/
 ```
 
-Uses plugins: <plugin:interval>, <plugin:text>, <plugin:download>
+Uses plugins: [`interval`](/plugins/interval), [`text`](/plugins/text), [`download`](/plugins/download)
 
 [Back to The Cookbook](/cookbook/index)

@@ -1,13 +1,13 @@
 # Configure series
 
-Generates <plugin:series> plugin configuration from titles produced by any input. Using this doesn't prevent configuring <plugin:series> plugin additionally.
+Generates [`series`](/plugins/series/index) plugin configuration from titles produced by any input. Using this doesn't prevent configuring [`series`](/plugins/series/index) plugin additionally.
 
 Commonly used with:
 
-- <plugin:trakt_list>
-- <plugin:thetvdb_list>
-- <plugin:filesystem>
-- <plugin:my_anime_list>
+- [`trakt_list`](/plugins/trakt_list)
+- [`thetvdb_list`](/plugins/thetvdb_list)
+- [`filesystem`](/plugins/filesystem)
+- [`my_anime_list`](/plugins/my_anime_list)
 
 ## Syntax
 
@@ -22,9 +22,9 @@ configure_series:
 
 ### Settings
 
-You can use any of the [settings for the series plugin](plugin:series#settings) within the 'settings' block in configure_series. This section is optional, but if included, the settings will be applied to every show configured.
+You can use any of the [settings for the series plugin](/plugins/series/index.md#settings) within the 'settings' block in configure_series. This section is optional, but if included, the settings will be applied to every show configured.
 
-**NOTE:** If you need to set different options for individual series, you can do so using the <plugin:series> plugin alongside configure_series as shown in this [recipe.](/cookbook/advanced/force-strict-matching)
+**NOTE:** If you need to set different options for individual series, you can do so using the [`series`](/plugins/series/index) plugin alongside configure_series as shown in this [recipe.](/cookbook/advanced/force-strict-matching)
 
 ### From
 
@@ -70,7 +70,7 @@ configure_series:
 
 ### Cross-task settings
 
-You can store settings with <plugin:set> and `configure_series_<option>` to be reused on other tasks
+You can store settings with [`set`](/plugins/set) and `configure_series_<option>` to be reused on other tasks
 
 ```yaml
 task1:

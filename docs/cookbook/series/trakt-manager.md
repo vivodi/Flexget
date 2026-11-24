@@ -76,12 +76,12 @@ schedules:
 
 Be sure to check the wiki pages for all the plugins used for more details:
 
-- <plugin:configure_series>
-- <plugin:trakt_list>
-- <plugin:discover>
+- [`configure_series`](/plugins/configure_series)
+- [`trakt_list`](/plugins/trakt_list)
+- [`discover`](/plugins/discover)
 - `emit_series`
-- <plugin:set_series_begin>
+- [`set_series_begin`](/plugins/set_series_begin)
 - `trakt_add`
 - `trakt_remove`
-- <plugin:template>
-- <plugin:scheduler>
+- [`template`](/plugins/template)
+- [`scheduler`](/plugins/scheduler)

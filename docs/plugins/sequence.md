@@ -10,11 +10,11 @@ sequence:
   - rss: http://example2.com
 ```
 
-Note: Using <plugin:inputs> plugin would be more appropriate use for this usecase.
+Note: Using [`inputs`](/plugins/inputs) plugin would be more appropriate use for this usecase.
 
 ## Advanced Example
 
-Here we using the <plugin:configure_series> plugin using two separate Trakt lists, and applying a different set of settings to each list. This could then be used with the <plugin:discover> plugin in a task
+Here we using the [`configure_series`](/plugins/configure_series) plugin using two separate Trakt lists, and applying a different set of settings to each list. This could then be used with the [`discover`](/plugins/discover) plugin in a task
 
 ```yaml
 sequence:

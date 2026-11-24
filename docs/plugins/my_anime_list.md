@@ -1,6 +1,6 @@
 # MyAnimeList
 
-This plugin produces an [entry](/guide/entry) for each item on [MyAnimeList](https://myanimelist.net) list. It can be used as a source for the <plugin:configure_series> plugin.
+This plugin produces an [entry](/guide/entry) for each item on [MyAnimeList](https://myanimelist.net) list. It can be used as a source for the [`configure_series`](/plugins/configure_series) plugin.
 
 **Notes:**
 
@@ -19,7 +19,7 @@ This plugin produces an [entry](/guide/entry) for each item on [MyAnimeList](htt
 
 ### Autoconfigure series
 
-This example shows use of `my_anime_list` together with <plugin:configure_series> to download all TV series user is planning to watch or currently watching, airing either now or in the future.
+This example shows use of `my_anime_list` together with [`configure_series`](/plugins/configure_series) to download all TV series user is planning to watch or currently watching, airing either now or in the future.
 
 ```yaml
 configure_series:

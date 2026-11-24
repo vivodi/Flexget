@@ -4,7 +4,7 @@ This plugin will reject any [entries](/guide/entry) that do not have the specifi
 
 **Example:**
 
-This example does the same thing as the `imdb_required` plugin. (As long as <plugin:imdb_lookup> is also enabled on the task.)
+This example does the same thing as the `imdb_required` plugin. (As long as [`imdb_lookup`](/plugins/imdb_lookup) is also enabled on the task.)
 
 ```yaml
 require_field: imdb_id

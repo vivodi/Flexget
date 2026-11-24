@@ -24,7 +24,7 @@ You can now also use the channel feature, to send broadcast notifications to you
 ## Examples
 
 :::{warning}
-Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the [`notify`](/plugins/notify) plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

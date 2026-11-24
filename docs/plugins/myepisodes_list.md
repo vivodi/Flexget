@@ -2,7 +2,7 @@
 
 This plugin creates an [Entry](/guide/entry) for each show in your [myepisodes.com](http://www.myepisodes.com) show list.
 
-This plugin is useful for example when used to control the series plugin using <plugin:configure_series>.
+This plugin is useful for example when used to control the series plugin using [`configure_series`](/plugins/configure_series).
 
 ## Plugin Settings
 
@@ -27,7 +27,7 @@ myepisodes_list:
 
 ### Example: Autoconfigure series
 
-This example shows how the trakt_list plugin could be used with the <plugin:configure_series> plugin in order to download all of the series you have included in a custom trakt list called 'following shows'.
+This example shows how the trakt_list plugin could be used with the [`configure_series`](/plugins/configure_series) plugin in order to download all of the series you have included in a custom trakt list called 'following shows'.
 
 ```yaml
 configure_series:

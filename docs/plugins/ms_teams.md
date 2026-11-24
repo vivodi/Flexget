@@ -18,7 +18,7 @@ This plugin allows Flexget to send notifications to a [Microsoft Teams](https://
 ## Examples
 
 :::{warning}
-Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the [`notify`](/plugins/notify) plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 This example sends a Slack notification and overrides the default username and icon settings.

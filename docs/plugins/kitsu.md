@@ -21,7 +21,7 @@ This plugin produces an [entry](/guide/entry) for each movie or series in a publ
 
 ### Autoconfigure series
 
-This example shows how the `kitsu` plugin could be used with the <plugin:configure_series> plugin in order to download all of the anime you have added to your `current` and `planned` library.
+This example shows how the `kitsu` plugin could be used with the [`configure_series`](/plugins/configure_series) plugin in order to download all of the anime you have added to your `current` and `planned` library.
 
 ```yaml
 configure_series:

@@ -2,7 +2,7 @@
 
 This plugin creates an [Entry](/guide/entry) for each series a betaseries member follows.
 
-This plugin is useful for when used in a task with the <plugin:configure_series> plugin to add series from your betaseries watchlist.
+This plugin is useful for when used in a task with the [`configure_series`](/plugins/configure_series) plugin to add series from your betaseries watchlist.
 
 **Notes:**
 

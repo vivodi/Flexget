@@ -25,7 +25,7 @@ The following settings are optional:
 | ------------------- | ------------ | ---------------------------------------------------------------------------------------------- |
 | **password**        | text         | Password.                                                                                      |
 | **port**            | integer      | Connection port. Default is 21                                                                 |
-| **use_ssl**         | boolean      | Whether or not use SSL connection. Default is no                                                |
+| **use_ssl**         | boolean      | Whether or not use SSL connection. Default is no                                               |
 | **dirs**            | text or list | Choose which dirs to iterate over. Must be relative to base dir. Default is basedir.           |
 | **retrieve**        | text or list | Type of objects to retrieve. Can be `files`, `dirs` and `symlinks`. Set to `files` by default. |
 | **recursion**       | boolean      | Choose if to recursively retrieve object from selected dirs. Default is false                  |

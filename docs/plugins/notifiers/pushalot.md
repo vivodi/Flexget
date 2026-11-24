@@ -18,7 +18,7 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 | silent      | yes/no  | If set to True will prevent sending toast notifications to connected devices, resulting in silent delivery | `no`                                     |
 | image       | URL     | Image thumbnail URL link                                                                                   |                                          |
 | source      | text    | Notification source name that will be displayed instead of authorization token's app name.                 | `FlexGet`                                |
-| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maximum is `43200`.        |                                          |
+| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maximum is `43200`.         |                                          |
 
 ### Examples
 

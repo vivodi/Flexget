@@ -207,7 +207,7 @@ the following has to be done on your local ubuntu computer. if your local comput
 
 ok, lets get started...
 
-log into your local ubuntu box and run the followings commands one after the other:
+log into your local ubuntu box and run the following commands one after the other:
 
 ```console
 $ sudo apt-add-repository ppa:t-tujikawa/ppa

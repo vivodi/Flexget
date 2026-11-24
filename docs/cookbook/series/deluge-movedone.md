@@ -1,4 +1,4 @@
-# Set deluge options trough series groups
+# Set deluge options through series groups
 
 ## Movedone groups
 

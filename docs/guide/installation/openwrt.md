@@ -74,7 +74,7 @@ $ easy_install -d /mnt/sda1/ flexget
 
 [Where /mnt/sda1/ is my mounted USB flash]
 
-You can also put the above export command in the "startup" section of openWRT so that path is loaded at router bootup.
+You can also put the above export command in the "startup" section of openWRT so that path is loaded at router boot-up.
 
 ## Continue
 

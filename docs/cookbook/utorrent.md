@@ -23,7 +23,7 @@ set:
 # 1. Save path (now set as {{ut_path}} ). pathscrub to delete unacceptable characters.
 # 2. Torrent file path ( set as {{output}} ). pathscrub done by default.
 # Detailed description: http://forum.utorrent.com/viewtopic.php?id=53988&p=1
-exec: C:\Progam Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
+exec: C:\Program Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
 ```
 
 This should be fine for flexget. Replace folders according to your system. Check your configuration with flexget --check.
@@ -73,7 +73,7 @@ tasks:
     # 1. Save path (now set as {{ut_path}} )
     # 2. Torrent file path ( set as {{output}} )
     # Detailed description: http://forum.utorrent.com/viewtopic.php?id=53988&p=1
-    exec: C:\Progam Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
+    exec: C:\Program Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
 
   tv:
     rss: http://some.other.tracker.com
@@ -94,7 +94,7 @@ tasks:
       overwrite: yes
 
     # Output series to uTorrent
-    exec: C:\Progam Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
+    exec: C:\Program Files\uTorrent.exe /DIRECTORY "{{ut_path|pathscrub}}" "{{output}}"
 ```
 
 ## Attachments

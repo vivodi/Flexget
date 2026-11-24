@@ -52,7 +52,7 @@ rss:
 
 ### Link field
 
-Incase RSS-feed uses some nonstandard field for `link` urls (ie. guid) you can
+In case RSS-feed uses some nonstandard field for `link` urls (ie. guid) you can
 configure module to use url from any feedparser entry attribute.
 
 **Example**

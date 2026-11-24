@@ -27,7 +27,7 @@ schedule:
     wed: None       # no scheduling for wednesday
 ```
 
-Daemon / schedule mode trough --daemon parameter (status | start | stop | reload).
+Daemon / schedule mode through --daemon parameter (status | start | stop | reload).
 
 **Draft 2:**
 

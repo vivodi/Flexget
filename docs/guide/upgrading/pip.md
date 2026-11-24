@@ -22,7 +22,7 @@ Write your current version down somewhere.
 
 If you are using cron and have short cron interval, comment FlexGet out from the cron. If you are running the daemon, you should [stop the daemon](/guide/daemon) until the upgrade is complete and you verify your config file works with the updated version.
 
-There has been alot of errors arising from setuptools package being out of date and failing an upgrade.
+There has been a lot of errors arising from setuptools package being out of date and failing an upgrade.
 Please make sure to upgrade setuptools.
 
 :::{note}

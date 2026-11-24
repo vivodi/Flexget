@@ -7,7 +7,7 @@ This is a system designed for easily managing your FlexGet series from trakt.tv.
 
 ```yaml
 templates:
-  # This is just in a template so that it can easily be re-used in multiple tasks
+  # This is just in a template so that it can easily be reused in multiple tasks
   # (for example in an rss based and discover based task)
   # If you only have one task using your series config, you can place
   # the configure_series plugin directly in that task rather than in a template

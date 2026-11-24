@@ -68,7 +68,7 @@ plex:
   server: '**.ric.plex.services' # You get Server URL from https://plex.tv/users/cpms
   port: 80
   selection: recentlyAdded
-  token: '******' # only use token ore user/pw not both!
+  token: '******' # only use token or user/pw not both!
   username: myplexusername
   password: myplexpassword
 ```

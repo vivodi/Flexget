@@ -16,7 +16,7 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
     - hd watchlist for downloading torrents that are 'bdrips' with a resolution of exactly '720p'
 
 - auto download tv torrents that match your thetvdb favorites list.
-  - remember already downloaded episodes so that the same episode wont get downloaded twice.
+  - remember already downloaded episodes so that the same episode won't get downloaded twice.
   - only download torrents that are 'hdtv' source and resolution is below '720p'
   - ability to exclude tv torrents from release groups that you dont like.
 
@@ -31,7 +31,7 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
 - a custom cron script to run flexget periodically that has the following features:
   - run every 30 mins
   - check if flexget is still running from the previous cron cos sometimes flexget just hangs and subsequent cron runs fail.
-  - check for an orphaned config lock file cos if there's an orphaned config lock file, flexget wont run.
+  - check for an orphaned config lock file cos if there's an orphaned config lock file, flexget won't run.
   - check if transmission is running and inform you via push notification if it's crashed.
 
 - a custom post-processing script for transmission that will run when each torrent is complete:
@@ -41,13 +41,13 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
   - sends a push notification if extracting rars fails.
   - verify and restart the torrent once, if extracting rars fails.
   - logs unrar'ed, copied and error'ed torrent names to a text file.
-  - skip postprocessing on any torrents that are added to a folder called "RATIO" which you can place manually added torrents in for building up your ratio, and wont need to download to your local machine.
+  - skip postprocessing on any torrents that are added to a folder called "RATIO" which you can place manually added torrents in for building up your ratio, and won't need to download to your local machine.
 
 - a custom download manager script you can use to download files to your local computer from your VPS/seedbox
   - uses aria2 download manager with 10 simultaneous connections
   - resumes broken downloads
   - automatically times out and retries stalled downloads
-  - uses SSL with a self signed certificate so your ISP cant spy on what you are downloading.
+  - uses SSL with a self signed certificate so your ISP can't spy on what you are downloading.
   - can limit the bandwidth used for downloading files
   - removes the successfully downloaded files from your VPS/seedbox
   - no need to SSH into your VPS/SB as the file listing/transfers/deletion is done via lighttpd webserver and php.
@@ -75,7 +75,7 @@ it is a complete A-Z recipe for setting up flexget with transmission with a whol
 log into your imdb account and add a few movies to your default "Watchlist".
 then create a new watchlist called "HDWatchlist" and add a couple of movies to that too.
 then open up that HDWatchlist and have a look at the url. it would be in the form of: http://www.imdb.com/list/XXXXX/
-write down or make a note of the string of characters that's at the XXXXX part. we need this ID as flexget doesnt support additional watchlists by their name.
+write down or make a note of the string of characters that's at the XXXXX part. we need this ID as flexget doesn't support additional watchlists by their name.
 ```
 
 **THETVDB:**
@@ -609,7 +609,7 @@ download-manager-setup
 
 **MISC STUFF**
 
-if/when you get a notification saying that transmission is not running, you have to do the following to make sure you wont miss any torrents:
+if/when you get a notification saying that transmission is not running, you have to do the following to make sure you won't miss any torrents:
 
 ```text
 1) start the transmission daemon manually or restart the machine.

@@ -1,6 +1,6 @@
 # Template
 
-Allows defining config templates containing one or more plugins and re-using them in multiple tasks. Note that templates are not executed separately. All included templates will be merged into the task before it is run.
+Allows defining config templates containing one or more plugins and reusing them in multiple tasks. Note that templates are not executed separately. All included templates will be merged into the task before it is run.
 
 ```yaml
 templates:

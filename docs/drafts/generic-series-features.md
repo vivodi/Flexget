@@ -1,6 +1,6 @@
 # Generic series features
 
-**GOAL:** Extract nice functionalities like timeframe, quality upgrades etc into separate plugins that can be re-used with movies.
+**GOAL:** Extract nice functionalities like timeframe, quality upgrades etc into separate plugins that can be reused with movies.
 
 Each of these sub-functions should be separate plugin. Let's think timeframe for example.
 

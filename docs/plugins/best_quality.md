@@ -7,8 +7,8 @@ The best_qality plugin will sort entries, grouped by an identifier, and allow ac
 | Option        | Default    | Description                                                                                                                                                                                     |
 | ------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | identified_by | auto       | Define how entries are identified to be a same content, default value `auto` uses entry `media_id` [field](/guide/entry). Supports [Jinja Template](/guide/jinja).                              |
-| on_best       | do_nothing | The action to preform on which has the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allow it to by handled by other plugins.                     |
-| on_lower      | reject     | The action to preform on entries which are lower then the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allows it to by handled by other plugins. |
+| on_best       | do_nothing | The action to perform on which has the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allow it to by handled by other plugins.                     |
+| on_lower      | reject     | The action to perform on entries which are lower then the best quality. Value `do_nothing` won't act on the entry ([undecided](/guide/filtering)) but allows it to by handled by other plugins. |
 | single_best   | yes        | Consider only the first one as the best entry.                                                                                                                                                  |
 
 ## Syntax
@@ -67,7 +67,7 @@ tasks:
       # Let imdb handle the accept
       on_reached: do_nothing
       target: 1080p
-    # If input has same movie twice, ensure only best get's through.
+    # If input has same movie twice, ensure only best gets through.
     best_quality:
       on_best: do_nothing
       on_lower: reject

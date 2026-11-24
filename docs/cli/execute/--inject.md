@@ -29,7 +29,7 @@ assuming task accepts the injected entry.
 $ flexget execute --tasks some.task --inject "Some.Title" "Some.direct.url" accept force
 ```
 
-This would inject imaginary title with direct link to file into a single task, accept it and force it trough even if some filter tries to reject it.
+This would inject imaginary title with direct link to file into a single task, accept it and force it through even if some filter tries to reject it.
 
 ## Setting Entry Fields
 

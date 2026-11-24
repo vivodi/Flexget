@@ -10,7 +10,7 @@ The if plugin allows evaluating [jinja expressions](http://jinja.pocoo.org/docs/
 - [Math operators](http://jinja.pocoo.org/docs/2.9/templates/#math) are usable, e.g. + - / * and or in == < >
 - [Jijna literals](http://jinja.pocoo.org/docs/2.9/templates/#literals), e.g. `true` `false` `1` `2` `'some string'` `['a', 'list, 'of', 'strings']` `{'a': 1, 'dictionary', 2}`
 - Basic builtin types are also available (for casting): str unicode int float
-- Any of the methods of objects available are useable with the exception of \_\_doubleunderscore\_\_ ones. e.g tvdb_genres[0].upper()
+- Any of the methods of objects available are usable with the exception of \_\_doubleunderscore\_\_ ones. e.g tvdb_genres[0].upper()
 - [Jinja Filters](http://jinja.pocoo.org/docs/2.9/templates/#list-of-builtin-filters)
 - [Jinja Tests](http://jinja.pocoo.org/docs/2.9/templates/#builtin-tests)
 - Any of FlexGet's [custom Jinja filters/tests](/guide/jinja)

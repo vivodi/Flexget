@@ -38,18 +38,18 @@ While tested for 2.x, please refer to [Upgrade Actions](/guide/upgrading/upgrade
 - [ianstalk](https://github.com/ianstalk/dotfiles/tree/master/flexget) (v2.9.3) YAML anchor examples, use Trakt.tv to manage shows and movies.
 - [malkavi](malkavi) (2.10.12.dev) Spanish Movies and series config.
 - [Systy](https://github.com/Fabien-G/Flexget_t411/tree/master) (v2.10.30) DL VOSTFR series (existing + Trakt) + VF movies (Imdb + Trakt) with Transmission on T411. Renaming / Email. French users
-- [metaMMA](metaMMA) (v2.10.67) - Download and keep track of popular MMA events and shows. Can be used with or without additional Plex/KODI application found on [Github](https://github.com/metaMMA/metaMMA)
+- [metaMMA](metamma) (v2.10.67) - Download and keep track of popular MMA events and shows. Can be used with or without additional Plex/KODI application found on [Github](https://github.com/metaMMA/metaMMA)
 
 ## Untested 1.x Configs
 
-- [KnockiMov](KnockiMov) - Flexget 1.2.313 configuration - TV & movies using showRSS and IMDB-watchlist
+- [KnockiMov](knockimov) - Flexget 1.2.313 configuration - TV & movies using showRSS and IMDB-watchlist
 - [tubedogg](https://github.com/tubedogg/.flexget) (v1.2.48)
 - [Saboti](https://github.com/Saboti/.flexget) (1.2.269) pyload and OCH with trakt.tv Movies and Series integration.
-- [UNNEFER'S ULTIMATE FLEXGET CONFIG](UnNefer) - Flexget (v1.2.149) + Transmission + File Renaming + Sorting + Cleaning + Email Notifications
+- [UNNEFER'S ULTIMATE FLEXGET CONFIG](unnefer) - Flexget (v1.2.149) + Transmission + File Renaming + Sorting + Cleaning + Email Notifications
 - [buthidae](buthidae) (v1.2.258) RSS monitoring, RAR unpacking, file renaming, transfer to staging directory, and Prowl notifications
 - [lilp](lilp) (v1.2.283) TvShows VOSTFR, VF, from beginning and existing, T411, file renaming, move. Movie with IMDB watchlist and T411 search in VOSTFR and HD. French User
 - [nikdoof](https://github.com/nikdoof/flexget-config) (v1.2)
-- [Tommynator](Tommynator) (flexget v1.2.351) Downloading movies and series from Trakt with Transmission, keeping Transmission downloads list clean and sort movies and series with correct naming for Plex.
+- [Tommynator](tommynator) (flexget v1.2.351) Downloading movies and series from Trakt with Transmission, keeping Transmission downloads list clean and sort movies and series with correct naming for Plex.
 
 ## Unknown version
 
@@ -58,7 +58,7 @@ While tested for 2.x, please refer to [Upgrade Actions](/guide/upgrading/upgrade
 - [404notfound](404notfound)
 - [jordan0321](jordan0321)
 - [blsmit5728](https://github.com/blsmit5728/flexget_files)
-- [AlexTz](AlexTz) trakt.tv integration for series and movies, torrentz search
+- [AlexTz](alextz) trakt.tv integration for series and movies, torrentz search
 - [adrellias](adrellias)
 - [gray](https://github.com/gray/dotfiles/blob/master/.flexget/config.yml)
 - [foulou](foulou)

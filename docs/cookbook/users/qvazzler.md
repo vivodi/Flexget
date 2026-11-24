@@ -160,7 +160,7 @@ tasks:
           >> "{? general.config_path ?}/logs/{?task?}/{?title?}.log"
 ```
 
-This config is accompanied by a `trackers` directory, that contains XML information about each of the trackers available through IRC. [Read about the IRC Daemon to find out more.](/plugins/daemon/irc)
+This config is accompanied by a `trackers` directory, that contains XML information about each of the trackers available through IRC. [Read about the IRC Daemon to find out more.](plugin:irc)
 
 ### The variables.yml file
 

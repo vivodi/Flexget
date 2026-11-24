@@ -20,8 +20,6 @@ To start the daemon at system boot you could use following cronjob:
 
 Note that the path in this example needs to be adapted to your environment. There are also some other methods available, listed [here](/guide/daemon.md#starting-the-daemon).
 
-(using-cronjobs)=
-
 ### Using Cronjobs
 
 #### Determine full path to executable

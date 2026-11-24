@@ -14,8 +14,6 @@ If you already have a compatible version of Python installed, you can continue t
 
 Otherwise, install a compatible version of 3.x (see supported versions list above) from [python.org](http://python.org/download/).
 
-(verify-python-is-in-your-path)=
-
 ### Verify Python is in your PATH
 
 The Python installer should put the Python interpreter into your [PATH](http://en.wikipedia.org/wiki/Environment_variable#System_path_variables) environment variable. You can easily test this.

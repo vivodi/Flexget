@@ -4,9 +4,9 @@
 This plugin is part of [search](/plugins/index.md#search) plugin system
 :::
 
-The newznab plugins is used in conjunction with the <plugin:discover> plugins.
+The newznab plugins is used in conjunction with the [`discover`](/plugins/discover) plugins.
 
-With the <plugin:next_series_episodes>
+With the [`next_series_episodes`](/plugins/next_series_episodes)
 
 ```yaml
 discover:
@@ -19,7 +19,7 @@ discover:
         category: <value>
 ```
 
-or the <plugin:movie_list>
+or the [`movie_list`](/plugins/movie_list)
 
 ```yaml
 discover:

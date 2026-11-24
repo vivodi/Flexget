@@ -37,7 +37,7 @@ This will use name detection regexp that will match to foobar but not when it's 
 
 Series name appears in multiple different ways. For example series "foobar" is sometimes spelled as "foobar 2005". Do not under any circumstances list this series twice in the configuration, it will confuse episode tracking (advancement) and you will get really weird results, if any.
 
-Instead list the series just once and use the form is more common, note that this name is what FlexGet uses everywhere including <plugin:tmdb_lookup> etc. And then use series plugin [name_regexp](regexps.md) option.
+Instead list the series just once and use the form is more common, note that this name is what FlexGet uses everywhere including [`tmdb_lookup`](/plugins/tmdb_lookup) etc. And then use series plugin [name_regexp](regexps.md) option.
 
 **Example**
 

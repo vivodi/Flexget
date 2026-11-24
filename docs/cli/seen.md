@@ -1,6 +1,6 @@
 # `seen`
 
-View or forget entries remembered by the <plugin:seen> plugin.
+View or forget entries remembered by the [`seen`](/plugins/seen) plugin.
 
 ## Notes
 

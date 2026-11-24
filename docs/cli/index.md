@@ -41,26 +41,26 @@ Clicking on the commands will take you to a page with more information about it.
 | Command                          | Description                                                                                        |
 | -------------------------------- | -------------------------------------------------------------------------------------------------- |
 | [`archive`](archive.md)          | Search and manipulate the archive database                                                         |
-| [`backlog`](backlog.md)          | View or clear entries from the <plugin:backlog> plugin                                             |
+| [`backlog`](backlog.md)          | View or clear entries from the [`backlog`](/plugins/backlog) plugin                                |
 | [`check`](check.md)              | Validate [configuration file](/guide/configuration/index) and print errors                         |
-| [`daemon`](daemon.md)            | Run continuously, executing tasks according to [schedules](plugin:scheduler) defined in config     |
+| [`daemon`](daemon.md)            | Run continuously, executing tasks according to [schedules](/plugins/scheduler) defined in config   |
 | [`database`](database.md)        | Utilities to manage the FlexGet database                                                           |
 | [`doc`](doc.md)                  | Display [plugin](/plugins/index) documentation                                                     |
-| [`entry-list`](entry-list)       | View and manage [entry lists](plugin:entry_list)                                                   |
+| [`entry-list`](entry-list)       | View and manage [entry lists](/plugins/entry_list)                                                 |
 | [`execute`](execute.md)          | Execute tasks now                                                                                  |
-| [`failed`](failed.md)            | List or clear remembered [failures](plugin:retry_failed)                                           |
+| [`failed`](failed.md)            | List or clear remembered [failures](/plugins/retry_failed)                                         |
 | [`history`](history.md)          | View the history of entries that FlexGet has accepted                                              |
 | [`inject`](inject.md)            | Inject an entry from the CLI into tasks                                                            |
-| [`irc`](irc.md)                  | View and manage <plugin:irc> connections                                                           |
+| [`irc`](irc.md)                  | View and manage [`irc`](/plugins/irc) connections                                                  |
 | [`jinja-filters`](jinja-filters) | View available [Jinja](/guide/jinja) filters                                                       |
-| [`movie-list`](movie-list)       | View and manage [movie lists](plugin:movie_list)                                                   |
-| [`pending`](pending)             | View and manage entries [pending approval](plugin:pending_approval)                                |
-| [`pending-list`](pending-list)   | View and manage [pending lists](plugin:pending_list)                                               |
+| [`movie-list`](movie-list)       | View and manage [movie lists](/plugins/movie_list)                                                 |
+| [`pending`](pending)             | View and manage entries [pending approval](/plugins/pending_approval)                              |
+| [`pending-list`](pending-list)   | View and manage [pending lists](/plugins/pending_list)                                             |
 | [`plugins`](plugins.md)          | Print registered plugin summaries                                                                  |
-| [`regexp-list`](regexp-list)     | View and manage [regexp lists](plugin:regexp_list)                                                 |
-| [`rejected`](rejected.md)        | List or clear [remembered rejections](plugin:remember_rejected)                                    |
-| [`seen`](seen.md)                | View or forget entries remembered by the <plugin:seen> plugin                                      |
-| [`series`](series.md)            | View and manipulate the <plugin:series> plugin database                                            |
+| [`regexp-list`](regexp-list)     | View and manage [regexp lists](/plugins/regexp_list)                                               |
+| [`rejected`](rejected.md)        | List or clear [remembered rejections](/plugins/remember_rejected)                                  |
+| [`seen`](seen.md)                | View or forget entries remembered by the [`seen`](/plugins/seen) plugin                            |
+| [`series`](series.md)            | View and manipulate the [`series`](/plugins/series/index) plugin database                          |
 | [`service`](service)             | Install a Windows service which runs the FlexGet daemon                                            |
 | [`status`](status.md)            | View task health status                                                                            |
 | [`templates`](templates.md)      | View file templates to be used with [notifier](/plugins/index.md#notifier-services-output) plugins |

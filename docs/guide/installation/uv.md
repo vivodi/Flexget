@@ -36,16 +36,16 @@ $ uv tool install flexget[locked] --python 3.13
 
 There are several extras we include that install optional dependencies needed by some of the most common plugins. They are:
 
-- [`boto3`](plugin:sns)
-- <plugin:deluge>
-- ftp (used by <plugin:ftp_list> and <plugin:ftp_download> plugins)
-- <plugin:qbittorrent>
-- [`plexapi`](plugin:plex)
-- [`rarfile`](plugin:decompress)
-- sftp (used by <plugin:sftp_list>, <plugin:sftp_download> and <plugin:sftp_upload> plugins)
-- <plugin:subliminal>
-- <plugin:transmission>
-- <plugin:telegram>
+- [`boto3`](/plugins/sns)
+- [`deluge`](/plugins/deluge)
+- ftp (used by [`ftp_list`](/plugins/ftp_list) and [`ftp_download`](/plugins/ftp_download) plugins)
+- [`qbittorrent`](/plugins/qbittorrent)
+- [`plexapi`](/plugins/plex)
+- [`rarfile`](/plugins/decompress)
+- sftp (used by [`sftp_list`](/plugins/sftp_list), [`sftp_download`](/plugins/sftp_download) and [`sftp_upload`](/plugins/sftp_upload) plugins)
+- [`subliminal`](/plugins/subliminal)
+- [`transmission`](/plugins/transmission)
+- [`telegram`](/plugins/telegram)
 - all (this will include all of the above)
 
 You can specify them when installing and an appropriate version of the dependency will be installed and upgraded alongside flexget for you. e.g.

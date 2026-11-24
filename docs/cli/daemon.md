@@ -1,6 +1,6 @@
 # `daemon`
 
-Run FlexGet continuously, executing tasks according to [schedules](plugin:scheduler) defined in the [config file](/guide/configuration/index).
+Run FlexGet continuously, executing tasks according to [schedules](/plugins/scheduler) defined in the [config file](/guide/configuration/index).
 
 ## Notes
 

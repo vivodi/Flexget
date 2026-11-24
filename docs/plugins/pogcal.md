@@ -1,6 +1,6 @@
 # Pogdesign Calendar
 
-Produces an entry for each show you have checked on your tv show calendar at [pogdesign.co.uk](http://www.pogdesign.co.uk/cat/). Useful with <plugin:configure_series> plugin.
+Produces an entry for each show you have checked on your tv show calendar at [pogdesign.co.uk](http://www.pogdesign.co.uk/cat/). Useful with [`configure_series`](/plugins/configure_series) plugin.
 
 ## Configuration
 

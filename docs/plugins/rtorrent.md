@@ -41,7 +41,7 @@ rtorrent:
 ### Example
 
 :::{seealso}
-This plugin is commonly used alongside <plugin:from_rtorrent>.
+This plugin is commonly used alongside [`from_rtorrent`](/plugins/from_rtorrent).
 :::
 
 Use fields to remove after 2.0 ratio and above

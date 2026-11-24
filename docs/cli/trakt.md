@@ -1,6 +1,6 @@
 # `trakt`
 
-View and manage [Trakt authentication](/guide/trakt.md/#trakt-authentication), for use with the <plugin:trakt_list> and <plugin:trakt_lookup> plugins.
+View and manage [Trakt authentication](/guide/trakt.md/#trakt-authentication), for use with the [`trakt_list`](/plugins/trakt_list) and [`trakt_lookup`](/plugins/trakt_lookup) plugins.
 
 ## Sub-commands
 

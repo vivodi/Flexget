@@ -48,4 +48,4 @@ In order to get the daemon to start automatically on system boot, see the respec
 
 ## Scheduling
 
-The <plugin:scheduler> plugin is responsible for executing your tasks periodically. By default it will run all tasks once an hour when FlexGet is running in daemon mode. Please see the <plugin:scheduler> documentation for more information on setting up schedules.
+The [`scheduler`](/plugins/scheduler) plugin is responsible for executing your tasks periodically. By default it will run all tasks once an hour when FlexGet is running in daemon mode. Please see the [`scheduler`](/plugins/scheduler) documentation for more information on setting up schedules.

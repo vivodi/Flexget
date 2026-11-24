@@ -1336,7 +1336,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Changed
 
-- <plugin:eztv>: Support usage as a search and input plugin ([#3943](https://github.com/Flexget/Flexget/issues/3943))
+- [`eztv`](/plugins/eztv): Support usage as a search and input plugin ([#3943](https://github.com/Flexget/Flexget/issues/3943))
 
 ### Removed
 
@@ -2391,7 +2391,7 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Added
 
-- <plugin:discord> Notifier: `timestamp` support and rate-limit prevention
+- [`discord`](/plugins/discord) Notifier: `timestamp` support and rate-limit prevention
 
 ## 3.3.9 (2022-05-07)
 
@@ -2840,10 +2840,10 @@ This changelog can be updated manually, but is also automatically updated based 
 
 ### Changed
 
-- <plugin:series_remove>:
+- [`series_remove`](/plugins/series_remove):
   - Episode identifier is now optional
   - Optional `forget` parameter to remove from entire database (including `seen` plugin)
-  - [Documented](plugin:series_remove)
+  - [Documented](/plugins/series_remove)
 
 ## 3.1.133 (2021-07-22)
 
@@ -6078,7 +6078,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- Added <plugin:pending_list> plugin
+- Added [`pending_list`](/plugins/pending_list) plugin
 
 ## 2.10.92 (2017-09-16)
 
@@ -6668,7 +6668,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Added
 
-- series - [season pack](plugin:series/season_packs) support phase 1 ([#1710](https://github.com/Flexget/Flexget/issues/1761))
+- series - [season pack](/plugins/series/season_packs) support phase 1 ([#1710](https://github.com/Flexget/Flexget/issues/1761))
 
 ## 2.10.25 (2017-04-02)
 
@@ -7514,8 +7514,8 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 
 ### Changed
 
-- <plugin:move>/<plugin:copy> plugins:
-  - Changed option `filename` to `rename` since it caused issues with <plugin:filesystem> plugin.
+- [`move`](/plugins/move)/[`copy`](/plugins/copy) plugins:
+  - Changed option `filename` to `rename` since it caused issues with [`filesystem`](/plugins/filesystem) plugin.
   - jinja2 replacement render issues will not abort task and not fallback to default.
 - Daemon:
   - `flexget daemon reload` has been renamed to `flexget daemon reload-config` to avoid confusion.
@@ -8313,7 +8313,7 @@ Many deluge/transmission option names were also tweaked. See [UpgradeActions](/g
 - CLI command `flexget trakt show` has been renamed to `flexget trakt list`
 - discover `release_estimations` now defaults to `strict` meaning anything with no release date or one that lies in the future will not be included in the search
 - discover will now keep searching for new episodes until it fails to find any (maximum 100 runs). Can be set to the old behaviour with `max_reruns` plugin.
-- <plugin:aria2> is drastically simplified and many features are removed.
+- [`aria2`](/plugins/aria2) is drastically simplified and many features are removed.
 
 ### Removed
 

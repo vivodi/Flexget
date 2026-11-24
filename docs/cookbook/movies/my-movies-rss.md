@@ -22,4 +22,4 @@ tasks:
       history: no
 ```
 
-Uses plugins: <plugin:template>, <plugin:imdb_lookup>, <plugin:make_rss>, <plugin:filesystem>
+Uses plugins: [`template`](/plugins/template), [`imdb_lookup`](/plugins/imdb_lookup), [`make_rss`](/plugins/make_rss), [`filesystem`](/plugins/filesystem)

@@ -2,7 +2,7 @@
 
 Remembers downloaded entries across all tasks and rejects them on subsequent executions.
 
-This plugin is enabled on all tasks by default. See plugin <plugin:disable> for information how to disable builtin plugins. Note that disabling this will (likely) cause FlexGet to download all matches on every execution!
+This plugin is enabled on all tasks by default. See plugin [`disable`](/plugins/disable) for information how to disable builtin plugins. Note that disabling this will (likely) cause FlexGet to download all matches on every execution!
 
 ## Local Mode
 

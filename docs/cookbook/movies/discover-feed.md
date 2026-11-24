@@ -2,7 +2,7 @@
 
 This recipe aims to allow adding of movies as simple as adding a movie to your trakt.tv watchlist.
 
-This recipe goes one step further and also uses the <plugin:discover> plugin to dynamically search for the desired movies. The <plugin:torrent_alive> plugin is used to reject results that do not have at least a minimum number of seeds, which usually improves the quality of the results.
+This recipe goes one step further and also uses the [`discover`](/plugins/discover) plugin to dynamically search for the desired movies. The [`torrent_alive`](/plugins/torrent_alive) plugin is used to reject results that do not have at least a minimum number of seeds, which usually improves the quality of the results.
 
 ```yaml
 tasks:
@@ -35,4 +35,4 @@ tasks:
     transmission: yes # You could use another output plugin instead of this (deluge, qbittorrent, download)
 ```
 
-Plugins used: <plugin:priority>, <plugin:transmission>, <plugin:trakt_list>,<plugin:trakt_lookup>, <plugin:accept_all>, <plugin:movie_list>, <plugin:list_match>, <plugin:seen>, <plugin:torrent_alive>, <plugin:discover> using [search plugin](/plugins/index.md#search) [piratebay](plugin:piratebay).
+Plugins used: [`priority`](/plugins/priority), [`transmission`](/plugins/transmission), [`trakt_list`](/plugins/trakt_list),[`trakt_lookup`](/plugins/trakt_lookup), [`accept_all`](/plugins/accept_all), [`movie_list`](/plugins/movie_list), [`list_match`](/plugins/list_match), [`seen`](/plugins/seen), [`torrent_alive`](/plugins/torrent_alive), [`discover`](/plugins/discover) using [search plugin](/plugins/index.md#search) [piratebay](/plugins/piratebay).

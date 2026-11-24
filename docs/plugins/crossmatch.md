@@ -30,7 +30,7 @@ crossmatch:
   action: reject
 ```
 
-You will also need to enable <plugin:imdb_lookup> on the task in order to get imdb_id populated. Granted, this is a lot more complicated than old imdb_rated used to be, but crossmatch allows all kinds of other clever uses as well.
+You will also need to enable [`imdb_lookup`](/plugins/imdb_lookup) on the task in order to get imdb_id populated. Granted, this is a lot more complicated than old imdb_rated used to be, but crossmatch allows all kinds of other clever uses as well.
 
 ### Organize rated movies
 
@@ -90,7 +90,7 @@ tasks:
       to: /path/to/crap
 ```
 
-See <plugin:variables> plugin.
+See [`variables`](/plugins/variables) plugin.
 
 ### Accept files any entries from a Filesystem list
 

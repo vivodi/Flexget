@@ -1,6 +1,6 @@
 # `pending`
 
-View and manage entries [pending approval](plugin:pending_approval).
+View and manage entries [pending approval](/plugins/pending_approval).
 
 ## Sub-commands
 

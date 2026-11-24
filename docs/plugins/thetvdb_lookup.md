@@ -57,7 +57,7 @@ This plugin looks up more information from thetvdb.com about any entries that Fl
 
 ## Example
 
-The most common use is to look up an episode title that can be used to format a pretty filename. This example uses `tvdb_ep_name` as parsed by thetvdb_lookup in the <plugin:set> plugin to set `content_filename` (which the <plugin:deluge> plugin uses to rename the main file within a torrent.) The 'default' jinja filter is used to insert 'Unknown' if thetvdb_lookup fails to get an tvdb_ep_name for the entry.
+The most common use is to look up an episode title that can be used to format a pretty filename. This example uses `tvdb_ep_name` as parsed by thetvdb_lookup in the [`set`](/plugins/set) plugin to set `content_filename` (which the [`deluge`](/plugins/deluge) plugin uses to rename the main file within a torrent.) The 'default' jinja filter is used to insert 'Unknown' if thetvdb_lookup fails to get an tvdb_ep_name for the entry.
 
 ```yaml
 thetvdb_lookup: yes

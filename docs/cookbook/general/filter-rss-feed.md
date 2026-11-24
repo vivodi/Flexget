@@ -69,6 +69,6 @@ tasks:
     template: book
 ```
 
-Uses plugins: <plugin:template>, <plugin:priority>, <plugin:rss>, <plugin:deluge>, <plugin:no_entries_ok>, <plugin:set>, <plugin:exists_series>, <plugin:tvmaze_lookup>, <plugin:imdb_lookup>, <plugin:accept_all>, <plugin:metainfo_series>, <plugin:require_field>, <plugin:if>, <plugin:metainfo_movie>
+Uses plugins: [`template`](/plugins/template), [`priority`](/plugins/priority), [`rss`](/plugins/rss), [`deluge`](/plugins/deluge), [`no_entries_ok`](/plugins/no_entries_ok), [`set`](/plugins/set), [`exists_series`](/plugins/exists_series), [`tvmaze_lookup`](/plugins/tvmaze_lookup), [`imdb_lookup`](/plugins/imdb_lookup), [`accept_all`](/plugins/accept_all), [`metainfo_series`](/plugins/metainfo_series), [`require_field`](/plugins/require_field), [`if`](/plugins/if), [`metainfo_movie`](/plugins/metainfo_movie)
 
 [Back to The Cookbook](/cookbook/index)

@@ -64,6 +64,6 @@ Omitting `providers` means all available providers will be used, which includes 
 
 ### Related
 
-- Consider making use of the <plugin:variables> plugin to store the usernames and passwords outside of the main configuration file.
-- <plugin:periscope> plugin
-- Works well together with the <plugin:filesystem> plugin
+- Consider making use of the [`variables`](/plugins/variables) plugin to store the usernames and passwords outside of the main configuration file.
+- [`periscope`](/plugins/periscope) plugin
+- Works well together with the [`filesystem`](/plugins/filesystem) plugin

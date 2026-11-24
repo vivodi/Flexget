@@ -74,7 +74,7 @@ By default, regexp plugin will only try to match in the title and description fi
 
 ### Examples
 
-Reject drama from the tvdb_genre field which is filled by <plugin:thetvdb_lookup> plugin.
+Reject drama from the tvdb_genre field which is filled by [`thetvdb_lookup`](/plugins/thetvdb_lookup) plugin.
 
 ```yaml
 regexp:

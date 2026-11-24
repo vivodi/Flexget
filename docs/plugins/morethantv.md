@@ -37,7 +37,7 @@ Normally, you'd just want to use `all_tags: yes`
 
 ## Usage
 
-Say you want to perform a search on mtv using your [input](/plugins/index.md#input) entries, and the entries are all TV shows. You can do that using the <plugin:discover> plugin.
+Say you want to perform a search on mtv using your [input](/plugins/index.md#input) entries, and the entries are all TV shows. You can do that using the [`discover`](/plugins/discover) plugin.
 
 ```yaml
 discover:

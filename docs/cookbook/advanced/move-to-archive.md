@@ -12,7 +12,7 @@ This will find all your tv shows and movies that are no longer listed in the Del
 
 ## old-deluge Tasks
 
-- Replace `<deluge config path>` with the path to your deluge config folder as explained in the plugin <plugin:from_deluge>.
+- Replace `<deluge config path>` with the path to your deluge config folder as explained in the plugin [`from_deluge`](/plugins/from_deluge).
 
 - Change the Deluge `label` accordingly.
 
@@ -28,7 +28,7 @@ This will find all your tv shows and movies that are no longer listed in the Del
 
 - This setup will move the file types `avi|mkv|mp4|m4v` change according to your needs.
 
-- If the source folder size is under 10mb after copying it will be deleted - change `clean_source:` from <plugin:move> as wanted. - **Be careful**
+- If the source folder size is under 10mb after copying it will be deleted - change `clean_source:` from [`move`](/plugins/move) as wanted. - **Be careful**
 
 ### Copying takes time
 
@@ -152,22 +152,22 @@ tasks:
 
 Uses plugins:
 
-- <plugin:template> - was **not** used in order for easier understanding. Can be used to cut down on the amount of repeating lines.
-- <plugin:priority> - in order for the tasks to run in the proper order.
-- <plugin:disable> - used so that every run will not take into consideration any previous runs of the task. Every Deluge pull will get all files listed.
-- <plugin:list_clear>
-- <plugin:from_deluge>
-- <plugin:accept_all>
-- <plugin:list_add>
-- <plugin:manipulate>
-- <plugin:seen>
-- <plugin:filesystem>
-- <plugin:metainfo_series>
-- <plugin:list_match>
-- <plugin:require_field>
-- <plugin:if>
-- <plugin:move>
-- <plugin:metainfo_movie>
-- <plugin:age>
+- [`template`](/plugins/template) - was **not** used in order for easier understanding. Can be used to cut down on the amount of repeating lines.
+- [`priority`](/plugins/priority) - in order for the tasks to run in the proper order.
+- [`disable`](/plugins/disable) - used so that every run will not take into consideration any previous runs of the task. Every Deluge pull will get all files listed.
+- [`list_clear`](/plugins/list_clear)
+- [`from_deluge`](/plugins/from_deluge)
+- [`accept_all`](/plugins/accept_all)
+- [`list_add`](/plugins/list_add)
+- [`manipulate`](/plugins/manipulate)
+- [`seen`](/plugins/seen)
+- [`filesystem`](/plugins/filesystem)
+- [`metainfo_series`](/plugins/metainfo_series)
+- [`list_match`](/plugins/list_match)
+- [`require_field`](/plugins/require_field)
+- [`if`](/plugins/if)
+- [`move`](/plugins/move)
+- [`metainfo_movie`](/plugins/metainfo_movie)
+- [`age`](/plugins/age)
 
 [Back to The Cookbook](/cookbook/index)

@@ -1,6 +1,6 @@
 # From Digest
 
-This plugin outputs entries which have been collected by the <plugin:digest> plugin. See [that](plugin:digest) wiki page for more usage examples.
+This plugin outputs entries which have been collected by the [`digest`](/plugins/digest) plugin. See [that](/plugins/digest) wiki page for more usage examples.
 
 ## Configuration
 

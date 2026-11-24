@@ -20,6 +20,6 @@ tasks:
     archive: yes
 ```
 
-Uses Plugins/<plugin:manipulate>, Plugins/<plugin:html>
+Uses Plugins/[`manipulate`](/plugins/manipulate), Plugins/[`html`](/plugins/html)
 
 [Back to The Cookbook](/cookbook/index)

@@ -1,4 +1,4 @@
-# [Done!](plugin:series/season_packs) Season Packs
+# [Done!](/plugins/series/season_packs) Season Packs
 
 ## Reasoning
 

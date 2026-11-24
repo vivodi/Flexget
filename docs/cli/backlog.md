@@ -1,6 +1,6 @@
 # `backlog`
 
-View or clear entries from the <plugin:backlog> plugin.
+View or clear entries from the [`backlog`](/plugins/backlog) plugin.
 
 ## Actions
 

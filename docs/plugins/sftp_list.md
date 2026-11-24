@@ -1,6 +1,6 @@
 # SFTP List
 
-Generate entries from SFTP to download with <plugin:sftp_download>. This plugin requires the pysftp Python module and its dependencies.
+Generate entries from SFTP to download with [`sftp_download`](/plugins/sftp_download). This plugin requires the pysftp Python module and its dependencies.
 
 ## Prerequisites
 

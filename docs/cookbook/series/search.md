@@ -2,9 +2,9 @@
 
 This recipe will cause FlexGet to search for the next episode you need for any of your configured series rather than wait for it to appear in a rss feed for example.
 
-The <plugin:discover> plugin will act as an input just like <plugin:rss> plugin would. It does intelligent searches from listed [search](/plugins/index.md#search) plugins. The content it tries to find comes from the configured <plugin:next_series_episodes> plugin. The next_series_episodes plugin will output the next episodes from all of your series configured in the task, even if they come from a template or via some other manner.
+The [`discover`](/plugins/discover) plugin will act as an input just like [`rss`](/plugins/rss) plugin would. It does intelligent searches from listed [search](/plugins/index.md#search) plugins. The content it tries to find comes from the configured [`next_series_episodes`](/plugins/next_series_episodes) plugin. The next_series_episodes plugin will output the next episodes from all of your series configured in the task, even if they come from a template or via some other manner.
 
-If FlexGet does not already have a history of a given show, normally the [begin](plugin:series/begin) option or `series begin` command must be used for the series in order for <plugin:next_series_episodes> to start working. In this example we set the `from_start` option of <plugin:next_series_episodes> so that FlexGet will start looking for the episodes of all shows starting at the first one.
+If FlexGet does not already have a history of a given show, normally the [begin](/plugins/series/begin) option or `series begin` command must be used for the series in order for [`next_series_episodes`](/plugins/next_series_episodes) to start working. In this example we set the `from_start` option of [`next_series_episodes`](/plugins/next_series_episodes) so that FlexGet will start looking for the episodes of all shows starting at the first one.
 
 ```yaml
 templates:

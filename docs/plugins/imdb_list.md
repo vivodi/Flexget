@@ -5,12 +5,12 @@ This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
 
 :::{warning}
-IMDb enforces captchas more often than not, which the plugin currently cannot handle. If login fails, please open an issue on [Github](https://www.github.com/Flexget/Flexget/issues). If you do not need to alter IMDb lists, you can use <plugin:imdb_watchlist> instead.
+IMDb enforces captchas more often than not, which the plugin currently cannot handle. If login fails, please open an issue on [Github](https://www.github.com/Flexget/Flexget/issues). If you do not need to alter IMDb lists, you can use [`imdb_watchlist`](/plugins/imdb_watchlist) instead.
 :::
 
 Creates an [Entry](/guide/entry) for each item in an IMDb list.
 
-This plugin is useful for example when used in a task with the <plugin:movie_list> plugin to add movies from your IMDb watchlist to your movie list, or to filter entries directly against the watchlist via <plugin:list_match> (see example below).
+This plugin is useful for example when used in a task with the [`movie_list`](/plugins/movie_list) plugin to add movies from your IMDb watchlist to your movie list, or to filter entries directly against the watchlist via [`list_match`](/plugins/list_match) (see example below).
 
 **Notes:**
 
@@ -44,7 +44,7 @@ imdb_list:
   list: watchlist
 ```
 
-**Set Cookie with <plugin:variables>:**
+**Set Cookie with [`variables`](/plugins/variables):**
 
 variables.yaml:
 

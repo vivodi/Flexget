@@ -1,6 +1,6 @@
 # `regexp-list`
 
-View and manage [regexp lists](plugin:regexp_list).
+View and manage [regexp lists](/plugins/regexp_list).
 
 ## Sub-commands
 

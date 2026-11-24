@@ -1,6 +1,6 @@
 # Tail
 
-Similar to the <plugin:text> plugin but remembers the file position and continues from it. This plugins does NOT work for log files that are rotated.
+Similar to the [`text`](/plugins/text) plugin but remembers the file position and continues from it. This plugins does NOT work for log files that are rotated.
 
 **Example:**
 

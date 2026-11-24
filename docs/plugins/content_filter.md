@@ -7,7 +7,7 @@ This plugin does not accept entries on its own, only rejects already accepted en
 :::
 
 :::{warning}
-`content_filter` doesn't work with magnet links, as it works by analyzing the file list present in the .torrent file. You can include the <plugin:magnets> plugin to reject any magnet entries.
+`content_filter` doesn't work with magnet links, as it works by analyzing the file list present in the .torrent file. You can include the [`magnets`](/plugins/magnets) plugin to reject any magnet entries.
 :::
 
 | Field              | Default | Description                                                                                                          |
@@ -64,7 +64,7 @@ content_filter:
   require_mainfile: yes
 ```
 
-- Reject torrent if none of its files match any of the entries in a previously populated <plugin:regexp_list>
+- Reject torrent if none of its files match any of the entries in a previously populated [`regexp_list`](/plugins/regexp_list)
 
 ```yaml
 content_filter:

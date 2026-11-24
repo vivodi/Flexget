@@ -1,6 +1,6 @@
 # Text
 
-Parse any text for entries using regular expression. This doesn't work well with HTML, please use <plugin:html> instead.
+Parse any text for entries using regular expression. This doesn't work well with HTML, please use [`html`](/plugins/html) instead.
 
 ```yaml
 text:

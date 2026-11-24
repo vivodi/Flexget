@@ -14,7 +14,7 @@ Alternatively, if you already have _lf_session_ set in flexget cookies, you can 
 lostfilm: yes
 ```
 
-Lostfilm plugin extracts original series names, therefore you need to specify original series names for <plugin:series> plugin.
+Lostfilm plugin extracts original series names, therefore you need to specify original series names for [`series`](/plugins/series/index) plugin.
 
 ## Advanced usage
 
@@ -66,6 +66,6 @@ tasks:
         - 'Stranger Things'
 ```
 
-## <plugin:series> support
+## [`series`](/plugins/series/index) support
 
-If access to lostfilm site is blocked by your ISP, you can use <plugin:series> plugin.
+If access to lostfilm site is blocked by your ISP, you can use [`series`](/plugins/series/index) plugin.

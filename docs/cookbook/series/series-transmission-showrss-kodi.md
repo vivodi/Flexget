@@ -88,8 +88,8 @@ to run every 30 minutes
 0,30 * * * * /usr/local/bin/flexget -l /var/log/flexget.log execute --tasks=download-showrss
 ```
 
-- <plugin:all_series>: The RSS url determines what shows to grab so we grab them all
-- <plugin:transmission>: Use the local Transmission service to download and use all defaults
+- [`all_series`](/plugins/all_series): The RSS url determines what shows to grab so we grab them all
+- [`transmission`](/plugins/transmission): Use the local Transmission service to download and use all defaults
 - `clean_transmission`: Remove torrents that are done downloading/seeding. The **transmission_seed_limits** option must be set in order for this plugin to work
 
 ## sort-shows task
@@ -108,11 +108,11 @@ content:
 /usr/local/bin/flexget -l /var/log/flexget.log execute --tasks sort-shows
 ```
 
-- <plugin:filesystem>: Go through the directory where Transmission downloads and find video files
-- <plugin:accept_all>: We don't want to reject anything that has been downloaded
-- <plugin:disable>: Disable the **seen** plugin since we may want to re-download a show manually
-- <plugin:regexp>: Ignore video samples
-- <plugin:series>: The series plugin is used to list all of the shows we want to go through. Since we do not want anything rejected, we have to set the **parse_only** option. To apply that option to every series we need to create a group and apply the setting to the group. <plugin:all_series> with **parse_only** did not work for some reason.
-- <plugin:thetvdb_lookup>: Look up the file naming so that Kodi with scrape properly
-- <plugin:copy>: Use copy instead of move so that seeding will work. `clean_transmission` plugin will delete the original download
-- <plugin:kodi_library>: Send a remote command to Kodi to update the video library
+- [`filesystem`](/plugins/filesystem): Go through the directory where Transmission downloads and find video files
+- [`accept_all`](/plugins/accept_all): We don't want to reject anything that has been downloaded
+- [`disable`](/plugins/disable): Disable the **seen** plugin since we may want to re-download a show manually
+- [`regexp`](/plugins/regexp): Ignore video samples
+- [`series`](/plugins/series/index): The series plugin is used to list all of the shows we want to go through. Since we do not want anything rejected, we have to set the **parse_only** option. To apply that option to every series we need to create a group and apply the setting to the group. [`all_series`](/plugins/all_series) with **parse_only** did not work for some reason.
+- [`thetvdb_lookup`](/plugins/thetvdb_lookup): Look up the file naming so that Kodi with scrape properly
+- [`copy`](/plugins/copy): Use copy instead of move so that seeding will work. `clean_transmission` plugin will delete the original download
+- [`kodi_library`](/plugins/kodi_library): Send a remote command to Kodi to update the video library

@@ -10,14 +10,14 @@ Intelligent filter for TV-series.
 
 ## Features
 
-- Episode history aware, no duplicate downloads - refer to <plugin:seen> plugin page for more information
+- Episode history aware, no duplicate downloads - refer to [`seen`](/plugins/seen) plugin page for more information
 - Plenty of [quality](quality.md) options
 - [Timeframe](timeframe.md), when used with sort_by plugin, selects the entry best matching the criteria in given timeframe
 - [Proper & Repack](propers.md) aware
 - Specials aware (grabs episodes with the series title and the word 'special')
-- Tries to ignore season packs (if not configured explicitly to get them), you can use <plugin:content_size> for extra insurance against them.
+- Tries to ignore season packs (if not configured explicitly to get them), you can use [`content_size`](/plugins/content_size) for extra insurance against them.
 - Supports double episodes. i.e. S01E01-E02
-- [Series searching support](/cookbook/series/search) (via <plugin:discover> and <plugin:next_series_episodes> plugins)
+- [Series searching support](/cookbook/series/search) (via [`discover`](/plugins/discover) and [`next_series_episodes`](/plugins/next_series_episodes) plugins)
 
 **Simple configuration:**
 
@@ -35,7 +35,7 @@ So if we get same episode twice:
 - Some.Series.S2E10.720p.x264-FlexGet
 - Some.Series.S2E10.HR.x264-FooBar
 
-Only one of them is downloaded, with default configuration the first entry matching quality requirements is chosen. In this example we have no specific requirements. To get the best quality within current execution you can sort qualities with <plugin:sort_by> plugin.
+Only one of them is downloaded, with default configuration the first entry matching quality requirements is chosen. In this example we have no specific requirements. To get the best quality within current execution you can sort qualities with [`sort_by`](/plugins/sort_by) plugin.
 
 ```yaml
 sort_by:
@@ -69,7 +69,7 @@ The series plugin supports a number of settings to customize it's behavior. Thou
 | [propers](propers.md)                              | Configure how propers are handled.                                                                                 |
 | [qualities](qualities.md)                          | Download all listed qualities when they become available.                                                          |
 | [quality](quality.md)                              | Required quality.                                                                                                  |
-| [set](set)                                         | Use <plugin:set> plugin to set any fields for this series.                                                         |
+| [set](set)                                         | Use [`set`](/plugins/set) plugin to set any fields for this series.                                                |
 | [special_ids](special_ids)                         | Defines other IDs which will cause entries to be flagged as specials.                                              |
 | [specials](specials.md)                            | Turn off specials support for series. (on by default)                                                              |
 | [target](timeframe.md)                             | The target quality that should be downloaded without waiting for `timeframe` to complete.                          |
@@ -81,13 +81,13 @@ The series plugin supports a number of settings to customize it's behavior. Thou
 
 These plugins are complementary to the series plugin.
 
-| Name                          | Description                                                                                                                                                                                                  |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <plugin:all_series>           | Grab all series in the task                                                                                                                                                                                  |
-| <plugin:configure_series>     | Automatically configures series by using another input, some examples: <plugin:trakt_list> and <plugin:filesystem>.<br> With this you don't need to maintain series configuration in the configuration file. |
-| <plugin:series_premiere>      | Download all premieres                                                                                                                                                                                       |
-| <plugin:next_series_episodes> | Emit next episodes for <plugin:discover>                                                                                                                                                                     |
-| <plugin:next_series_seasons>  | Emit next seasons for <plugin:discover>                                                                                                                                                                      |
+| Name                                                    | Description                                                                                                                                                                                                                                  |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`all_series`](/plugins/all_series)                     | Grab all series in the task                                                                                                                                                                                                                  |
+| [`configure_series`](/plugins/configure_series)         | Automatically configures series by using another input, some examples: [`trakt_list`](/plugins/trakt_list) and [`filesystem`](/plugins/filesystem).<br> With this you don't need to maintain series configuration in the configuration file. |
+| [`series_premiere`](/plugins/series_premiere)           | Download all premieres                                                                                                                                                                                                                       |
+| [`next_series_episodes`](/plugins/next_series_episodes) | Emit next episodes for [`discover`](/plugins/discover)                                                                                                                                                                                       |
+| [`next_series_seasons`](/plugins/next_series_seasons)   | Emit next seasons for [`discover`](/plugins/discover)                                                                                                                                                                                        |
 
 ## Notes
 

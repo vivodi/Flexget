@@ -39,7 +39,7 @@ tasks:
 
 ### Example with custom identifier
 
-The <plugin:metainfo_series> and <plugin:metainfo_movie> plugins will, by default, set an identifier.
+The [`metainfo_series`](/plugins/metainfo_series) and [`metainfo_movie`](/plugins/metainfo_movie) plugins will, by default, set an identifier.
 
 You can override the format using [Jinja Templates](/guide/jinja).
 
@@ -48,7 +48,7 @@ best_quality:
   identified_by: '{{ some_identifying_field }}'
 ```
 
-### Example with <plugin:timeframe> and <plugin:upgrade>
+### Example with [`timeframe`](/plugins/timeframe) and [`upgrade`](/plugins/upgrade)
 
 In this example the first task will download movies, waiting 1 day for 1080p. If 720p and 1080p of the same movie appears up in the feed at the same time best_quality will ensure only the best is accepted by imdb.
 

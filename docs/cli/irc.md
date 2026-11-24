@@ -1,6 +1,6 @@
 # `irc`
 
-View and manage <plugin:irc> connections.
+View and manage [`irc`](/plugins/irc) connections.
 
 ## Actions
 

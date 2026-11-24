@@ -8,22 +8,22 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ## Configuration
 
-| Option      | Type    | Description                                                                                                | Default                                  |
-| ----------- | ------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| **api_key** | text    | User's API key. Can also be a list. **Required**                                                           |                                          |
-| device      | text    | Target a specific device. Can also be a list                                                               |                                          |
-| url         | URL     | Notification URL                                                                                           | Gets default from <plugin:notify> plugin |
-| url_title   | text    | Text to be displayed as URL title                                                                          |                                          |
-| important   | yes/no  | Indicator whether the message should be visually marked as important within client app                     | `no`                                     |
-| silent      | yes/no  | If set to True will prevent sending toast notifications to connected devices, resulting in silent delivery | `no`                                     |
-| image       | URL     | Image thumbnail URL link                                                                                   |                                          |
-| source      | text    | Notification source name that will be displayed instead of authorization token's app name.                 | `FlexGet`                                |
-| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maximum is `43200`.         |                                          |
+| Option      | Type    | Description                                                                                                | Default                                              |
+| ----------- | ------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| **api_key** | text    | User's API key. Can also be a list. **Required**                                                           |                                                      |
+| device      | text    | Target a specific device. Can also be a list                                                               |                                                      |
+| url         | URL     | Notification URL                                                                                           | Gets default from [`notify`](/plugins/notify) plugin |
+| url_title   | text    | Text to be displayed as URL title                                                                          |                                                      |
+| important   | yes/no  | Indicator whether the message should be visually marked as important within client app                     | `no`                                                 |
+| silent      | yes/no  | If set to True will prevent sending toast notifications to connected devices, resulting in silent delivery | `no`                                                 |
+| image       | URL     | Image thumbnail URL link                                                                                   |                                                      |
+| source      | text    | Notification source name that will be displayed instead of authorization token's app name.                 | `FlexGet`                                            |
+| timetolive  | numeric | Time in minutes after which message automatically gets purged. Minimum is `0`, maximum is `43200`.         |                                                      |
 
 ### Examples
 
 :::{warning}
-Examples show a specific scenario usage of the <plugin:notify> plugin. See its wiki for a more detailed usage exaplantion.
+Examples show a specific scenario usage of the [`notify`](/plugins/notify) plugin. See its wiki for a more detailed usage exaplantion.
 :::
 
 ```yaml

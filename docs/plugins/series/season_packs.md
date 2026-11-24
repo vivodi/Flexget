@@ -94,5 +94,5 @@ In all cases and modes, once a season pack is accepted, that particular season w
 
 ### Developer notes
 
-- If you're creating/modifying an input plugin, and would like it to emit search string that'll match season pack format, add `season_pack_lookup = True` to the entry. That way the estimator used by <plugin:discover> plugin know to lookup that entity as a season and not an episode.
+- If you're creating/modifying an input plugin, and would like it to emit search string that'll match season pack format, add `season_pack_lookup = True` to the entry. That way the estimator used by [`discover`](/plugins/discover) plugin know to lookup that entity as a season and not an episode.
 - If you're creating/modifying a search plugin, `series` parser adds `season_pack = True` to entries that were parsed to be a season pack, so you could search for that in case the relevant search site has different functionality for season packs.

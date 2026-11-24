@@ -1,6 +1,6 @@
 # `archive`
 
-Search and manipulate the <plugin:archive> plugin database.
+Search and manipulate the [`archive`](/plugins/archive) plugin database.
 
 ## Sub-commands
 

@@ -6,7 +6,7 @@ This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 
 Creates an [Entry](/guide/entry) for each show in your [Sonarr](https://sonarr.tv/) show list (including ended ones by default).
 
-This plugin can be used with the <plugin:discover> or <plugin:configure_series> plugins to add those shows to the shows list.
+This plugin can be used with the [`discover`](/plugins/discover) or [`configure_series`](/plugins/configure_series) plugins to add those shows to the shows list.
 
 ## Plugin Settings
 
@@ -25,7 +25,7 @@ The following settings are optional:
 | **port**                          | This is the port used by your Sonarr installation (usually 8989)                                                                                                                                                                                                                                         | `80`                       |
 | **include_ended**                 | Decides whether to retrieve ended shows.                                                                                                                                                                                                                                                                 | True                       |
 | **only_monitored**                | Retrieves only [monitored](https://github.com/Sonarr/Sonarr/wiki/Monitoring-Series-and-Episodes) shows on Sonarr                                                                                                                                                                                         | False                      |
-| **include_data**                  | Decides whether to send quality profile, cutoff quality and original show path to Flexget. Relevant only when combining with <plugin:configure_series> plugin                                                                                                                                            | False                      |
+| **include_data**                  | Decides whether to send quality profile, cutoff quality and original show path to Flexget. Relevant only when combining with [`configure_series`](/plugins/configure_series) plugin                                                                                                                      | False                      |
 | **ignore_episodes_with_files**    | Unmonitors any episodes with a file                                                                                                                                                                                                                                                                      | False                      |
 | **ignore_episodes_without_files** | Unmonitors any episodes without a file                                                                                                                                                                                                                                                                   | False                      |
 | **search_missing_episodes**       | Searches for missing files after applying `ignore_episodes_with_files`. It can be used to control which episodes Sonarr monitors after adding the series, ignoring episodes with and without files will only monitor future episodes.                                                                    | True                       |

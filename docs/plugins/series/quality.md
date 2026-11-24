@@ -33,4 +33,4 @@ series:
     - name of series 4
 ```
 
-See [groups](plugin:series/per-group-settings) for more information.
+See [groups](/plugins/series/per-group-settings) for more information.

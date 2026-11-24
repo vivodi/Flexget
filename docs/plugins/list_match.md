@@ -4,7 +4,7 @@
 This is part of [managed list](/plugins/index.md#managed-list) plugin system.
 :::
 
-This is a filter plugin that uses a list to accept or reject generated entries based on other list content. For operating any input see <plugin:crossmatch> plugin instead.
+This is a filter plugin that uses a list to accept or reject generated entries based on other list content. For operating any input see [`crossmatch`](/plugins/crossmatch) plugin instead.
 
 ## Syntax
 
@@ -24,7 +24,7 @@ list_match:
 | single_match    | yes     | By default, `list_match` will accept the first entry it sees from the list, so even if there are multiple potential matches, only the first one will be used If you wish to match **all** entries and not just the first one, use the `no` option. |
 
 :::{note}
-Each list plugin matches differently, eg. <plugin:movie_list> matches on metainfo identifiers (eg. imdb_id) while <plugin:entry_list> matches solely on entry title. Consult the list plugin's wiki page for more details.
+Each list plugin matches differently, eg. [`movie_list`](/plugins/movie_list) matches on metainfo identifiers (eg. imdb_id) while [`entry_list`](/plugins/entry_list) matches solely on entry title. Consult the list plugin's wiki page for more details.
 :::
 
 ## Examples
@@ -42,7 +42,7 @@ quality: 720p+ bluray
 imdb_lookup: yes
 ```
 
-This requires that [movie list](plugin:movie_list) is either managed by hand or synced automatically from other sources. Check [movie list](plugin:movie_list) page for more information about that.
+This requires that [movie list](/plugins/movie_list) is either managed by hand or synced automatically from other sources. Check [movie list](/plugins/movie_list) page for more information about that.
 
 ### Sync lists (untested)
 

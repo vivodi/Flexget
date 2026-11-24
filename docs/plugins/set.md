@@ -11,7 +11,7 @@ set:
 
 ## Set as a sub-plugin
 
-Certain plugins enable set commands to be called for a specific subset of entries from a task. Currently <plugin:regexp> and <plugin:series> support this format. The use of set in these cases is best understandable through examples.
+Certain plugins enable set commands to be called for a specific subset of entries from a task. Currently [`regexp`](/plugins/regexp) and [`series`](/plugins/series/index) support this format. The use of set in these cases is best understandable through examples.
 To set the stop ratio option for Some Show:
 
 ```yaml
@@ -36,7 +36,7 @@ regexp:
 
 Calling set however does not do much unless another plugin uses the information you have set. The following plugins (and likely more than listed here) will use values you have set with this plugin.
 
-**<plugin:deluge>**
+**[`deluge`](/plugins/deluge)**
 
 - `path`
 - `movedone`
@@ -53,7 +53,7 @@ Calling set however does not do much unless another plugin uses the information 
 - `automanaged`
 - `content_filename`
 
-**<plugin:transmission>**
+**[`transmission`](/plugins/transmission)**
 
 - `path`
 - `content_filename`
@@ -63,7 +63,7 @@ Calling set however does not do much unless another plugin uses the information 
 - `maxdownspeed`
 - `ratio`
 
-**<plugin:download>**
+**[`download`](/plugins/download)**
 
 - `path`
 - `filename`

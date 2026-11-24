@@ -1,6 +1,6 @@
 # `rejected`
 
-List or clear [remembered rejections](plugin:remember_rejected).
+List or clear [remembered rejections](/plugins/remember_rejected).
 
 ## Sub-commands
 

@@ -26,6 +26,6 @@ feeds:
       - some series
 ```
 
-Uses plugins: <plugin:template>, <plugin:make_rss>
+Uses plugins: [`template`](/plugins/template), [`make_rss`](/plugins/make_rss)
 
 [Back to The Cookbook](/cookbook/index)

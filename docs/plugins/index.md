@@ -254,8 +254,6 @@ pogcal_acquired: Mark accepted episodes on [pogdesign TV calendar](http://pogdes
 subtitles: Download subtitles from opensubtitles.org.
 ```
 
-(notifier-services-output)=
-
 ### Notifier services output
 
 Send notifications for accepted entries via various notification services. To allow any service to be used for any type of notification, FlexGet separates the plugins that generate messages from those that deliver them.

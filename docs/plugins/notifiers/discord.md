@@ -8,11 +8,11 @@ This plugin is used to send notification to a discord server using the [webhook]
 
 ## Configuration
 
-| Option       | Type  | Description                                                                              | Default   |
-| ------------ | ----- | ---------------------------------------------------------------------------------------- | --------- |
-| web_hook_url | url   | Server webhook url. **Required**                                                         |           |
-| username     | text  | override the default username of the webhook                                             | `Flexget` |
-| avatar_url   | url   | override the default avatar of the webhook                                               |           |
+| Option       | Type  | Description                                                                               | Default   |
+| ------------ | ----- | ----------------------------------------------------------------------------------------- | --------- |
+| web_hook_url | url   | Server webhook url. **Required**                                                          |           |
+| username     | text  | override the default username of the webhook                                              | `Flexget` |
+| avatar_url   | url   | override the default avatar of the webhook                                                |           |
 | embeds       | array | [embedded](https://discordapp.com/developers/docs/resources/channel#embed-object) content |           |
 
 ## Examples

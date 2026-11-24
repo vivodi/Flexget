@@ -8,24 +8,24 @@ This plugin provides the ability to send flexget notifications via the cross-pla
 
 ## Configuration
 
-| Option          | Type    | Description                                                                                                          | Default    |
-| --------------- | ------- | -------------------------------------------------------------------------------------------------------------------- | ---------- |
-| **private_key** | text    | Pushsafer's private or alias key. **Required.**                                                                      |            |
-| device          | text    | Target a specific device or device group id.                                                                         | blank      |
-| url             | URL     | Notification URL                                                                                                     | blank      |
-| url_title       | text    | Text to be displayed as URL title                                                                                    | blank      |
+| Option          | Type    | Description                                                                                                           | Default    |
+| --------------- | ------- | --------------------------------------------------------------------------------------------------------------------- | ---------- |
+| **private_key** | text    | Pushsafer's private or alias key. **Required.**                                                                       |            |
+| device          | text    | Target a specific device or device group id.                                                                          | blank      |
+| url             | URL     | Notification URL                                                                                                      | blank      |
+| url_title       | text    | Text to be displayed as URL title                                                                                     | blank      |
 | sound           | numeric | Override default notification sound. Must one of [Pushsafer's supported sounds](https://www.pushsafer.com/en/pushapi) | blank      |
 | icon            | numeric | Override default notification icon. Must one of [Pushsafer's supported icons](https://www.pushsafer.com/en/pushapi)   | 1 or blank |
-| iconcolor       | text    | The icons color. Hexadecimal Colorcode, Example: #FF0000                                                             | blank      |
-| vibration       | numeric | How often the device should vibrate (0-3)                                                                            | 0          |
-| priority        | numeric | Notification priority, -2=lowest, -1=lower, 0=normal, 1=high, 2=highest (Critical Alerts)                            | 0          |
-| time2live       | numeric | Time in minutes, after which message automatically gets purged (0-43200)                                             | 0 or blank |
-| retry           | numeric | Time in seconds, after a message should resend (60-10800).                                                           | 0 or blank |
-| expire          | numeric | Time in seconds, after the retry/resent should stop (60-10800).                                                      | 0 or blank |
-| confirm         | numeric | Time in seconds after a message is resent before being confirmed (10-10800)                                          | 0 or blank |
-| answer          | numeric | 1 = Answer is possible, 0 = Answer is not possible.                                                                  | 0 or blank |
-| answeroptions   | text    | predefined answer options divided by a pipe character e.g. Yes\|No\|Maybe                                            | blank      |
-| answerforce     | numeric | Force Answer 1=yes 0=no                                                                                              | 0 or blank |
+| iconcolor       | text    | The icons color. Hexadecimal Colorcode, Example: #FF0000                                                              | blank      |
+| vibration       | numeric | How often the device should vibrate (0-3)                                                                             | 0          |
+| priority        | numeric | Notification priority, -2=lowest, -1=lower, 0=normal, 1=high, 2=highest (Critical Alerts)                             | 0          |
+| time2live       | numeric | Time in minutes, after which message automatically gets purged (0-43200)                                              | 0 or blank |
+| retry           | numeric | Time in seconds, after a message should resend (60-10800).                                                            | 0 or blank |
+| expire          | numeric | Time in seconds, after the retry/resent should stop (60-10800).                                                       | 0 or blank |
+| confirm         | numeric | Time in seconds after a message is resent before being confirmed (10-10800)                                           | 0 or blank |
+| answer          | numeric | 1 = Answer is possible, 0 = Answer is not possible.                                                                   | 0 or blank |
+| answeroptions   | text    | predefined answer options divided by a pipe character e.g. Yes\|No\|Maybe                                             | blank      |
+| answerforce     | numeric | Force Answer 1=yes 0=no                                                                                               | 0 or blank |
 
 ### Examples
 

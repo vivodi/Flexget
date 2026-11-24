@@ -27,6 +27,6 @@ All options available are optional.
 
 | Name          | Description                                                                                                        |
 | ------------- | ------------------------------------------------------------------------------------------------------------------ |
-| use-ssl       | Defines whether or not it should use SSL login.                                                                     |
-| ftp_tmp_path  | Defines the local path in which the media will be downloaded.                                                     |
+| use-ssl       | Defines whether or not it should use SSL login.                                                                    |
+| ftp_tmp_path  | Defines the local path in which the media will be downloaded.                                                      |
 | delete_origin | If set to True (False by default), the downloaded content will be deleted on the server after successful retrieval |

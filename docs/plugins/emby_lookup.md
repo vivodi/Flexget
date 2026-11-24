@@ -30,7 +30,7 @@ emby_lookup will populate several entry fields that can be used in other plugins
 | emby_format_3d      | 3D format                      |
 | emby_quality        | Quality for emby               |
 | emby_subtitles      | Loaded subtitles in emby       |
-| emby_download_url   | Url for media download          |
+| emby_download_url   | Url for media download         |
 | emby_library_name   | Library name in emby           |
 | emby_page           | Emby Page                      |
 

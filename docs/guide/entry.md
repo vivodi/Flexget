@@ -24,7 +24,7 @@ Use `--dump` option to see your task content as this list is not complete or alw
 
 | Name                           | Created by                        | Description                                                                                                                               |
 | ------------------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| id                             | multiple plugins                  | Set by metainfo plugins to the unique identifier for this entry. IE: "movie 2010" or "series S01E01"                                       |
+| id                             | multiple plugins                  | Set by metainfo plugins to the unique identifier for this entry. IE: "movie 2010" or "series S01E01"                                      |
 | path                           | multiple plugins                  | Path where this entry content should be saved                                                                                             |
 | description                    | <plugin:rss>                      | Item description                                                                                                                          |
 | rss_pubdate                    | <plugin:rss>                      | Date the RSS item was published                                                                                                           |
@@ -80,7 +80,7 @@ Use `--dump` option to see your task content as this list is not complete or alw
 | plex_status                    | <plugin:plex>                     | Entry status: seen, inprogress or unwatched.                                                                                              |
 | plex_url                       | <plugin:plex>                     | Original plex url.                                                                                                                        |
 | plex_userrating                | <plugin:plex>                     | Rating given by the user. From 1 to 10                                                                                                    |
-| plex_key                       | <plugin:plex>                     | Internal Plex identifier for the Media                                                                                                 |
+| plex_key                       | <plugin:plex>                     | Internal Plex identifier for the Media                                                                                                    |
 | tvdb_series_name               | <plugin:thetvdb_lookup>           | Series name provided by thetvdb                                                                                                           |
 | tvdb_rating                    | <plugin:thetvdb_lookup>           | Series rating                                                                                                                             |
 | tvdb_status                    | <plugin:thetvdb_lookup>           | Series status(Continuing or Ended)                                                                                                        |

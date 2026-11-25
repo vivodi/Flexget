@@ -93,16 +93,6 @@ html_theme_options = {
     },
     'navbar_align': 'left',
     'header_links_before_dropdown': 6,
-    'external_links': [
-        {
-            'url': 'https://github.com/Flexget/Flexget/discussions',
-            'name': 'Forum',
-        },
-        {
-            'url': 'https://github.com/Flexget/Flexget/issues',
-            'name': 'Bug Reports',
-        }
-    ],
     'search_as_you_type': True,
     'icon_links': [
         {

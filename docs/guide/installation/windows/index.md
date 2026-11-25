@@ -1,7 +1,7 @@
 # Windows
 
 :::{warning}
-FlexGet is currently mostly command line based, although we have an experimental [Web UI](/guide/web-ui/v2) under development. Be aware that this is not "double click to install and a beautiful UI pops up". But it's not that hard either. [Help is available.](/guide/support)
+FlexGet is currently mostly command line based, although we have an experimental [Web UI](/guide/web-ui/v2) under development. Be aware that this is not "double click to install and a beautiful UI pops up". But it's not that hard either. [Help is available.](/support)
 :::
 
 ## Set up environment

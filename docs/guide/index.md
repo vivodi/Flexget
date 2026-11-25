@@ -8,27 +8,28 @@ This guide is an overview and explains the important features; plugin details ar
 
 installation/index
 upgrading/index
+configuration/index
 ```
 
 ```{toctree}
 :caption: Core concepts
 :maxdepth: 2
 
-configuration/index
 entry
 filtering
 builtin
+url-rewriters
 qualities
 daemon
 jinja
-url-rewriters
 ```
 
 ```{toctree}
-:caption: Miscellaneous
+:caption: Topic guides
 :maxdepth: 2
+
+environment-variables
 web-ui/index
 api
 trakt
-support
 ```

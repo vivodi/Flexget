@@ -81,3 +81,4 @@ It supports torrents, NZBs, podcasts, comics, TV shows, movies, RSS feeds, HTML,
    dev/index
    API <api/flexget>
    changelog
+   support

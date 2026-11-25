@@ -1,4 +1,4 @@
-# Community & Support
+# Support
 
 ## Chat
 

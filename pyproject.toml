@@ -167,7 +167,10 @@ dependency-groups.docs = { requires-python = ">=3.13" }
 
 [tool.ruff]
 line-length = 99
-extend-exclude = [ "flexget/ui" ]
+extend-exclude = [
+  "*.md",       # We'll continue using `blacken-docs` for now. See https://github.com/astral-sh/ruff/issues/30967,
+  "flexget/ui",
+]
 preview = true
 format.quote-style = "single"
 format.docstring-code-format = true  # Ruff’s documentation claims that this will become the default behavior in the future, so we won’t need to specify it explicitly.
@@ -240,8 +243,8 @@ per-file-target-version."scripts/cleanup_cassettes.py" = "py312"  # Remove when 
 
 [tool.codespell]
 ignore-words-list = [
-  "SSEE",
   "ListIn",
+  "SSEE",
 ]
 skip = [
   "**/cassettes/*",

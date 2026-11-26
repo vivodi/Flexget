@@ -1,6 +1,7 @@
-import os
 import re
 import textwrap
+from pathlib import PurePosixPath
+
 from docutils import nodes
 from docutils.parsers.rst import Directive, directives
 from docutils.statemachine import StringList
@@ -12,22 +13,21 @@ logger = logging.getLogger(__name__)
 
 
 def _get_default_display_name(docname):
-    """
-    Return the default display name for a given Sphinx `docname`.
+    """Return the default display name for a given Sphinx `docname`.
+
     If the document is `*/index`, return the parent directory name `*`.
     Otherwise, return the filename without extension.
     """
-    norm_docname = docname.replace('\\', '/')
-    base_name = os.path.splitext(os.path.basename(norm_docname))[0]
-    if base_name == 'index':
-        parent_dir = os.path.basename(os.path.dirname(norm_docname))
-        if parent_dir:
-            return parent_dir
+    path = PurePosixPath(docname.replace('\\', '/'))
+    base_name = path.stem
+    if base_name == 'index' and path.parent.name:
+        return path.parent.name
     return base_name
 
 
 class PluginTableDirective(Directive):
-    """
+    """Render a plugin table and register its entries in the toctree.
+
     Basic usage:
 
         ```{plugintable}
@@ -51,7 +51,8 @@ class PluginTableDirective(Directive):
             - Supports RSS 2.0
             - Supports Atom
         ```
-        """
+    """
+
     has_content = True
     required_arguments = 0
     optional_arguments = 0
@@ -62,8 +63,8 @@ class PluginTableDirective(Directive):
     }
 
     def _parse_line(self, line, line_lineno):
-        """
-        Parse a single line in the format: path/to/doc : Description text.
+        """Parse a single line in the format: path/to/doc : Description text.
+
         Raises a directive error if the colon or description is missing.
         """
         if ':' not in line:
@@ -109,7 +110,7 @@ class PluginTableDirective(Directive):
         first_line = desc_lines[0]
         if len(desc_lines) > 1:
             rest = textwrap.dedent('\n'.join(desc_lines[1:])).splitlines()
-            normalized_lines = [first_line] + rest
+            normalized_lines = [first_line, *rest]
         else:
             normalized_lines = [first_line]
 
@@ -118,9 +119,11 @@ class PluginTableDirective(Directive):
         self.state.nested_parse(rst_lines, self.content_offset, entry_node)
 
     def _collect_entries(self):
-        """
-        Split directive content into entries by unindented lines, attaching indented
-        continuation lines and intermediate blank lines to the preceding description.
+        """Split directive content into entries by unindented lines.
+
+        Attaches indented continuation lines and intermediate blank lines to the
+        preceding description.
+
         Returns: [(doc_path, desc_lines, start_lineno), ...]
         """
         entries = []
@@ -173,8 +176,9 @@ class PluginTableDirective(Directive):
 
             if docname not in env.found_docs:
                 logger.warning(
-                    f"[plugintable] Document not found: {docname}",
-                    location=(base_doc, line_lineno)
+                    '[plugintable] Document not found: %s',
+                    docname,
+                    location=(base_doc, line_lineno),
                 )
                 continue
 
@@ -240,18 +244,16 @@ class PluginTableDirective(Directive):
 
         if 'hidden' in self.options:
             return [table]
-        else:
-            return [toctree_node, table]
+        return [toctree_node, table]
 
 
 def merge_and_sort_plugintables(app, doctree):
-    """
-    Runs at priority 100 (before Sphinx's TocTreeCollector at priority 500).
+    """Run at priority 100 (before Sphinx's TocTreeCollector at priority 500).
+
     Merges all `plugintable` toctree nodes on the page into the first one and sorts alphabetically.
     """
     plugintable_nodes = [
-        node for node in doctree.findall(addnodes.toctree)
-        if node.get('is_plugintable')
+        node for node in doctree.findall(addnodes.toctree) if node.get('is_plugintable')
     ]
 
     if len(plugintable_nodes) > 1:

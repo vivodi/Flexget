@@ -80,7 +80,8 @@ from_emby: Creates entries from emby's watched list, favorites, libraries or pla
 from_imdb: Produce entries based on an IMDB person, company or character
 from_piratebay: Produce entries based on piratebay api.
 kitsu: Produce Entries based on your  [Kitsu.io](http://kitsu.io) libraries.
-imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).<br> **Note:** This plugin does not currently work, look into [`imdb_watchlist`](/plugins/imdb_watchlist)
+imdb_list: Use movies in your IMDb list as an input (eg. watchlist, rating history). [Managed list](/plugins/index.md#managed-list).\
+  **Note:** This plugin does not currently work, look into [`imdb_watchlist`](/plugins/imdb_watchlist)
 filmweb_watchlist: Use your Filmweb watchlist as an input
 imdb_watchlist: Use you IMDB watchlist as an input
 letterboxd: Create entries for movies on any public [Letterboxd](http://letterboxd.com) list

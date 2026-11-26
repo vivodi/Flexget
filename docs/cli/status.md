@@ -4,12 +4,12 @@ View task health status.
 
 ## Optional arguments
 
-| Argument                                                                        | Description                                                          |
-| ------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `--task <task>`                                                                 | Limit to results in specified `<task>`                               |
-| `--limit <num>`                                                                 | Limit to `<num>` results (default `50`)                              |
-| [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                            |
-| [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
+| Argument                                                                                 | Description                                                          |
+| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `--task <task>`                                                                          | Limit to results in specified `<task>`                               |
+| `--limit <num>`                                                                          | Limit to `<num>` results (default `50`)                              |
+| [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles) | Select output table style                                            |
+| [`--porcelain`](/cli/index.md#table-list-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
 
 ## Subcommands
 

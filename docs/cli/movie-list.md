@@ -8,14 +8,14 @@ View and manage [movie lists](/plugins/movie_list).
 | ----------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | `all`       |                                                                                           | Shows all existing movie lists                                                        |
 |             | _optional:_                                                                               |                                                                                       |
-|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles)           | Select output table style                                                             |
-|             | [`--porcelain`](/cli/misc/table-styles)                                                   | Make the output parseable. Similar to using `--table-type porcelain`                  |
+|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles)  | Select output table style                                                             |
+|             | [`--porcelain`](/cli/index.md#table-list-styles)                                          | Make the output parseable. Similar to using `--table-type porcelain`                  |
 | `list`      |                                                                                           | List movies from a list                                                               |
 |             | _positional:_                                                                             |                                                                                       |
 |             | `<list_name>`                                                                             | Name of the list to display                                                           |
 |             | _optional:_                                                                               |                                                                                       |
-|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles)           | Select output table style                                                             |
-|             | [`--porcelain`](/cli/misc/table-styles)                                                   | Make the output parseable. Similar to using `--table-type porcelain`                  |
+|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles)  | Select output table style                                                             |
+|             | [`--porcelain`](/cli/index.md#table-list-styles)                                          | Make the output parseable. Similar to using `--table-type porcelain`                  |
 | `add`       |                                                                                           | Add a movie to a list                                                                 |
 |             | `<list_name>`                                                                             | Name of the list to add to                                                            |
 |             | _positional:_                                                                             |                                                                                       |

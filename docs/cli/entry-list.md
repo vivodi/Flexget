@@ -4,36 +4,36 @@ View and manage [entry lists](/plugins/entry_list).
 
 ## Sub-commands
 
-| Sub-command | Option                                                                          | Description                                                                        |
-| ----------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| `all`       |                                                                                 | Shows all existing entry lists                                                     |
-|             | _optional:_                                                                     |                                                                                    |
-|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                                          |
-|             | [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain`               |
-| `list`      |                                                                                 | List entries from a list                                                           |
-|             | _positional:_                                                                   |                                                                                    |
-|             | `<list_name>`                                                                   | Name of the list to display                                                        |
-|             | _optional:_                                                                     |                                                                                    |
-|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                                          |
-|             | [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain`               |
-| `show`      |                                                                                 | Show entry fields                                                                  |
-|             | _positional:_                                                                   |                                                                                    |
-|             | `<list_name>`                                                                   | Name of the list to display an entry from                                          |
-|             | `<entry>`                                                                       | Entry title or ID from that list                                                   |
-| `add`       |                                                                                 | Add an entry to a list                                                             |
-|             | `list_name`                                                                     | Name of the list to add to; if the list does not exist, it will be created         |
-|             | _positional:_                                                                   |                                                                                    |
-|             | `<entry_title>`                                                                 | Title of the entry                                                                 |
-|             | `<original_url>`                                                                | URL of the entry                                                                   |
-|             | _optional:_                                                                     |                                                                                    |
-|             | `--attributes <entry_field=value> [<entry_field=value> ...]`                    | Can be a string or a list of strings with the format imdb_id=XXX, tmdb_id=XXX, etc |
-| `del`       |                                                                                 | Remove an entry from a list using its title or ID                                  |
-|             | _positional:_                                                                   |                                                                                    |
-|             | `<list_name>`                                                                   | Name of the list to remove from                                                    |
-|             | `<entry>`                                                                       | Entry title or ID from that list                                                   |
-| `purge`     |                                                                                 | Removes an entire list with all of its entries; use this with caution              |
-|             | _positional:_                                                                   |                                                                                    |
-|             | `<list_name>`                                                                   | Name of the list to remove                                                         |
+| Sub-command | Option                                                                                   | Description                                                                        |
+| ----------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `all`       |                                                                                          | Shows all existing entry lists                                                     |
+|             | _optional:_                                                                              |                                                                                    |
+|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles) | Select output table style                                                          |
+|             | [`--porcelain`](/cli/index.md#table-list-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain`               |
+| `list`      |                                                                                          | List entries from a list                                                           |
+|             | _positional:_                                                                            |                                                                                    |
+|             | `<list_name>`                                                                            | Name of the list to display                                                        |
+|             | _optional:_                                                                              |                                                                                    |
+|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles) | Select output table style                                                          |
+|             | [`--porcelain`](/cli/index.md#table-list-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain`               |
+| `show`      |                                                                                          | Show entry fields                                                                  |
+|             | _positional:_                                                                            |                                                                                    |
+|             | `<list_name>`                                                                            | Name of the list to display an entry from                                          |
+|             | `<entry>`                                                                                | Entry title or ID from that list                                                   |
+| `add`       |                                                                                          | Add an entry to a list                                                             |
+|             | `list_name`                                                                              | Name of the list to add to; if the list does not exist, it will be created         |
+|             | _positional:_                                                                            |                                                                                    |
+|             | `<entry_title>`                                                                          | Title of the entry                                                                 |
+|             | `<original_url>`                                                                         | URL of the entry                                                                   |
+|             | _optional:_                                                                              |                                                                                    |
+|             | `--attributes <entry_field=value> [<entry_field=value> ...]`                             | Can be a string or a list of strings with the format imdb_id=XXX, tmdb_id=XXX, etc |
+| `del`       |                                                                                          | Remove an entry from a list using its title or ID                                  |
+|             | _positional:_                                                                            |                                                                                    |
+|             | `<list_name>`                                                                            | Name of the list to remove from                                                    |
+|             | `<entry>`                                                                                | Entry title or ID from that list                                                   |
+| `purge`     |                                                                                          | Removes an entire list with all of its entries; use this with caution              |
+|             | _positional:_                                                                            |                                                                                    |
+|             | `<list_name>`                                                                            | Name of the list to remove                                                         |
 
 ## Examples
 

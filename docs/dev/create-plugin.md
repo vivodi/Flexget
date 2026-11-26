@@ -12,14 +12,13 @@ from loguru import logger
 from flexget import plugin
 from flexget.event import event
 
-logger = logger.bind(name='my_plugin')
-
+logger = logger.bind(name="my_plugin")
 
 class MyPlugin:
     """A brief description of what this plugin does."""
 
     schema = {
-        'type': 'boolean',
+        "type": "boolean",
     }
 
     @plugin.priority(plugin.PRIORITY_DEFAULT)
@@ -27,13 +26,12 @@ class MyPlugin:
         if not config:
             return
         for entry in task.entries:
-            if 'unwanted' in entry['title'].lower():
-                entry.reject('Title contains an unwanted keyword')
+            if "unwanted" in entry["title"].lower():
+                entry.reject("Title contains an unwanted keyword")
 
-
-@event('plugin.register')
+@event("plugin.register")
 def register_plugin():
-    plugin.register(MyPlugin, 'my_plugin', api_ver=2)
+    plugin.register(MyPlugin, "my_plugin", api_ver=2)
 ```
 
 ## Core Components
@@ -44,13 +42,13 @@ The `schema` attribute uses [JSON Schema](https://json-schema.org/) to validate 
 
 ```python
 schema = {
-    'type': 'object',
-    'properties': {
-        'keyword': {'type': 'string'},
-        'case_sensitive': {'type': 'boolean', 'default': False},
+    "type": "object",
+    "properties": {
+        "keyword": {"type": "string"},
+        "case_sensitive": {"type": "boolean", "default": False},
     },
-    'required': ['keyword'],
-    'additionalProperties': False,
+    "required": ["keyword"],
+    "additionalProperties": False,
 }
 ```
 
@@ -80,9 +78,9 @@ Use the `@plugin.priority(value)` decorator on any phase method to control execu
 Register the plugin at the bottom of your module using the `@event('plugin.register')` decorator:
 
 ```python
-@event('plugin.register')
+@event("plugin.register")
 def register_plugin():
-    plugin.register(MyPlugin, 'my_plugin', api_ver=2, interfaces=['task'])
+    plugin.register(MyPlugin, "my_plugin", api_ver=2, interfaces=["task"])
 ```
 
 ```{note}
@@ -99,16 +97,15 @@ When handling runtime errors inside a plugin, use FlexGet's built-in exception c
 ```python
 from flexget.plugin import PluginError, PluginWarning
 
-
 class MyOutputPlugin:
-    schema = {'type': 'string'}
+    schema = {"type": "string"}
 
     def on_task_output(self, task, config):
         if not self.service_available(config):
             # Expected error that should terminate task/feed execution
-            raise PluginError(f'Cannot connect to service at {config}')
+            raise PluginError(f"Cannot connect to service at {config}")
 
         if not task.accepted:
             # Non-abort situation
-            raise PluginWarning('No accepted entries to process')
+            raise PluginWarning("No accepted entries to process")
 ```

@@ -34,6 +34,7 @@ coverage/
 crash_report.*.log
 dist/
 distribute-*.tar.gz
+docs/api
 flexget.log
 flexget.log.*
 flexget/ui/v1/app

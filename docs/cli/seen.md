@@ -8,18 +8,18 @@ The [`execute` option](/cli/execute) `--learn` (optionally combined with `--task
 
 ## Sub-commands
 
-| Sub-command | option                                                                          | description                                                          |
-| ----------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `forget`    |                                                                                 | Forget entry or entire task from seen plugin database                |
-|             | `<value>`                                                                       | Title or URL of entry to forget                                      |
-| `add`       |                                                                                 | Add a title or URL to the seen database                              |
-|             | `<value>`                                                                       | Title or URL to add                                                  |
-| `search`    |                                                                                 | Search text from the seen database                                   |
-|             | _positional:_                                                                   |                                                                      |
-|             | `<search term>`                                                                 | Term to search for                                                   |
-|             | _optional:_                                                                     |                                                                      |
-|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/misc/table-styles) | Select output table style                                            |
-|             | [`--porcelain`](/cli/misc/table-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
+| Sub-command | option                                                                                   | description                                                          |
+| ----------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `forget`    |                                                                                          | Forget entry or entire task from seen plugin database                |
+|             | `<value>`                                                                                | Title or URL of entry to forget                                      |
+| `add`       |                                                                                          | Add a title or URL to the seen database                              |
+|             | `<value>`                                                                                | Title or URL to add                                                  |
+| `search`    |                                                                                          | Search text from the seen database                                   |
+|             | _positional:_                                                                            |                                                                      |
+|             | `<search term>`                                                                          | Term to search for                                                   |
+|             | _optional:_                                                                              |                                                                      |
+|             | [`--table-type {plain,porcelain,github,single,double}`](/cli/index.md#table-list-styles) | Select output table style                                            |
+|             | [`--porcelain`](/cli/index.md#table-list-styles)                                         | Make the output parseable. Similar to using `--table-type porcelain` |
 
 All sub-commands support the `--task` option, which can be specified to only act on certain tasks. It can contain wildcards, or be specified more than once to select multiple tasks.
 

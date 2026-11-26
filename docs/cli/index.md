@@ -1,4 +1,4 @@
-# Command Line Interface (CLI)
+# Command-line interface
 
 FlexGet is usually invoked as a [Daemon](/guide/daemon) or via [cron](/guide/installation/linux/scheduling.md#using-cronjobs), configured with its [configuration](/guide/configuration/index) file. Many functions can also be performed on the command line. The following information can be seen on the command line by invoking `flexget --help` or the equivalent `flexget -h`.
 
@@ -15,7 +15,7 @@ FlexGet is usually invoked as a [Daemon](/guide/daemon) or via [cron](/guide/ins
 FlexGet is invoked from the command line like so:
 
 ```console
-$ flexget <argument> <command> <command-arguments>
+$ flexget [argument] [command] [command-arguments]
 ```
 
 For example, the FlexGet configuration file can be checked against configuration errors by calling `flexget check`. This particularly useful command should be ran whenever you make changes or after [upgrading](/guide/upgrading/index).
@@ -32,7 +32,7 @@ Some arguments are directed to FlexGet itself, such as `--loglevel`. They change
 
 Most commands also have arguments. In the command `flexget execute --task awesome`, `--task awesome` is an argument to the `execute` command. These direct specific commands to operate in certain ways, or to perform particular functions, such as executing the task named `awesome` in the above example. Because they affect specific commands, they follow those commands when invoking FlexGet.
 
-Some commands will have mandatory arguments called positional arguments or actions. These are not prefixed and look like commands. FlexGet has a lot of list-type options/arguments. These usually support different [output table styles](misc/table-styles).
+Some commands will have mandatory arguments called positional arguments or actions. These are not prefixed and look like commands. FlexGet has a lot of list-type options/arguments. These usually support different [output table styles](#table-list-styles).
 
 ## Top-level subcommands
 
@@ -83,10 +83,62 @@ Clicking on the commands will take you to a page with more information about it.
 | `--debug-warnings`              | Elevate warnings to errors for debugging purposes, so a traceback is shown.                                                                                                                                                                                            |
 | `--debug-db-sessions`           | Debug session starts and ends, for finding problems with database locks.                                                                                                                                                                                               |
 
-```{toctree}
-:caption: Miscellaneous
-:glob:
-:hidden:
+## Table / list styles
 
-misc/*
+Nearly all lists in the FlexGet CLI support the following arguments for styling.
+
+### Arguments
+
+| Argument                                              | Description                                                          |
+| ----------------------------------------------------- | -------------------------------------------------------------------- |
+| `--table-type {plain,porcelain,github,single,double}` | Select output table style                                            |
+| `--porcelain`                                         | Make the output parseable. Similar to using `--table-type porcelain` |
+
+### Examples
+
+```console
+$ # use the porcelain table style
+$ flexget series list --porcelain
+Name                          | Latest | Age       | Downloaded                  | Identified By
+ Foo Series                   | -      | -         | -                           | ep
+ Bar Series                   | S03E10 | 540d 13h  | hdtv h264                   | ep
+ ...
+
+$ # use the plain table style
+$ flexget series list --table-type plain
++-------------------------------+--------+-----------+-----------------------------+---------------+
+| Name                          | Latest | Age       | Downloaded                  | Identified By |
++-------------------------------+--------+-----------+-----------------------------+---------------+
+| Foo Series 1 behind           | S08E01 | 348d 14h  | 720p hdtv h264              | ep            |
+| Bar Series                    | S03E10 | 540d 13h  | hdtv h264                   | ep            |
+  ...
++-------------------------------+--------+-----------+-----------------------------+---------------+
+
+$ # use the github table style
+$ flexget series list --table-type github
+| Name                          | Latest | Age       | Downloaded                  | Identified By |
+|-------------------------------|--------|-----------|-----------------------------|---------------|
+| Banshee                       | S03E10 | 540d 13h  | hdtv h264                   | ep            |
+| Castle 1 behind               | S08E01 | 348d 14h  | 720p hdtv h264              | ep            |
+  ...
+
+$ # use the single table style
+$ flexget series list --table-type single
+lqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqwqqqqqqqqwqqqqqqqqqqqwqqqqqqqqqqqqqqqqqqqqqqqqqqqqqwqqqqqqqqqqqqqqqk
+x Name                          x Latest x Age       x Downloaded                  x Identified By x
+tqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnqqqqqqqqnqqqqqqqqqqqnqqqqqqqqqqqqqqqqqqqqqqqqqqqqqnqqqqqqqqqqqqqqqu
+x Foo Series                    x S03E10 x 540d 13h  x hdtv h264                   x ep            x
+x Bar Series 1 behind           x S08E01 x 348d 14h  x 720p hdtv h264              x ep            x
+  ...
+mqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqvqqqqqqqqvqqqqqqqqqqqvqqqqqqqqqqqqqqqqqqqqqqqqqqqqqvqqqqqqqqqqqqqqqj
+
+$ # use the double table style
+$ flexget series list --table-type double
+╔═══════════════════════════════╦════════╦═══════════╦═════════════════════════════╦═══════════════╗
+║ Name                          ║ Latest ║ Age       ║ Downloaded                  ║ Identified By ║
+╠═══════════════════════════════╬════════╬═══════════╬═════════════════════════════╬═══════════════╣
+║ Foo series                    ║ S03E10 ║ 540d 13h  ║ hdtv h264                   ║ ep            ║
+║ Bar series 1 behind           ║ S08E01 ║ 348d 14h  ║ 720p hdtv h264              ║ ep            ║
+⋮ ...
+╚═══════════════════════════════╩════════╩═══════════╩═════════════════════════════╩═══════════════╝
 ```

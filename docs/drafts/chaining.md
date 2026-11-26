@@ -68,16 +68,16 @@ Make filtering API to plugins that works per entries. Example
 
 ```python
 def process(self, feed, entry):
-  if 'foo' in entry[title](/title):
-    feed.reject('bar')
+    if "foo" in entry[title]:
+        feed.reject("bar")
 ```
 
 Plugin could still use this when configure at feed level, eg.
 
 ```python
 def on_feed_filter(self, feed):
-  for entry in feed.entries:
-    self.process(feed, entry)
+    for entry in feed.entries:
+        self.process(feed, entry)
 ```
 
 Register plugins with this API to new group (eg. chaining).

@@ -11,9 +11,9 @@
 {
     "type": "object",
     "properties": {
-        "accept_all": {"$ref": "/schemas/plugin/accept_all"}
-        ...
-    }
+        "accept_all": {"$ref": "/schemas/plugin/accept_all"},
+        "other": ...,
+    },
 }
 ```
 
@@ -26,10 +26,7 @@ Possibly we also provide endpoints for dicts of plugins, so that a task schema j
 We could also provide endpoints for the set of plugins that only act on a certain phase. (or maybe it's better to classify all the plugins by their logical phase) We can then use something like the following within the "inputs" plugin schema:
 
 ```python
-{
-    "type": "array",
-    "items": {"$ref": "/schemas/plugins/phase/input"}
-}
+{"type": "array", "items": {"$ref": "/schemas/plugins/phase/input"}}
 ```
 
 - We will directly deference these during normal validation from the schema attribute added to plugins. (plus some helpers that build a dict validator of all plugins or plugins belonging to a certain phase etc.)

@@ -3,7 +3,7 @@
 We're planning to move away from task.entries and instead pass iterable to the plugin, new method signature will be:
 
 ```python
-def on_task_xxx(self, task, config, entries):
+def on_task_xxx(self, task, config, entries): ...
 ```
 
 ## Iterating entries
@@ -17,10 +17,10 @@ from flexget.entry import accepted, rejected, undecided
 
 # and then iterating
 for entry in accepted(entries):
-  pass
+    pass
 
 for entry in accepted(undecided(entries)):
-  pass
+    pass
 ```
 
 - Old task.entries contained undecided AND accepted, iterating them like this feels messy
@@ -30,7 +30,7 @@ for entry in accepted(undecided(entries)):
 
 ```python
 for entry in (e.accepted for e in entries):
-  e.reject()
+    e.reject()
 ```
 
 - Slightly more verbose
@@ -39,14 +39,14 @@ for entry in (e.accepted for e in entries):
 
 ```python
 for entry in (e.accepted or e.undecided for e in entries):
-  e.reject()
+    e.reject()
 ```
 
 This could be alleviated with new property, but it might just make things more confusing, explicit is better than implicit .. right?
 
 ```python
 for entry in (e.active for e in entries):
-  e.reject()
+    e.reject()
 ```
 
 ### Option 3 - properties
@@ -55,7 +55,7 @@ If/since our entries is custom list class, we could use properties from it.
 
 ```python
 for entry in entries.accepted:
-  entry.reject()
+    entry.reject()
 ```
 
 - Similar problem, how to loop through old task.entries

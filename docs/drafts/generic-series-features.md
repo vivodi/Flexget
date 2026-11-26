@@ -6,23 +6,22 @@ Each of these sub-functions should be separate plugin. Let's think timeframe for
 
 ```python
 class Timeframe:
-  # plugin provides this service
-  def evaluate(self, entry, identified_by, config):
-      .
-      .
-      # return None or entry that should be accepted
-
-  # can be used in task
-  def on_task_filter(...):
-      for e in entries:
-          self.evaluate(....)
+    # plugin provides this service
+    def evaluate(self, entry, identified_by, config):
+        ...
+        # return None or entry that should be accepted
+    # can be used in task
+    def on_task_filter(self, task, config):
+        for e in entries:
+            self.evaluate(...)
 ```
 
 Example usage from series_plugin
 
 ```python
-accepted = plugin.get_plugin_by_name('timeframe').instance.evaluate(
+accepted = plugin.get_plugin_by_name("timeframe").instance.evaluate(
     entry, "{0} {1}".format(series_name, series_id, timeframe_config)
+)
 ```
 
 Same approach would be used for all features. Some of the plugins would need to keep track of entries internally. Currently a backlog plugin is used to keep items in the task until timeframe for example does it's thing.

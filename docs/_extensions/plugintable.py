@@ -48,8 +48,8 @@ class PluginTableDirective(Directive):
 
             Runs FlexGet in the background.
         rss : Parse RSS-feed.
-- Supports RSS 2.0
-- Supports Atom
+            - Supports RSS 2.0
+            - Supports Atom
         ```
         """
     has_content = True

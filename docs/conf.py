@@ -1,5 +1,4 @@
 import importlib
-import os
 import pkgutil
 import sys
 from datetime import datetime
@@ -32,7 +31,7 @@ extensions = [
     'sphinx_design',
     'sphinxcontrib.rsvgconverter',
     '_extensions.gallery_directive',
-    '_extensions.plugintable'
+    '_extensions.plugintable',
 ]
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**/_includes', 'drafts']
 suppress_warnings = [
@@ -128,6 +127,7 @@ latex_use_modindex = False
 
 # -- Application setup -------------------------------------------------------
 
+
 def _custom_edit_url(file_name: str) -> str:
     file_path = 'docs/' + file_name
     if file_name.startswith('api/'):
@@ -141,11 +141,14 @@ def _custom_edit_url(file_name: str) -> str:
             logger.warning('Unknown type, unable to generate the URL for: %s.', file_name)
     return f'https://github.com/flexget/flexget/edit/develop/{file_path}'
 
+
 def _add_custom_edit_url(app, pagename, templatename, context, doctree):
     context['custom_edit_url'] = _custom_edit_url
 
+
 def setup(app):
     app.connect('html-page-context', _add_custom_edit_url)
+
 
 # -- Miscellaneous -----------------------------------------------------------
 

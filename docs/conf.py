@@ -113,7 +113,7 @@ html_theme_options = {
 }
 html_sidebars = {
     'changelog': [],
-    'glossary': [],
+    'support': [],
 }
 html_context = {
     'edit_page_url_template': '{{ custom_edit_url(file_name) }}',

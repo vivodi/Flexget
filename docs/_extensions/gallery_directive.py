@@ -71,9 +71,16 @@ class GalleryGridDirective(SphinxDirective):
             title = item.pop('title', '')
 
             # build the content of the card using some extra parameters
-            header = (
-                [f'      {item.pop("header")}', '', '      ^^^', ''] if 'header' in item else ['']
-            )
+            if 'header' in item:
+                header_lines = str(item.pop('header')).splitlines()
+                header = [
+                    '      .. card-header::',
+                    '',
+                    *[f'         {line}' if line else '' for line in header_lines],
+                    '',
+                ]
+            else:
+                header = ['']
             image = [f'      .. image:: {item.pop("image")}', ''] if 'image' in item else ['']
             content = [f'      {item.pop("content")}', ''] if 'content' in item else ['']
 

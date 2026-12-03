@@ -2,6 +2,8 @@
 
 See page attachments, currently in PDF format. Bitmaps soon?
 
+See how we picked the logo:
+
 ```{toctree}
 :maxdepth: 1
 logo-contest

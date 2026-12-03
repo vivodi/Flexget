@@ -44,7 +44,7 @@ This will find all your tv shows and movies that are no longer listed in the Del
 - The script uses the OS Move - it may fail and cause a loss of data
 - If you copy to a Null location you may lose your data
 - Moving files is the same as if you moved them manually - consider how and when to run!
-  :::
+:::
 
 ```yaml
 tasks:

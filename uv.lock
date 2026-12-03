@@ -1578,7 +1578,7 @@ dev = [
 docs = [
     { name = "linkify-it-py", marker = "python_full_version >= '3.13'", specifier = "~=2.2" },
     { name = "myst-parser", marker = "python_full_version >= '3.13'", specifier = "~=5.2" },
-    { name = "pydata-sphinx-theme", marker = "python_full_version >= '3.13'", specifier = "~=0.24.0" },
+    { name = "pydata-sphinx-theme", marker = "python_full_version >= '3.13'", specifier = "~=0.26.0" },
     { name = "sphinx", marker = "python_full_version >= '3.13'", specifier = "~=9.2" },
     { name = "sphinx-copybutton", marker = "python_full_version >= '3.13'", specifier = "~=0.5.2" },
     { name = "sphinx-design", marker = "python_full_version >= '3.13'", specifier = "~=0.8.0" },
@@ -2900,7 +2900,7 @@ wheels = [
 
 [[package]]
 name = "pydata-sphinx-theme"
-version = "0.24.0"
+version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "accessible-pygments" },
@@ -2912,9 +2912,9 @@ dependencies = [
     { name = "requests" },
     { name = "sphinx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/69/08/ef36c71c85ccd574233bb35e04a9695efecc5d54cb2edae839a5bc58f8ca/pydata_sphinx_theme-0.24.0.tar.gz", hash = "sha256:bc9050daac696ab62c817e324ef29ee43720c2e6068fde809c76a52d4c788ac2", size = 5020159, upload-time = "2026-11-02T13:42:05.276Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/96/373a4055d9c29c3d58e802b9209fb42ed630d01808a6cb24f0804e61cc78/pydata_sphinx_theme-0.26.0.tar.gz", hash = "sha256:365ac410e3912cede82bc858d81ba08f569b1933ae8335cda27f558cf49c0f6e", size = 5017014, upload-time = "2026-12-28T14:03:30.168Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f2/3b/f99ccbf185b910e7303ddb20849f83eb0995c0ffc983b4b5e10eda1ca7b6/pydata_sphinx_theme-0.24.0-py3-none-any.whl", hash = "sha256:195bc167ab1dcf0b31037e26f145f60461dc9cbb1eb2011283565567ee4fb6e5", size = 3217864, upload-time = "2026-11-02T13:42:03.147Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/e1/d5b7bf24a56736fe870b35a215c34fdbe7589da263508386a45fc8020f8b/pydata_sphinx_theme-0.26.0-py3-none-any.whl", hash = "sha256:485d3947bac0631a143e2c54288e4055b6a66fe1fa5adae91f0728be1ea6d88c", size = 2668763, upload-time = "2026-12-28T14:03:28.408Z" },
 ]
 
 [[package]]

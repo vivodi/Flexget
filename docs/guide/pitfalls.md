@@ -1,4 +1,4 @@
-# Common pitfalls and answers
+# Common pitfalls
 
 ## `mapping values are not allowed here, line x column y`
 

@@ -20,24 +20,7 @@ You can clone it for local development like so:
 Installing ``uv``
 =================
 
-To start, install ``uv``:
-
-.. tab-set::
-   :sync-group: os
-
-   .. tab-item:: Unix
-      :sync: Unix
-
-      ::
-
-         $ curl -LsSf https://astral.sh/uv/install.sh | sh
-
-   .. tab-item:: Windows
-      :sync: Windows
-
-      ::
-
-         $ powershell -ExecutionPolicy ByPass -c 'irm https://astral.sh/uv/install.ps1 | iex'
+To start, install ``uv`` by following the `official uv installation guide <https://docs.astral.sh/uv/getting-started/installation>`__.
 
 Installing dependencies using ``uv sync``
 =========================================
@@ -99,7 +82,7 @@ If you want to build the documentation locally, additional docs dependencies mus
    $ uv sync --group docs
 
 .. seealso::
-   :ref:`Docstrings and documentation`
+   :ref:`Documentation and docstrings`
 
 Setting up ``prek``
 =========================

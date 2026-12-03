@@ -16,7 +16,7 @@ Each task will send a Prowl notification on completion. A secrets file is used f
 
 Some TV show files on my site-of-choice come named _series.name.xyy.quality.ext_ instead of _series.name.SxxEyy.quality.ext_. The "Rename Copied TV Shows" task uses regexp supplied by the "renameshows" template to reformat everything to _Series Name.SxxEyy.quality.ext_. Because it places the renamed file in to the same folder, the [`seen`](/plugins/seen) plugin actions the file twice. You could move the files to another folder to avoid this - I've chosen not to. Seen is also run in local mode to avoid messing up episode order or erroneously skipping files.
 
-Finally, because we have a [Mac OS X LaunchAgent](/guide/installation/macos/index) calling the script every 15 minutes, the [`scheduler`](/plugins/scheduler) plugin is turned off.
+Finally, because we have a [Mac OS X LaunchAgent](/guide/scheduling/macos) calling the script every 15 minutes, the [`scheduler`](/plugins/scheduler) plugin is turned off.
 
 I've put in lots of comments on stuff that I struggled with while I was learning :-)
 

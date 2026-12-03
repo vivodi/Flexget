@@ -37,4 +37,6 @@ For Python 2.7 and Pip on QNAP perform the following steps,
    /root/.flexget
    ```
 
-## !!! qnap root is reset after every reboot along with the path changes in step 3. Steps 3 and 7 need to be redone after every reboot. This will be updated with how to enact permanent changes shortly
+:::{warning}
+qnap root is reset after every reboot along with the path changes in step 3. Steps 3 and 7 need to be redone after every reboot. This will be updated with how to enact permanent changes shortly
+:::

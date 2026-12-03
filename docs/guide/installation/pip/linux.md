@@ -81,12 +81,3 @@ $ sudo pip install flexget
 ```
 
 This usually works fine, but in some cases you may run into issues if multiple Python packages request different versions of libraries. `virtualenv` does not suffer from this issue and is the recommended method for new users.
-
-## Next Step
-
-```{toctree}
-:caption: Scheduling
-:maxdepth: 1
-scheduling
-auto-start
-```

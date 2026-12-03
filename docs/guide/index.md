@@ -7,8 +7,9 @@ This guide is an overview and explains the important features; plugin details ar
 :maxdepth: 2
 
 installation/index
-upgrading/index
 configuration/index
+pitfalls
+upgrading/index
 ```
 
 ```{toctree}
@@ -20,7 +21,6 @@ filtering
 builtin
 url-rewriters
 qualities
-daemon
 jinja
 ```
 
@@ -28,6 +28,7 @@ jinja
 :caption: Topic guides
 :maxdepth: 2
 
+scheduling/index
 environment-variables
 web-ui/index
 api

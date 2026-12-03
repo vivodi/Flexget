@@ -14,18 +14,18 @@ Basic workflow
 
 In short:
 
-1. Start a new *feature branch* for each set of edits that you do.
+1. Start a new **feature branch** for each set of edits that you do.
    See :ref:`below <Making a new feature branch>`.
 
 2. Hack away! See :ref:`below <The editing workflow>`
 
 3. When finished:
 
-   - *Contributors*: push your feature branch to your own Github repo,
+   - **Contributors**: push your feature branch to your own Github repo,
      then :ref:`create a pull request <asking for merging>`, fix findings of
      various linters and checks, and finally work through code review.
 
-   - *Core developers*: If you want to push changes without
+   - **Core developers**: If you want to push changes without
      further review, see the notes :ref:`below <pushing to main>`.
 
 This way of working helps to keep work well organized and the history
@@ -238,6 +238,30 @@ resolve those.
 
 Additional things you might want to do
 ######################################
+
+Updating your development environment
+=====================================
+
+To keep your local repository and Python dependencies up to date with the latest changes:
+
+1. **Pull the latest changes** from the ``upstream`` repository into your local ``develop``
+   branch::
+
+      $ git checkout develop
+      $ git pull upstream develop
+
+   .. note::
+      If you are currently working on a feature branch, see :ref:`Rebasing on main` instead of
+      using ``git pull``.
+
+2. **Sync your dependencies** with ``uv`` so any added, updated, or removed packages in the
+   lockfile are applied to your virtual environment::
+
+      $ uv sync
+
+   If you previously installed optional dependency groups (such as ``docs`` or ``all``), include
+   those ``--group`` flags again (or pass ``--inexact`` to preserve previously installed groups).
+   See :ref:`Installing optional dependencies` for details.
 
 Rewriting commit history
 ========================

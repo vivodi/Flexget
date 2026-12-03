@@ -1,4 +1,4 @@
-.. image:: https://github.com/flexget/flexget/raw/develop/docs/_static/logo.png
+.. image:: https://github.com/flexget/flexget/raw/develop/docs/_static/logo.svg
    :align: center
    :target: https://flexget.com
    :height: 50

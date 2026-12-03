@@ -23,6 +23,7 @@ advanced/index
 :maxdepth: 2
 deluge
 transmission/index
+transmission-docker
 Remove old torrents from transmission <clean-transmission>
 rtorrent
 utorrent

@@ -1,16 +1,94 @@
-# Auto Start
+# Linux / BSD
 
-Some options how to start FlexGet Automatically on boot
+## Configuration
 
-## Cron
+Before scheduling FlexGet you must [write a configuration file](/guide/configuration/index) and test that it works correctly. The SQLite database file will get created in the same directory with the configuration file, so please make sure the user executing flexget has write access to that path.
 
-Probably easiest and most compatible if used virtualenv.
+## Scheduling
+
+FlexGet can be periodically executed from user crontab or via systemd. Another popular option is to run it as a continuously running daemon with built in scheduling.
+
+### Daemon Mode
+
+With FlexGet running in [daemon mode](/guide/scheduling/index.md#daemon-mode) you can use the [`scheduler`](/plugins/scheduler) plugin to define when your tasks should be run inside the configuration file.
+
+To have the daemon start automatically on system boot, see [Auto-Starting the Daemon](#auto-starting-the-daemon) below (or [Platform Guides](/guide/scheduling/index.md#platform-guides) for other operating systems).
+
+### Using Cronjobs
+
+#### Determine full path to executable
+
+To determine where FlexGet command resides run:
+
+```console
+$ which flexget
+```
+
+Example output: `/usr/local/bin/flexget`. This may be different in your environment! If you used virtualenv installation remember to activate it before running the previously mentioned command.
+
+#### Edit crontab
+
+FlexGet is meant to be executed from users own crontab, **not** from /etc/crontab (root). Although this is possible it is highly discouraged.
+
+To change default editor for crontab, you can use command:
+
+```console
+$ export EDITOR=nano
+```
+
+^You may wish to add this into your ~/.bashrc so it will be always the default editor^
+
+To edit user crontab execute command (Note: [ubuntu](https://help.ubuntu.com/community/CronHowto#Enable%20User%20Level%20Cron)):
 
 ```console
 $ crontab -e
 ```
 
-put
+Enter one new line on crontab:
+
+```text
+@hourly /usr/local/bin/flexget --cron execute
+```
+
+This will run FlexGet every hour. You may run it more frequently as well, but I wouldn't recommend going below 30 minutes since it will cause unnecessary load on RSS-feeds and pages you're subscribed to. Some feed providers even ban your IP if you request feed too often.
+
+To run more often you may use crontab in form of:
+
+```text
+*/30 * * * * /usr/local/bin/flexget --cron execute
+```
+
+Where 30 is the time between executions.
+
+#### Verification
+
+Once FlexGet runs successfully from crontab it will log this few times into the log file. The log file is located in same directory as your configuration file.
+
+### Using systemd/timers
+
+If your system is running with systemd you can directly configure it to run the command every hours as the current user with the following command:
+
+```console
+$ systemd-run --on-active="1h" --uid=`id -u` --gid=`id -g` `which flexget` execute
+```
+
+This will prompt you for the root password (as system services require root to be configured) and then will let you know the name of the service. You can confirm it was scheduled by looking at the system.d scheduler with `systemctl list-timers`.
+
+## Auto-Starting the Daemon
+
+If you prefer running FlexGet in [daemon mode](/guide/scheduling/index.md#daemon-mode) rather than triggering periodic executions, you can configure it to start automatically on system boot using one of the options below.
+
+### Cron
+
+Using cron with `@reboot` is often the easiest and most compatible option, especially if you installed FlexGet in a `virtualenv`.
+
+Open your user crontab:
+
+```console
+$ crontab -e
+```
+
+Add the following line (adapt `/path/to/flexget` to your environment, e.g., `/usr/local/bin/flexget` or `~/flexget/bin/flexget`):
 
 ```text
 @reboot /path/to/flexget daemon start -d
@@ -18,9 +96,11 @@ put
 
 ### Systemd system unit (Ubuntu >=18.04, Arch Linux, Fedora, etc.)
 
-To have flexget run as a system unit.
+To run FlexGet as a system-wide systemd service, create `/usr/lib/systemd/system/flexget.service`:
 
-`sudo nano /usr/lib/systemd/system/flexget.service`
+```console
+$ sudo nano /usr/lib/systemd/system/flexget.service
+```
 
 ```ini
 [Unit]
@@ -41,18 +121,18 @@ ExecReload=/usr/local/bin/flexget daemon reload
 WantedBy=multi-user.target
 ```
 
-The above assumes that there is a daemon user and group available. Modify as needed.
+The above assumes that a `daemon` user and group are available; modify as needed.
 
-Now, create the location to store flexgets configuration file, logs and database.
+Next, create the directory to store FlexGet's configuration file, logs, and database:
 
 ```console
 $ sudo mkdir /etc/flexget
 $ sudo chown daemon:daemon /etc/flexget
 ```
 
-You can now place your config.yml file in the /etc/flexget directory.
+You can now place your `config.yml` file in `/etc/flexget`.
 
-Enable or disable Flexget at boot using :
+Enable or disable FlexGet at boot:
 
 ```console
 $ sudo systemctl enable flexget
@@ -73,13 +153,9 @@ $ systemctl stop flexget
 $ systemctl start flexget
 ```
 
-### Systemd user unit (Ubuntu >=18.04, Arch Linux, Fedora, etc)
+### Systemd user unit (Ubuntu >=18.04, Arch Linux, Fedora, etc.)
 
-To have FlexGet accessible as a systemd user unit.
-
-See [here](https://wiki.archlinux.org/index.php/Systemd/User#User_Services) for more.
-
-`sudo nano /usr/lib/systemd/user/flexget.service` or `vim ~/.config/systemd/user/flexget.service`
+To run FlexGet as a systemd user unit (see the [ArchWiki User Services guide](https://wiki.archlinux.org/index.php/Systemd/User#User_Services) for details), create `/usr/lib/systemd/user/flexget.service` or `~/.config/systemd/user/flexget.service`:
 
 ```ini
 [Unit]
@@ -95,27 +171,26 @@ ExecReload=/usr/local/bin/flexget daemon reload
 WantedBy=default.target
 ```
 
-Allows users who are not logged in to run long-running services.
-A user manager is spawned for the user at boot and kept around after logouts.
+To allow users who are not logged in to run long-running services (spawning a user manager at boot and keeping it running after logout):
 
 ```console
 $ sudo loginctl enable-linger <username>
 ```
 
-Any end-users can enable or disable it using :
+Any user can enable or disable the service:
 
 ```console
 $ systemctl --user enable flexget
 $ systemctl --user disable flexget
 ```
 
-Read log:
+Read the log:
 
 ```console
 $ journalctl --user --user-unit flexget
 ```
 
-Control daemon:
+Control the daemon:
 
 ```console
 $ systemctl --user status flexget
@@ -125,11 +200,9 @@ $ systemctl --user start flexget
 
 ### Insserv script (Debian compatible)
 
-This script allows the flexget daemon to automatically start on system boot.
+This script allows the FlexGet daemon to automatically start on system boot. All of the following commands should be run as the `root` user.
 
-All of the following should be done as the root user.
-
-First, create a /etc/default/flexget file with the following content :
+First, create `/etc/default/flexget` with the following content:
 
 ```ini
 # Configuration for /etc/init.d/flexget
@@ -152,9 +225,9 @@ LOG=""
 LEVEL=""
 ```
 
-Please note that FGUSER needs to be defined for the daemon to start. It can be set to your current user, or you can run flexget as its own user.
+Note that `FGUSER` must be defined for the daemon to start. It can be set to your current user, or you can run FlexGet as its own dedicated user.
 
-Then, create the /etc/init.d/flexget file :
+Then, create `/etc/init.d/flexget`:
 
 ```bash
 #!/bin/bash
@@ -310,13 +383,13 @@ esac
 exit 0
 ```
 
-Then, give executions rights to the script :
+Give execution permissions to the script:
 
 ```console
 $ chmod +x /etc/init.d/flexget
 ```
 
-And then, generate the necessary symlinks for the service to start on boot :
+Generate the necessary symlinks for the service to start on boot:
 
 ```console
 $ insserv -d flexget
@@ -328,7 +401,7 @@ OR
 $ update-rc.d flexget defaults
 ```
 
-To start, stop or check if the daemon is running :
+Start, stop, or check if the daemon is running:
 
 ```console
 $ /etc/init.d/flexget start
@@ -344,9 +417,13 @@ $ service flexget stop
 $ service flexget status
 ```
 
-### Upstart script (Ubuntu =<16.04)
+### Upstart script (Ubuntu <=16.04)
 
-`sudo nano /etc/init/flexget.conf`
+Create `/etc/init/flexget.conf`:
+
+```console
+$ sudo nano /etc/init/flexget.conf
+```
 
 ```bash
 # Flexget daemon autostart
@@ -354,8 +431,8 @@ $ service flexget status
 description "Flexget daemon"
 author "Kempe / Shrike"
 
-start on (filesystem and networking) or runlevel [2345](/2345)
-stop on runlevel [016](/016)
+start on (filesystem and networking) or runlevel [2345]
+stop on runlevel [016]
 
 respawn
 respawn limit 5 30
@@ -372,13 +449,13 @@ env loglvl=info
 exec start-stop-daemon -S --chuid $user --user $user --exec /usr/local/bin/flexget -- --loglevel $loglvl daemon start
 ```
 
-Read log:
+Read the log:
 
 ```console
 $ sudo tail -f /var/log/upstart/flexget.log
 ```
 
-Control daemon:
+Control the daemon:
 
 ```console
 $ sudo status flexget

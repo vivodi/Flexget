@@ -59,7 +59,3 @@ Use following pipx command instead:
 ```console
 $ pipx inject flexget transmission-rpc
 ```
-
-## Next Step
-
-Continue to [Scheduling](linux/scheduling).

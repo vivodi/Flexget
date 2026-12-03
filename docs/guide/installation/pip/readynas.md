@@ -75,15 +75,6 @@ $ easy_install transmissionrpc
 $ flexget -V
 ```
 
-## Scheduling
-
-Scheduling on linux using crontab can be done in different ways. This is how i do ;-)
-
-```console
-$ echo "*/30 * * * * /usr/local/bin/flexget" > /root/crontabfile
-$ crontab /root/crontabfile
-```
-
 ## Configuration
 
 FlexGet is the most powerful downloader I have seen, and can be tailored to do almost everything. But configuration is difficult the first time. Don't give up look at the examples and in 30 minutes you are able to write up your own powerful configuration :-)

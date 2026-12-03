@@ -22,7 +22,23 @@ $ uv tool install flexget[locked]
 
 This will install FlexGet into a uv managed virtual environment, and add the binaries to your PATH.
 
-The `locked` extra is not required, but is recommended, because it makes sure you get the exact dependencies that we have tested with.
+The `locked` extra is not required, but is recommended.
+
+:::{admonition} Benefits and downsides of `locked`
+:class: tip
+**Benefits:**
+
+- Ensures you get the exact direct and transitive dependency versions that FlexGet was tested with.
+- Provides reproducible installations across different environments and over time.
+- Prevents unexpected breakage caused by newly released upstream dependency updates.
+
+**Downsides:**
+
+- More dependencies will need to be updated when upgrading FlexGet.
+- Version conflicts are more likely when adding extra packages with `--with`, because all direct and transitive dependencies are pinned to exact versions.
+- Security patches or bug fixes in dependencies will not be picked up until a new version of FlexGet is released with an updated lockfile.
+- It is only available in official builds (where `BUILD_LOCKED_EXTRAS` is enabled), not when installing directly from source or a Git repository without that environment variable.
+:::
 
 ### Specifying python version
 
@@ -31,6 +47,10 @@ You can also specify what version of python you would like to use
 ```console
 $ uv tool install flexget[locked] --python 3.13
 ```
+
+:::{warning}
+You probably don't want to specify a specific FlexGet version during `uv tool install`, as this version constraint will keep applying when you try to `uv tool upgrade` later. It is better to do the install, then "upgrade" to the specific version you need right now.
+:::
 
 ### Adding extras
 
@@ -73,24 +93,6 @@ FlexGet will be added to your PATH, so you can run it from anywhere.
 $ flexget --help
 ```
 
-## Updating
-
-To update to the latest version of FlexGet, you can run:
-
-```console
-$ uv tool upgrade flexget
-```
-
-If you need to get a specific version, you can specify it:
-
-```console
-$ uv tool upgrade flexget==3.15.36
-```
-
-:::{warning}
-You probably don't want to specify a specific FlexGet version during `uv tool install`, as this version constraint will keep applying when you try to `uv tool upgrade` later. It is better to do the install, then "upgrade" to the specific version you need right now.
-:::
-
 ## Uninstalling
 
 If you installed with this method, you can:
@@ -98,11 +100,3 @@ If you installed with this method, you can:
 ```console
 $ uv tool uninstall flexget
 ```
-
-## Next Step
-
-Choose your OS to continue setting up scheduling:
-
-- [Linux](linux/scheduling)
-- [Windows](windows/scheduling)
-- [Mac OSX](macos/autorun)

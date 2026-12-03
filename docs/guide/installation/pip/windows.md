@@ -87,10 +87,3 @@ C:\>flexget -V
 ```
 
 This should output the installed version.
-
-## Continue
-
-```{toctree}
-:maxdepth: 1
-scheduling
-```

@@ -1,30 +1,8 @@
-.. _Docstrings and documentation:
+.. _Documentation and docstrings:
 
 ============================
-Docstrings and documentation
+Documentation and docstrings
 ============================
-
-Contributing to docstrings
-==========================
-
-.. attention::
-   All docstrings must be written in reStructuredText (reST) to ensure proper rendering
-   in our documentation system.
-
-When writing or updating docstrings, please use the Sphinx-style format. Here is a basic
-example of a properly formatted Sphinx-style docstring::
-
-    def example_function(param1: int, param2: str) -> bool:
-        """
-        Briefly describe what the function does.
-
-        :param param1: Description of the first parameter.
-        :param param2: Description of the second parameter.
-        :return: Description of the return value.
-        """
-        pass
-
-Make sure your docstrings are clear, concise, and follow the project's style guidelines.
 
 Building and contributing to the documentation
 ==============================================
@@ -80,3 +58,25 @@ Building and contributing to the documentation
 Built docs are at ``docs/_build/html``.
 
 If you want to make changes, feel free to submit a pull request.
+
+Contributing to docstrings
+==========================
+
+.. attention::
+   All docstrings must be written in reStructuredText (reST) to ensure proper rendering
+   in our documentation system.
+
+When writing or updating docstrings, please use the Sphinx-style format. Here is a basic
+example of a properly formatted Sphinx-style docstring::
+
+    def example_function(param1: int, param2: str) -> bool:
+        """
+        Briefly describe what the function does.
+
+        :param param1: Description of the first parameter.
+        :param param2: Description of the second parameter.
+        :return: Description of the return value.
+        """
+        pass
+
+Make sure your docstrings are clear, concise, and follow the project's style guidelines.

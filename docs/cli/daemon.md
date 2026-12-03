@@ -4,7 +4,7 @@ Run FlexGet continuously, executing tasks according to [schedules](/plugins/sche
 
 ## Notes
 
-Further information is available about [daemon operation](/guide/daemon).
+Further information is available about [daemon operation](/guide/scheduling/index.md#daemon-mode).
 
 ## Sub-commands
 

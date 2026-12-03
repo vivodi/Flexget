@@ -1,6 +1,6 @@
 # Command-line interface
 
-FlexGet is usually invoked as a [Daemon](/guide/daemon) or via [cron](/guide/installation/linux/scheduling.md#using-cronjobs), configured with its [configuration](/guide/configuration/index) file. Many functions can also be performed on the command line. The following information can be seen on the command line by invoking `flexget --help` or the equivalent `flexget -h`.
+FlexGet is usually invoked as a [Daemon](/guide/scheduling/index.md#daemon-mode) or via [cron](/guide/scheduling/linux.md#using-cronjobs), configured with its [configuration](/guide/configuration/index) file. Many functions can also be performed on the command line. The following information can be seen on the command line by invoking `flexget --help` or the equivalent `flexget -h`.
 
 ```{toctree}
 :caption: Top-level subcommands

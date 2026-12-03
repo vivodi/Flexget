@@ -35,6 +35,7 @@ extensions = [
 ]
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**/_includes', 'drafts']
 suppress_warnings = [
+    'myst.strikethrough',
     'ref.python',  # Can be removed after https://github.com/sphinx-doc/sphinx/issues/14223 is resolved
 ]
 nitpicky = False  # TODO: Enable after https://github.com/sphinx-doc/sphinx/issues/11991
@@ -68,7 +69,7 @@ intersphinx_mapping = {
 # -- myst_parser options -----------------------------------------------------
 
 myst_heading_anchors = 3
-myst_enable_extensions = ['colon_fence', 'linkify', 'substitution']
+myst_enable_extensions = ['colon_fence', 'linkify', 'strikethrough', 'substitution']
 myst_colon_fence_exact_match = True
 myst_substitutions = {
     'py_versions': '3.11, 3.12, 3.13, 3.14, 3.15',
@@ -83,8 +84,8 @@ copybutton_exclude = '.linenos, .gp, .go'
 html_theme = 'pydata_sphinx_theme'
 html_static_path = ['_static']
 html_css_files = ['custom.css']
-html_favicon = '_static/logo.svg'
-html_logo = '_static/logo.svg'
+html_favicon = '_static/icon.svg'
+html_logo = '_static/icon.svg'
 html_show_sourcelink = False
 html_theme_options = {
     'logo': {

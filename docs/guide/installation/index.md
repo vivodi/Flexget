@@ -4,41 +4,14 @@
 Supported Python versions: {{ py_versions }}
 :::
 
-```{toctree}
-:caption: General installation methods
-:maxdepth: 1
-uv
-docker
-```
+:::{seealso}
+If you are looking to set up a development environment to contribute to FlexGet, see {doc}`/dev/setup`.
+:::
 
 ```{toctree}
-:caption: By operating system
+:caption: Installation methods
 :maxdepth: 1
-windows/index
-linux/index
-macos/index
-```
-
-```{toctree}
-:caption: Hardware-specific
-:maxdepth: 1
-rpi4-lite
-openwrt
-plugbox
-qnap
-readynas
-synology-nas/index
-buffalo-linkstation
-```
-
-```{toctree}
-:caption: From source
-:maxdepth: 1
-git
-```
-
-```{toctree}
-:caption: Common issues
-:maxdepth: 1
-pip-problems
+Via uv <uv>
+Via Docker <docker>
+Via pip <pip/index>
 ```

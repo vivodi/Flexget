@@ -1,6 +1,16 @@
-# Python Package
+# Synology NAS
 
-## Before We Begin
+There are a few different ways to go about running FlexGet on your NAS. They are listed below in order of preference.
+
+:::{seealso}
+Synology NAS supports running FlexGet via Docker. Go to the DSM Package Center to install the Docker package, then follow the [Installation via Docker](/guide/installation/docker) guide to set up and run the container.
+:::
+
+## Python package
+
+This method uses the Python installation available from Entware-ng's opkg Package Center. This is a relatively easy process for anyone with basic CLI experience, but does require some maintenance and troubleshooting.
+
+### Before We Begin
 
 :::{note}
 Supported Python versions: {{ py_versions }}
@@ -14,7 +24,7 @@ NOTE: Config File Editor requires you to be logged in to the “admin” account
 
 You will need to use `ssh` or `telnet` to access your server for this guide. To ensure `ssh/telnet` is enabled, go to the `Control Panel` on your Synology NAS, go to `Terminal & SNMP`, and check the box to enable the service you choose. SSH is recommended for security.
 
-## Install Entware-ng
+### Install Entware-ng
 
 Go to the [Entware Github installation page](https://github.com/Entware/Entware-ng/wiki/Install-on-Synology-NAS) and follow the instructions to install Entware onto your system.
 
@@ -22,7 +32,7 @@ Please note that for Synology DSM 6.0 and greater, your startup script should be
 
 Reboot your NAS once Entware is installed.
 
-## Install Required Dependencies
+### Install Required Dependencies
 
 Now that we have Entware installed, we can use opkg commands to install Python, pip, setuptools, and gcc. These are required in order to install and use FlexGet on Synology.
 
@@ -48,7 +58,7 @@ $ pip3 install -–upgrade pip
 $ pip install setuptools
 ```
 
-## Install FlexGet
+### Install FlexGet
 
 Install using the following command:
 
@@ -58,7 +68,7 @@ $ pip install flexget
 
 NOTE: You will receive an error that FlexGet requires feedparser v.5.2.1, and that 6.0.0b1 is incompatible. Ignore this message as its quite the opposite since some lib2to3 requirements are either non-functional or missing in the Synology releases of Python. Without upgrading to the beta version of feedparser, you will get Syntax errors, and FlexGet will not run. You must, however install feedparser AFTER installing FlexGet, as the FlexGet installation will replace the feedparser installation.
 
-## Verify installation
+### Verify installation
 
 Run the following command, and FlexGet will display its version number:
 
@@ -68,7 +78,7 @@ $ flexget -V
 You are on the latest release.
 ```
 
-## Configuration
+### Configuration
 
 Before you can run FlexGet you must [write a configuration file](/guide/configuration/index) and test that it works correctly. FlexGet stores a number of files in the same directory as its config file so make sure the user that will be executing FlexGet can write to the appropriate path. Where you choose to place the config file is up to you. By default, FlexGet will check the following locations:
 
@@ -90,25 +100,16 @@ $ flexget check
 
 If you intend to use Transmission for FlexGet to send jobs to, you can use the SynoCommunity Transmission package without issue, or you can choose to install via pip. I recommend the former, as it is easier to manage.
 
-As with Transmission, it is not recommended to run FlexGet as the root user
+As with Transmission, it is not recommended to run FlexGet as the root user.
 
-## Starting FlexGet At Boot
-
-There are several ways to boot FlexGet at startup. In this guide, I’ll go through setting up a `Task Manager` startup script, and executing it on boot.
-
-Open `Control Panel` and navigate to `Task Manager`. Click on `Settings` and check the box to `Save output results`. Select your `Server name` from the `Select` page, and click OK. Click `Create -> Triggered Task -> User Defined Script`. `Name` the Task whatever you like, select the `User profile` who you would like to execute FlexGet, and set the `Event` to `Boot-up`. If you chose to use `Task Manager` to execute your Entware services launch, select your `Pre-task` as that script, and click `Enabled`. Navigate to Task Settings on the top bar, and in the run command type the following:
-
-```sh
-#!/bin/sh
-exec /opt/bin/flexget daemon start -d
-```
-
-Click `OK`. Now, test your script by right clicking it in the Task Manager window and selecting `Run`. With the script still selected, go to `Action -> View Result`. If the current status is `Normal (0)`, you’re all set! If not, read the `Standard output/error` field to find out what the issue is. In most cases, it is a misplaced or incorrect config file.
-
-## Important caveat
+### Important caveat
 
 Be aware that with Synology, the contents of `/etc/init` and `/etc/profile` are reset to system defaults every time you install a major version OS update. So, if you choose to make any changes here (such as adding `. /opt/etc/profile` at the end of `/etc/profile` for OPKG) when you update from e.g. DSM 6.1 to DSM 6.2, your changes will get wiped out. For this reason it is important that you back them up so that you can easily replace them after updating. Minor version updates do not reset these files/folders.
 
-## That's all, folks
+## Synocommunity package
 
-The setup above will automatically start FlexGet in daemon mode whenever your Synology server boots up. Enjoy!
+The [synocommunity](https://synocommunity.com/) repository includes a FlexGet package for DSM.
+
+If you are less comfortable with the command line, you may find this method easier. It will be, however, be more difficult to maintain, and has the least amount of documentation to help with errors. You must also wait for the package maintainers to update the FlexGet package; with the above methods, updates to FlexGet may be installed as soon as they are released.
+
+Follow the homepage instructions to add synocommunity to your NAS, and then install Python and FlexGet through the web interface. The config file is located at `/usr/local/flexget/var/config.yml` on DSM v6 and at `/var/packages/flexget/target/share/config.yml` on DSM v7 RC.

@@ -438,20 +438,20 @@ In addition, single mode will now ignore existing subtitles if the languages do 
 - [`move`](/plugins/move), [`copy`](/plugins/copy):
   - Changed option `filename` to `rename` since it caused issues with [`filesystem`](/plugins/filesystem) plugin.
   - jinja2 replacement render issues will not abort task and not fallback to default.
-- [Daemon](/guide/daemon):
+- [Daemon](/guide/scheduling/index.md#daemon-mode):
   - `flexget daemon reload` has been renamed to `flexget daemon reload-config` to avoid confusion.
   - `flexget daemon enable-autoreload` and `flexget daemon disable-autoreload` have been removed as their use was limited and ill-conceived.
 
 ## **2.5.0** -- 2016.10.21
 
-- [Daemon](/guide/daemon)/[CLI](/cli/index):
+- [Daemon](/guide/scheduling/index.md#daemon-mode)/[CLI](/cli/index):
   - Due to changes in the IPC protocol, you will not be able to connect to a running daemon that is an earlier version than 2.5.0 using CLI commands. Remember to stop your daemon _before_ upgrading to ensure you can elegantly shut it down.
 
 ## **2.4.0** -- 2016.10.18
 
 - [`move`](/plugins/move), [`delete`](/plugins/delete), [`copy`](/plugins/copy):
   - `along` has been greatly simplified and includes similarly named files with specified extensions -- regex/glob no longer supported.
-- [Daemon](/guide/daemon)
+- [Daemon](/guide/scheduling/index.md#daemon-mode)
   - automatically reloads config before task execution if it detects any changes.
 - `tmdb_released`
   - field changed to a Date instead of DateTime ([#1260](https://github.com/Flexget/Flexget/issues/1260))

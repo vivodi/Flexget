@@ -2,7 +2,6 @@
 
 ```{toctree}
 :hidden:
-pitfalls
 still-confused-yaml
 tips-and-tricks
 ```
@@ -22,7 +21,7 @@ Following are some common mistakes; read at least these notes!
 - Missing colons: Pay special attention to these when looking at the examples and documentation.
 - If a text value contains any of these characters `{}[]%:` it must be quoted with `''` (apostrophes).
 - If you want to pass a number as a text (i.e. the series _24_), the value must be quoted with `''` (apostrophes).
-- See [pitfalls](pitfalls) for more common errors and mistakes.
+- See [pitfalls](/guide/pitfalls) for more common errors and mistakes.
 
 ## Location
 
@@ -185,7 +184,7 @@ Check out [this page](still-confused-yaml) if you are still confused about YAML 
 
 ### Task Naming
 
-Take special care when naming your tasks as this could be very helpful later on. Say you want to use a [schedule](/guide/daemon.md#scheduling), or call several tasks in one call to do similar things. With a little thought to task naming and the use of wildcard calls, this can be very simple. This makes setting up schedules and batch task calls easy.
+Take special care when naming your tasks as this could be very helpful later on. Say you want to use a [schedule](/guide/scheduling/index.md#built-in-scheduling), or call several tasks in one call to do similar things. With a little thought to task naming and the use of wildcard calls, this can be very simple. This makes setting up schedules and batch task calls easy.
 
 Take the following tasks list as an example:
 
@@ -219,7 +218,7 @@ $ # executes Update-trakt-TV and Update-trakt-Movies
 $ flexget execute --tasks Update-trakt-*
 ```
 
-Or setup a [schedule](/guide/daemon.md#scheduling). The wildcards operate in the same as they do in the command line example above.
+Or setup a [schedule](/guide/scheduling/index.md#built-in-scheduling). The wildcards operate in the same as they do in the command line example above.
 
 ```yaml
 schedules:

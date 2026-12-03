@@ -1,4 +1,4 @@
-# Logo ~~Wanted~~ Picked
+# Logo ~~Wanted~~ Picked! <!-- rumdl-disable-line -->
 
 We picked a logo! Thank you everybody for your contributions, we got a lot of nice ones. After some discussion decided to go with the logo by Linus Olsson, thank you Linus!
 

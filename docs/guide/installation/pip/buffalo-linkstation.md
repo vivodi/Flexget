@@ -61,22 +61,4 @@ After that make sure that the `/opt/local/lib/python<version>/site-packages` doe
 
 After deleting everything, just reinstall.
 
-## Cron job
-
-If you want FlexGet to automatically run e.g. every 45 minutes you can include the following in your crontab:
-
-```text
-*/45 * * * * /opt/bin/python25 /opt/local/bin/flexget
-```
-
-if you are not sure how to work with crontab, here a little longer explanation:
-
-```console
-$ crontab -e
-<i> (for edit mode)
-<enter new line from above>
-<ESC>, <:>, <w>, <q>, <ENTER> (to save and close)
-$ # so you basically would load edit the crontab file (crontab -e), hit i, insert the new line, hit ESC, :wq, done
-```
-
 For sample configurations, check out the [Cookbook](/cookbook/index).

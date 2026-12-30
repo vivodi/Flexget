@@ -12,6 +12,19 @@ html[data-theme] {
   --pst-color-inline-code: var(--pst-color-text-base);
 }
 
+/* Unreleased fixes from upstream */
+.toc-entry a code {
+  color: var(--pst-color-text-muted);
+}
+
+a code {
+  color: var(--pst-color-link-higher-contrast);
+}
+
+a:hover code {
+  color: var(--pst-color-link-hover);
+}
+
 /* ===== Hero section ===== */
 .fg-hero {
   position: relative;

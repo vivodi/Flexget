@@ -18,16 +18,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          fetch-depth: 0
-          persist-credentials: false
-      - name: Checkout wiki repo
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          repository: Flexget/wiki
-          path: wiki
-          token: ${{ secrets.flexgetbot_pat }}
           persist-credentials: true
-          ref: main
+          token: ${{ secrets.flexgetbot_pat }}
       - name: Setup Git User
         run: |
           git config --global user.email github-actions[bot]@users.noreply.github.com
@@ -40,10 +32,9 @@ jobs:
       - name: Update the Changelog
         run: |
           set -x
-          uv run scripts/update_changelog.py wiki/ChangeLog.md
-          cd wiki
-          git add ChangeLog.md
+          uv run scripts/update_changelog.py docs/changelog.md
+          git add docs/changelog.md
           if ! git diff --cached --exit-code; then
               git commit -m "Automated ChangeLog update"
-              git push origin main
+              git push
           fi

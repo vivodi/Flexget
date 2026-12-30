@@ -30,25 +30,25 @@ You can also specify the category number directly from Torrentday if it is not l
 
 ### chrome
 
-- Go to TD > Login if you haven't already
+- Go to Torrent Day > Login if you haven't already
 - Right click then left click _Inspect Elements_ (or hit _Ctrl+Shift+I_)
 - Go to _Applications tab_ across the top, then _Cookies_ on the left
-  - expand it if you have to and click on _td_
+  - expand it if you have to and click on _https://www.torrentday.com_
 - For each of the 3 cookies, right click on the value (redacted from the screenshot), copy
 - Paste into your flexget config
 
-![How to get Chrome cookies](http://i68.tinypic.com/2qvqb1g.png)
+![How to get Chrome cookies](https://i.imgur.com/BhpHzJf.png)
 
 ### FireFox
 
-- From the Tools menu, select _Preferences_
-- Along the top, click the _Privacy_ tab
-- Click _remove individual cookies_
-- Search for _torrentday_
-- copy the _Content_ for each of the 3 cookies (redacted from the screenshot)
+- Go to Torrent Day > Login if you haven't already
+- Right click then left click _Inspect_ (or hit _Ctrl+Shift+I_)
+- Go to _Storage tab_ across the top, then _Cookies_ on the left
+  - expand it if you have to and click on _https://www.torrentday.com_
+- For each of the 3 cookies, right click on the value (redacted from the screenshot), copy
 - Paste into your flexget config
 
-![How to get FireFox cookies](http://i63.tinypic.com/2e6cufr.png)
+![How to get FireFox cookies](https://i.imgur.com/YhpEN8C.png)
 
 ### Reference
 

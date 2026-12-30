@@ -7,6 +7,7 @@ from docutils.parsers.rst import Directive, directives
 from docutils.statemachine import StringList
 from sphinx import addnodes
 from sphinx.environment.adapters.toctree import TocTree
+from sphinx.transforms.post_transforms import SphinxPostTransform
 from sphinx.util import logging
 
 logger = logging.getLogger(__name__)
@@ -164,7 +165,6 @@ class PluginTableDirective(Directive):
 
     def run(self):
         env = self.state.document.settings.env
-        app = env.app
         base_doc = env.docname
         source_path = env.doc2path(base_doc)
 
@@ -220,18 +220,23 @@ class PluginTableDirective(Directive):
         thead += header
 
         for display_name, docname, desc, line_lineno in unique_items:
-            link = app.builder.get_relative_uri(base_doc, docname)
-
             row = nodes.row()
             row['sort_key'] = display_name.lower()
             row['docname'] = docname
 
-            # Column 1: Render display_name as inline code inside the link
+            # Column 1: Render display_name as inline code inside a cross-reference
             entry1 = nodes.entry()
             para1 = nodes.paragraph()
-            ref = nodes.reference(refuri=link, internal=True)
-            ref += nodes.literal(display_name, display_name)
-            para1 += ref
+            xref = addnodes.pending_xref(
+                '',
+                refdomain='std',
+                reftype='doc',
+                reftarget=f'/{docname}',
+                refexplicit=True,
+                refdoc=base_doc,
+            )
+            xref += nodes.literal(display_name, display_name)
+            para1 += xref
             entry1 += para1
             row += entry1
 
@@ -301,7 +306,34 @@ def _patched_toctree_resolve(self, docname, builder, toctree, *args, **kwargs):
 TocTree.resolve = _patched_toctree_resolve
 
 
+class PluginTableLiteralTransform(SphinxPostTransform):
+    """Wrap resolved plugintable first-column links in `nodes.literal`.
+
+    `StandardDomain._resolve_doc_xref` replaces a `pending_xref`'s children with
+    a plain `nodes.inline(classes=['doc'])`, stripping any nested `nodes.literal`.
+    Running right after `ReferencesResolver` (priority 10) restores the inline
+    code rendering in both HTML and LaTeX outputs.
+    """
+
+    default_priority = 20
+
+    def run(self, **kwargs):
+        for table in self.document.findall(nodes.table):
+            if not table.get('is_plugintable_table'):
+                continue
+            for tbody in table.findall(nodes.tbody):
+                for row in tbody.findall(nodes.row):
+                    entries = list(row.findall(nodes.entry))
+                    if not entries:
+                        continue
+                    for ref in entries[0].findall(nodes.reference):
+                        text = ref.astext()
+                        ref.clear()
+                        ref += nodes.literal(text, text)
+
+
 def setup(app):
     app.add_directive('plugintable', PluginTableDirective)
     app.connect('doctree-read', merge_and_sort_plugintables, priority=100)
+    app.add_post_transform(PluginTableLiteralTransform)
     return {'version': '3.9', 'parallel_read_safe': True}

@@ -6,6 +6,7 @@ FlexGet can be scheduled to run automatically in two main ways:
 2. **Daemon Mode**: Running FlexGet continuously in the background as a daemon, using its built-in [`scheduler`](/plugins/scheduler) plugin to define when tasks run.
 
 (daemon mode)=
+
 ## Daemon Mode
 
 FlexGet can be run in daemon mode, which means it will always run in the background, periodically running tasks on a schedule, or running the tasks initiated by another instance of FlexGet. When using daemon mode, you will typically want to configure it to start automatically on system boot—see [Platform Guides](#platform-guides) below for instructions for your operating system. Also see the [daemon CLI documentation](/cli/daemon).

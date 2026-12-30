@@ -38,7 +38,7 @@ The `locked` extra is not required, but is recommended.
 - Version conflicts are more likely when adding extra packages with `--with`, because all direct and transitive dependencies are pinned to exact versions.
 - Security patches or bug fixes in dependencies will not be picked up until a new version of FlexGet is released with an updated lockfile.
 - It is only available in official builds (where `BUILD_LOCKED_EXTRAS` is enabled), not when installing directly from source or a Git repository without that environment variable.
-:::
+  :::
 
 ### Specifying python version
 
